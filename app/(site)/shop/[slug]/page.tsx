@@ -35,7 +35,7 @@ export default async function ProductPage({ params }: { params: Promise<Params> 
     <>
       <article className="frame px-5 pt-[var(--page-top)]">
         <div className="flex flex-col gap-5 desktop:flex-row">
-          <div className="relative aspect-[570/600] w-full shrink-0 overflow-hidden rounded-2xl bg-[#e7e3dc] desktop:w-[570px] desktop:self-start">
+          <div className="relative aspect-[570/600] w-full shrink-0 overflow-hidden rounded-2xl bg-raised desktop:w-[570px] desktop:self-start">
             <Image
               src={product.image}
               alt={product.name}

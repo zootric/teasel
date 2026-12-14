@@ -70,7 +70,7 @@ export function MediaCard({
     </>
   );
 
-  const classes = `group relative block overflow-hidden rounded-lg bg-[#e7e3dc] ${className}`;
+  const classes = `group relative block overflow-hidden rounded-lg bg-raised ${className}`;
 
   if (href) {
     return (

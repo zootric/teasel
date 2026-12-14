@@ -13,7 +13,7 @@ type ArrowLinkProps = {
 export function ArrowLink({ href, children, variant = "text", className = "", external }: ArrowLinkProps) {
   const base =
     variant === "button"
-      ? "type-label inline-flex items-center gap-3 rounded-lg bg-accent px-6 py-[11px] text-surface transition-opacity duration-300 hover:opacity-85"
+      ? "type-label inline-flex items-center gap-3 rounded-lg bg-accent px-6 py-[11px] text-foreground transition-colors duration-300 hover:bg-accent-hover active:bg-accent-active"
       : "type-label group inline-flex items-center gap-2 p-0.5 text-surface";
   const content = (
     <>

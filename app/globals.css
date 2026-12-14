@@ -1,48 +1,231 @@
 @import "tailwindcss";
 
 /*
- * Design tokens sampled from the Arlow reference (arlow.framer.website).
- * Breakpoints mirror the reference: phone < 810px, tablet 810–1199px, desktop ≥ 1200px.
+ * Teasel design tokens, direction "Umber". Full rationale, contrast table and component specs:
+ * docs/revamp/DESIGN.md. Nothing outside this block should hard-code a colour, size or duration.
+ *
+ * Breakpoints: phone below 810 px, tablet 810 to 1199 px, desktop 1200 px and up, in a 1440 px frame.
+ * Names that components already use (background, foreground, muted, surface, cream, chip, accent,
+ * footer-background, font-sans, font-tight, font-display, font-grotesk, ease-quiet) are kept and
+ * remapped, so the site keeps building while components are redesigned in later phases.
  */
-/* Hover-reveal treatments apply only where a fine pointer is present and the layout is tablet or wider. */
+
+/* Hover treatments apply only where a fine pointer is present and the layout is tablet or wider. */
 @custom-variant hover-reveal (@media (hover: hover) and (min-width: 810px));
 
-@theme {
+@theme static {
   --breakpoint-tablet: 810px;
   --breakpoint-desktop: 1200px;
 
-  --color-background: #f5f3ef;
-  --color-foreground: #1a1a1a;
-  --color-muted: rgb(26 26 26 / 0.7);
-  --color-muted-foreground: rgb(26 26 26 / 0.7);
-  --color-border: rgb(26 26 26 / 0.5);
-  --color-border-strong: rgb(26 26 26 / 0.7);
-  --color-surface: #ffffff;
-  --color-accent: #a89f94;
-  --color-footer-background: #1a1a1a;
-  --color-cream: #f5f3ef;
-  --color-cream-muted: rgb(245 243 239 / 0.7);
-  --color-chip: rgb(187 187 187 / 0.15);
-  --color-chip-active: #222222;
-  --color-chip-text: #888888;
+  /* ---------- Colour ---------- */
+  /* Reset the framework palette: only the Teasel palette exists. */
+  --color-*: initial;
 
-  --font-sans: var(--font-inter), "Inter", system-ui, sans-serif;
-  --font-tight: var(--font-inter-tight), "Inter Tight", system-ui, sans-serif;
-  --font-display: var(--font-bebas-neue), "Bebas Neue", sans-serif;
-  /* The reference statement block falls back to the platform sans-serif. */
-  --font-grotesk: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  /* Ground and surfaces (60 percent of any page) */
+  --color-ground: #eae3d7; /* oatmeal, the page */
+  --color-raised: #e1d8c9; /* mats, chips, fields */
+  --color-sunken: #d5c9b6; /* hovered or pressed mat, disabled fill */
+  --color-background: #eae3d7; /* alias of ground */
 
-  --ease-quiet: cubic-bezier(0.44, 0, 0.56, 1);
+  /* Ink */
+  --color-ink: #2a1f17; /* walnut black: headings, body */
+  --color-ink-muted: #6a5a4c; /* captions, meta; allowed on ground and raised only */
+  --color-ink-muted-strong: #5a4b3e; /* muted text that sits on a sunken mat */
+  --color-foreground: #2a1f17;
+  --color-muted: #6a5a4c;
+  --color-muted-foreground: #6a5a4c;
+
+  /* Roles */
+  --color-primary: #3a2a1f; /* walnut: header bar, footer, selected chip */
+  --color-on-primary: #f4ede0;
+  --color-secondary: #2a1f17; /* secondary button edge and label */
+  --color-accent: #b08a72; /* fired clay: button fill. Never text on ground. */
+  --color-accent-hover: #b58f78;
+  --color-accent-active: #a97f66;
+  --color-on-accent: #2a1f17; /* 5.15:1 */
+
+  /* Light-on-dark */
+  --color-lamplight: #f4ede0;
+  --color-lamplight-soft: #cdbfab;
+  --color-surface: #f4ede0; /* light text or fill on dark and photographic areas */
+  --color-cream: #f4ede0;
+  --color-cream-muted: rgb(244 237 224 / 0.72);
+  --color-walnut: #3a2a1f;
+  --color-footer-background: #3a2a1f;
+  --color-veil: rgb(58 42 31 / 0.7); /* flat walnut veil; lamplight text on it holds 4.5:1 over white */
+  --color-black: #1b130d; /* lightbox backdrop base, a warm near-black */
+
+  /* Lines */
+  --color-border: rgb(42 31 23 / 0.22); /* hairlines and dividers, decorative */
+  --color-border-strong: rgb(42 31 23 / 0.6); /* field and outline-button edges, 3.8:1 */
+  --color-dotted: rgb(42 31 23 / 0.45); /* ledger leaders */
+
+  /* Chips (oatmeal tabs that turn walnut) */
+  --color-chip: #e1d8c9;
+  --color-chip-hover: #d5c9b6;
+  --color-chip-active: #3a2a1f;
+  --color-chip-text: #2a1f17;
+
+  /* State */
+  --color-focus: #2a1f17; /* 12.6:1 on ground; redefined to lamplight inside [data-surface="dark"] */
+  --color-success: #2f5a2b;
+  --color-warning: #7a4e0a;
+  --color-error: #8a2b1b;
+  --color-error-on-dark: #e8b4a2; /* 7.5:1 on walnut */
+  --color-selection: #b08a72;
+  --color-selection-text: #2a1f17;
+  --color-scroll-thumb: #857463; /* 3.5:1 on ground */
+
+  /* ---------- Type ---------- */
+  --font-display: var(--font-fraunces), "Fraunces", "Iowan Old Style", Georgia, serif;
+  --font-statement: var(--font-fraunces-italic), "Fraunces", "Iowan Old Style", Georgia, serif;
+  --font-sans: var(--font-hanken), "Hanken Grotesk", system-ui, "Helvetica Neue", Arial, sans-serif;
+  --font-tight: var(--font-hanken), "Hanken Grotesk", system-ui, "Helvetica Neue", Arial, sans-serif;
+  --font-grotesk: var(--font-hanken), "Hanken Grotesk", system-ui, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: var(--font-fragment-mono), "Fragment Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /*
+   * Fluid scale. Each role runs linearly from its phone size at a 390 px viewport to its desktop size
+   * at 1440 px, clamped at both ends. Format: clamp(min, intercept + slope * vw, max).
+   */
+  --text-display-xl: clamp(112px, 95px + 5.62vw, 176px);
+  --text-display-xl--line-height: 0.9;
+  --text-display-xl--letter-spacing: -0.05em;
+  --text-display: clamp(52px, 41px + 3.81vw, 96px);
+  --text-display--line-height: 1;
+  --text-display--letter-spacing: -0.03em;
+  --text-section: clamp(34px, 28.6px + 1.905vw, 56px);
+  --text-section--line-height: 1.1;
+  --text-section--letter-spacing: -0.02em;
+  --text-subsection: clamp(26px, 22.3px + 0.952vw, 36px);
+  --text-subsection--line-height: 1.15;
+  --text-subsection--letter-spacing: -0.015em;
+  --text-article: clamp(22px, 19.8px + 0.571vw, 28px);
+  --text-article--line-height: 1.25;
+  --text-article--letter-spacing: -0.01em;
+  --text-statement: clamp(26px, 20.8px + 1.33vw, 40px);
+  --text-statement--line-height: 1.25;
+  --text-statement--letter-spacing: -0.01em;
+  --text-lead: clamp(18px, 16.5px + 0.38vw, 22px);
+  --text-lead--line-height: 1.5;
+  --text-lead--letter-spacing: -0.005em;
+  --text-body: clamp(16px, 15.6px + 0.095vw, 17px);
+  --text-body--line-height: 1.6;
+  --text-body--letter-spacing: 0;
+  --text-copy: clamp(14px, 13.6px + 0.1vw, 15px);
+  --text-copy--line-height: 1.5;
+  --text-copy--letter-spacing: 0;
+  --text-nav: clamp(15px, 14.6px + 0.1vw, 16px);
+  --text-nav--line-height: 1.2;
+  --text-nav--letter-spacing: 0.005em;
+  --text-label: 13px;
+  --text-label--line-height: 1.3;
+  --text-label--letter-spacing: 0.08em;
+  --text-small: 13px;
+  --text-small--line-height: 1.5;
+  --text-small--letter-spacing: 0.01em;
+  --text-price: clamp(14px, 13.6px + 0.1vw, 16px);
+  --text-price--line-height: 1.3;
+  --text-price--letter-spacing: 0;
+  --text-numeral: clamp(24px, 21px + 0.762vw, 32px);
+  --text-numeral--line-height: 1.1;
+  --text-numeral--letter-spacing: -0.01em;
+  --text-spec: 14px;
+  --text-spec--line-height: 1.5;
+  --text-spec--letter-spacing: 0;
+  --text-button: 16px;
+  --text-button--line-height: 1;
+  --text-button--letter-spacing: 0.005em;
+  --text-logo: 28px;
+  --text-logo--line-height: 1;
+  --text-logo--letter-spacing: -0.045em;
+
+  /* ---------- Radius: 0 to 2 px only ---------- */
+  --radius-*: initial;
+  --radius: 2px;
+  --radius-none: 0;
+  --radius-xs: 1px;
+  --radius-sm: 1px;
+  --radius-md: 2px;
+  --radius-lg: 2px;
+  --radius-xl: 2px;
+  --radius-2xl: 2px;
+  --radius-3xl: 2px;
+
+  /* ---------- Depth: none. Depth comes from mats and photographs. ---------- */
+  --shadow-*: initial;
+  --drop-shadow-*: initial;
+  --inset-shadow-*: initial;
+  --blur-*: initial;
+
+  /* ---------- Space: 4 px base (Tailwind spacing stays 0.25rem per step) ---------- */
+  --spacing: 0.25rem;
+  --space-mat: 12px; /* padding of every mat */
+  --space-mat-caption: 14px;
+
+  /* ---------- Motion ---------- */
+  --ease-quiet: cubic-bezier(0.22, 0.61, 0.36, 1); /* soft settle: default for everything */
+  --ease-inout: cubic-bezier(0.45, 0.05, 0.25, 1); /* symmetrical: header theme, panels */
+  --ease-lift: cubic-bezier(0.2, 0.6, 0.2, 1); /* the board's image lift */
+
+  --duration-instant: 120ms;
+  --duration-fast: 240ms;
+  --duration-base: 400ms;
+  --duration-slow: 600ms;
+  --duration-slower: 900ms;
+
+  --motion-glyph-duration: 850ms; /* letter blur-in, per glyph (source 700) */
+  --motion-glyph-stagger: 32ms; /* (source 28) */
+  --motion-glyph-blur: 6px; /* (source 10) */
+  --motion-glyph-rise: 8px; /* (source 10) */
+  --motion-reveal-duration: 900ms; /* fade-up reveal (source 600) */
+  --motion-row-stagger: 80ms; /* optional offset per column inside one grid row, capped at 240 ms */
+  --motion-reveal-scale: 0.55; /* multiplies the component's rise: 30 px becomes 16 px (source 30) */
+  --motion-wordfill-duration: 400ms; /* (source 300) */
+  --motion-card-duration: 600ms; /* mat tone and image lift (source 500) */
+  --motion-card-lift: 4px;
+  --motion-nav-roll-duration: 600ms; /* (source 500) */
+  --motion-header-theme-duration: 500ms; /* (source 300) */
+  --motion-strip-duration: 90s; /* gallery strip loop (source 60 s) */
+  --motion-lightbox-duration: 450ms; /* (source 300) */
+  --motion-chip-duration: 400ms; /* (source 300) */
+  --motion-journal-duration: 1100ms; /* image scale 1.02 (source 700) */
+  --motion-arrow-duration: 400ms; /* (source 300) */
+  --motion-link-duration: 400ms; /* footer and text links (source 300) */
+  --motion-panel-duration: 240ms; /* phone menu and cart panels (source instant) */
+  --motion-skeleton-duration: 1600ms;
 }
 
 :root {
   --header-height: 49px;
   --page-top: 120px;
+
+  /* 12-column grid. Phone is the default; tablet and desktop override below. */
+  --columns: 12;
+  --margin: 20px;
+  --gutter: 12px;
+  --section-y: 64px;
+  --frame-max: 1440px;
+
+  /* Paper grain: supplied as an image by Phase 5 (see DESIGN.md section 8), set to url(...) there. */
+  --paper-grain-url: none;
+  --paper-grain-size: 512px;
 }
 
 @media (min-width: 810px) {
   :root {
     --header-height: 57px;
+    --margin: 40px;
+    --gutter: 20px;
+    --section-y: 88px;
+  }
+}
+
+@media (min-width: 1200px) {
+  :root {
+    --margin: 64px;
+    --gutter: 24px;
+    --section-y: 112px;
   }
 }
 
@@ -52,15 +235,29 @@
     scroll-behavior: auto;
   }
 
+  /* Custom scrollbar, desktop pointers only. Standard properties, no WebKit hacks. */
+  @media (hover: hover) and (pointer: fine) {
+    html {
+      scrollbar-width: thin;
+      scrollbar-color: var(--color-scroll-thumb) var(--color-ground);
+    }
+  }
+
   body {
-    background: var(--color-background);
-    color: var(--color-foreground);
+    background-color: var(--color-ground);
+    background-image: var(--paper-grain-url);
+    background-size: var(--paper-grain-size) var(--paper-grain-size);
+    background-blend-mode: multiply;
+    color: var(--color-ink);
     font-family: var(--font-sans);
-    font-size: 16px;
-    line-height: 1.3;
+    font-weight: 400;
+    font-size: var(--text-body);
+    line-height: var(--text-body--line-height);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
     text-rendering: optimizeLegibility;
+    font-optical-sizing: auto;
+    overscroll-behavior: none;
   }
 
   a {
@@ -68,123 +265,239 @@
     text-decoration: none;
   }
 
+  button,
+  a,
+  summary {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Custom focus ring: 2 px ink, 3 px off the edge, square. Light on dark surfaces. */
   :focus-visible {
-    outline: 2px solid currentColor;
+    outline: 2px solid var(--color-focus);
     outline-offset: 3px;
-    border-radius: 2px;
+  }
+
+  [data-surface="dark"] {
+    --color-focus: var(--color-lamplight);
   }
 
   ::selection {
-    background: rgb(26 26 26 / 0.85);
-    color: var(--color-cream);
+    background: var(--color-selection);
+    color: var(--color-selection-text);
+  }
+
+  /* iOS Safari zooms any field under 16 px. */
+  @media (max-width: 768px) {
+    input[type="text"],
+    input[type="email"],
+    input[type="number"],
+    input[type="tel"],
+    input[type="url"],
+    input[type="password"],
+    input[type="search"],
+    input[type="date"],
+    input[type="time"],
+    input[type="datetime-local"],
+    input[type="month"],
+    input[type="week"],
+    input:not([type]),
+    textarea,
+    select {
+      font-size: 16px !important;
+    }
   }
 }
 
-/* ---------- Typography ---------- */
+/* ---------- Typography roles ---------- */
 @layer components {
-  .type-display {
-    font-family: var(--font-sans);
+  /* Display faces: Fraunces, soft axis fully on, balanced lines, no widows. */
+  .type-display-xl,
+  .type-display,
+  .type-section,
+  .type-subsection,
+  .type-article,
+  .type-logo {
+    font-family: var(--font-display);
+    font-variation-settings: "SOFT" 100;
+    font-optical-sizing: auto;
+    text-wrap: balance;
+  }
+
+  .type-display-xl {
     font-weight: 400;
-    font-size: 56px;
-    line-height: 1;
-    letter-spacing: -0.04em;
+    font-size: var(--text-display-xl);
+    line-height: var(--text-display-xl--line-height);
+    letter-spacing: var(--text-display-xl--letter-spacing);
+    font-variation-settings: "SOFT" 100, "opsz" 144;
+  }
+
+  .type-display {
+    font-weight: 300;
+    font-size: var(--text-display);
+    line-height: var(--text-display--line-height);
+    letter-spacing: var(--text-display--letter-spacing);
   }
 
   .type-section {
-    font-family: var(--font-sans);
     font-weight: 300;
-    font-size: 36px;
-    line-height: 1.2;
-    letter-spacing: -0.04em;
+    font-size: var(--text-section);
+    line-height: var(--text-section--line-height);
+    letter-spacing: var(--text-section--letter-spacing);
   }
 
   .type-subsection {
-    font-family: var(--font-sans);
     font-weight: 300;
-    font-size: 32px;
-    line-height: 1.2;
+    font-size: var(--text-subsection);
+    line-height: var(--text-subsection--line-height);
+    letter-spacing: var(--text-subsection--letter-spacing);
   }
 
+  .type-article {
+    font-weight: 400;
+    font-size: var(--text-article);
+    line-height: var(--text-article--line-height);
+    letter-spacing: var(--text-article--letter-spacing);
+  }
+
+  .type-logo {
+    font-weight: 400;
+    font-size: var(--text-logo);
+    line-height: var(--text-logo--line-height);
+    letter-spacing: var(--text-logo--letter-spacing);
+    font-variation-settings: "SOFT" 100, "opsz" 144;
+    text-transform: lowercase;
+  }
+
+  /* Statement and pull quotes: Fraunces italic, punctuation hangs outside the measure. */
+  .type-statement {
+    font-family: var(--font-statement);
+    font-weight: 300;
+    font-style: italic;
+    font-size: var(--text-statement);
+    line-height: var(--text-statement--line-height);
+    letter-spacing: var(--text-statement--letter-spacing);
+    font-variation-settings: "SOFT" 100;
+    font-optical-sizing: auto;
+    text-wrap: balance;
+    hanging-punctuation: first last;
+    max-width: 26ch;
+  }
+
+  /* Text faces: Hanken Grotesk, running text uses old-style figures where the font offers them. */
   .type-lead {
     font-family: var(--font-sans);
-    font-size: 24px;
-    line-height: 1.4;
-    letter-spacing: -0.02em;
+    font-weight: 400;
+    font-size: var(--text-lead);
+    line-height: var(--text-lead--line-height);
+    letter-spacing: var(--text-lead--letter-spacing);
+    font-variant-numeric: oldstyle-nums proportional-nums;
+    text-wrap: pretty;
+    max-width: 52ch;
   }
 
   .type-body {
     font-family: var(--font-sans);
-    font-size: 16px;
-    line-height: 1.3;
-    letter-spacing: -0.04em;
+    font-weight: 400;
+    font-size: var(--text-body);
+    line-height: var(--text-body--line-height);
+    letter-spacing: var(--text-body--letter-spacing);
+    font-variant-numeric: oldstyle-nums proportional-nums;
+    text-wrap: pretty;
+    max-width: 65ch;
   }
 
   .type-copy {
     font-family: var(--font-sans);
-    font-size: 14px;
-    line-height: 1.2;
+    font-weight: 400;
+    font-size: var(--text-copy);
+    line-height: var(--text-copy--line-height);
+    letter-spacing: var(--text-copy--letter-spacing);
+    font-variant-numeric: oldstyle-nums proportional-nums;
+    text-wrap: pretty;
   }
 
   .type-nav {
     font-family: var(--font-sans);
-    font-size: 14px;
-    line-height: 1.2;
+    font-weight: 500;
+    font-size: var(--text-nav);
+    line-height: var(--text-nav--line-height);
+    letter-spacing: var(--text-nav--letter-spacing);
   }
 
   .type-label {
-    font-family: var(--font-tight);
+    font-family: var(--font-sans);
     font-weight: 500;
-    font-size: 16px;
-    line-height: 1.2;
+    font-size: var(--text-label);
+    line-height: var(--text-label--line-height);
+    letter-spacing: var(--text-label--letter-spacing);
     text-transform: uppercase;
   }
 
   .type-small {
-    font-family: var(--font-tight);
-    font-size: 12px;
-    line-height: 1.2;
-    letter-spacing: -0.04em;
+    font-family: var(--font-sans);
+    font-weight: 400;
+    font-size: var(--text-small);
+    line-height: var(--text-small--line-height);
+    letter-spacing: var(--text-small--letter-spacing);
+    text-wrap: pretty;
   }
 
-  .type-statement {
-    font-family: var(--font-grotesk);
-    font-weight: 600;
-    font-size: 32px;
-    line-height: 1.2;
-    letter-spacing: -0.04em;
-    text-transform: uppercase;
+  .type-button {
+    font-family: var(--font-sans);
+    font-weight: 500;
+    font-size: var(--text-button);
+    line-height: var(--text-button--line-height);
+    letter-spacing: var(--text-button--letter-spacing);
   }
 
-  @media (min-width: 810px) {
-    .type-display {
-      font-size: 72px;
-    }
-    .type-section {
-      font-size: 45px;
-    }
-    .type-statement {
-      font-size: 40px;
-      line-height: 1.1;
-    }
+  /* Figures: Fragment Mono, tabular and lining, so columns of prices and dimensions align. */
+  .type-price,
+  .type-numeral,
+  .type-spec {
+    font-family: var(--font-mono);
+    font-weight: 400;
+    font-variant-numeric: tabular-nums lining-nums;
   }
 
-  @media (min-width: 1200px) {
-    .type-display {
-      font-size: 96px;
-    }
-    .type-section {
-      font-size: 56px;
-    }
-    .type-statement {
-      font-size: 56px;
-    }
+  .type-price {
+    font-size: var(--text-price);
+    line-height: var(--text-price--line-height);
+    letter-spacing: var(--text-price--letter-spacing);
   }
 
-  /* Content frame: the reference centres every page in a 1440px column on wider screens. */
+  .type-numeral {
+    font-size: var(--text-numeral);
+    line-height: var(--text-numeral--line-height);
+    letter-spacing: var(--text-numeral--letter-spacing);
+  }
+
+  .type-spec {
+    font-size: var(--text-spec);
+    line-height: var(--text-spec--line-height);
+    letter-spacing: var(--text-spec--letter-spacing);
+  }
+
+  /* Opening quote hangs into the margin so the text edge stays straight. */
+  .hang-quote {
+    text-indent: -0.42em;
+  }
+
+  /* Content frame: every page sits in a centred 1440 px column; full-bleed photographs ignore it. */
   .frame {
     width: 100%;
-    max-width: 1440px;
+    max-width: var(--frame-max);
     margin-inline: auto;
+  }
+
+  /* The 12-column grid. Children place themselves with Tailwind col-span-* and col-start-*. */
+  .grid-12 {
+    display: grid;
+    grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
+    column-gap: var(--gutter);
+  }
+
+  .page-margin {
+    padding-inline: var(--margin);
   }
 
   .rule {
@@ -193,14 +506,104 @@
     background: var(--color-border);
     margin: 0;
   }
+
+  /* ---------- Mat: the card frame ---------- */
+  .mat {
+    background-color: var(--color-raised);
+    background-image: var(--paper-grain-url);
+    background-size: var(--paper-grain-size) var(--paper-grain-size);
+    background-blend-mode: multiply;
+    padding: var(--space-mat);
+    border-radius: 2px;
+    color: var(--color-ink);
+    transition: background-color var(--motion-card-duration) var(--ease-quiet);
+  }
+
+  .mat-media {
+    overflow: hidden;
+    border-radius: 1px;
+  }
+
+  .mat-media > img,
+  .mat-media > picture > img {
+    transition: transform var(--motion-card-duration) var(--ease-lift);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    a.mat:hover,
+    button.mat:hover {
+      background-color: var(--color-sunken);
+    }
+    a.mat:hover .mat-muted,
+    button.mat:hover .mat-muted {
+      color: var(--color-ink-muted-strong);
+    }
+    a.mat:hover .mat-media > img,
+    button.mat:hover .mat-media > img {
+      transform: translateY(calc(var(--motion-card-lift) * -1));
+    }
+  }
+
+  /* Touch: no hover lift. A press darkens the mat for feedback within 120 ms. */
+  @media (hover: none) {
+    a.mat:active,
+    button.mat:active {
+      background-color: var(--color-sunken);
+      transition-duration: var(--duration-instant);
+    }
+  }
+
+  .mat-muted {
+    color: var(--color-ink-muted);
+  }
+
+  /* Spec ledger: label, dotted leader, value. */
+  .ledger {
+    display: grid;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .ledger > li {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    padding-block: 8px;
+  }
+
+  .ledger .ledger-key {
+    white-space: nowrap;
+  }
+
+  .ledger .ledger-dots {
+    flex: 1;
+    min-width: 16px;
+    border-bottom: 2px dotted var(--color-dotted);
+    transform: translateY(-4px);
+  }
+
+  .ledger .ledger-value {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums lining-nums;
+    white-space: nowrap;
+  }
+
+  /* Loading skeleton: flat sunken shapes on the mat. Opacity pulse only. */
+  .skeleton {
+    background: var(--color-sunken);
+    border-radius: 1px;
+    animation: skeleton-pulse var(--motion-skeleton-duration) var(--ease-inout) infinite;
+  }
 }
 
 /* ---------- Motion ---------- */
 @keyframes blur-in {
   from {
     opacity: 0;
-    filter: blur(10px);
-    transform: translateY(10px);
+    filter: blur(var(--motion-glyph-blur));
+    transform: translateY(var(--motion-glyph-rise));
   }
   to {
     opacity: 1;
@@ -218,15 +621,34 @@
   }
 }
 
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes skeleton-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.55;
+  }
+}
+
 .reveal {
   transition:
-    opacity 0.6s var(--ease-quiet),
-    transform 0.6s var(--ease-quiet);
+    opacity var(--motion-reveal-duration) var(--ease-quiet),
+    transform var(--motion-reveal-duration) var(--ease-quiet);
 }
 
 .reveal[data-shown="false"] {
   opacity: 0;
-  transform: translateY(var(--reveal-y, 30px));
+  transform: translateY(calc(var(--reveal-y, 30px) * var(--motion-reveal-scale)));
 }
 
 .blur-text-char {
@@ -239,16 +661,23 @@
 }
 
 .blur-text[data-state="visible"] .blur-text-char {
-  animation: blur-in 0.7s var(--ease-quiet) both;
-  animation-delay: calc(var(--i) * 28ms);
+  animation: blur-in var(--motion-glyph-duration) var(--ease-quiet) both;
+  animation-delay: calc(var(--i) * var(--motion-glyph-stagger));
 }
 
+/*
+ * Reduced motion keeps every layout and colour change and drops movement:
+ * glyph blur-in and reveals show at once, the strip becomes a still scroller, transitions are near zero.
+ */
 @media (prefers-reduced-motion: reduce) {
   .blur-text[data-state] .blur-text-char {
     animation: none !important;
     opacity: 1 !important;
   }
   .marquee-track {
+    animation: none !important;
+  }
+  .skeleton {
     animation: none !important;
   }
   .reveal[data-shown] {
@@ -259,14 +688,5 @@
   *::before,
   *::after {
     transition-duration: 0.01ms !important;
-  }
-}
-
-@keyframes fade-in {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
   }
 }

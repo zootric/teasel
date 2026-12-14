@@ -14,7 +14,7 @@ export function CartPanel({ onClose }: { onClose: () => void }) {
       </p>
       <div className="mt-6 flex flex-col items-center gap-3">
         <Link href="/shop" onClick={onClose} className="type-label inline-flex items-center gap-2">
-          Browse the shop <span aria-hidden="true">↗</span>
+          Browse the shop
         </Link>
         <a href={`mailto:${contactEmail}`} className="type-small text-cream-muted underline underline-offset-4">
           {contactEmail}

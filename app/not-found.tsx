@@ -21,7 +21,7 @@ export default function NotFound() {
   );
 
   return (
-    <main className="relative h-svh min-h-[560px] overflow-hidden bg-[#1e2a29] text-cream">
+    <main className="relative h-svh min-h-[560px] overflow-hidden bg-primary text-cream">
       <Image src="/images/not-found/hero.png" alt="" fill priority sizes="100vw" className="object-cover" />
       <div aria-hidden="true" className="absolute inset-0 bg-foreground/70" />
       <div className="frame absolute inset-0 hidden items-center px-5 pt-10 desktop:flex">

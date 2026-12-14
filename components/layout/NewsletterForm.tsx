@@ -57,13 +57,13 @@ export function NewsletterForm() {
         aria-invalid={status.kind === "error"}
         aria-describedby={describedBy}
         className={`h-10 w-full border-b bg-transparent px-3 text-[12px] text-surface outline-none placeholder:text-cream focus-visible:border-cream ${
-          status.kind === "error" ? "border-[#d98c7a]" : "border-cream-muted"
+          status.kind === "error" ? "border-error-on-dark" : "border-cream-muted"
         }`}
       />
       <button
         type="submit"
         disabled={status.kind === "sending"}
-        className="type-label h-10 w-full rounded-lg bg-accent text-cream transition-opacity duration-300 hover:opacity-85 disabled:opacity-60"
+        className="type-label h-10 w-full rounded-lg bg-accent text-foreground transition-colors duration-300 hover:bg-accent-hover active:bg-accent-active disabled:bg-sunken disabled:text-muted"
       >
         {status.kind === "sending" ? "Joining…" : "Join"}
       </button>

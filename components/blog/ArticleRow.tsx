@@ -16,10 +16,10 @@ export function ArticleRow({ article, priority }: { article: Article; priority?:
         <div className="order-2 -mt-2.5 flex flex-col desktop:order-1 desktop:mt-0 desktop:justify-between">
           <h2 className="type-lead text-foreground">{article.title}</h2>
           <span className="type-nav mt-5 hidden text-muted transition-colors duration-300 group-hover:text-foreground desktop:inline">
-            Read more →
+            Read more
           </span>
         </div>
-        <div className="relative order-1 aspect-[510/340] overflow-hidden rounded-lg bg-[#e7e3dc] desktop:order-2">
+        <div className="relative order-1 aspect-[510/340] overflow-hidden rounded-lg bg-raised desktop:order-2">
           <Image
             src={article.image}
             alt=""
@@ -36,7 +36,7 @@ export function ArticleRow({ article, priority }: { article: Article; priority?:
             <span className="type-body text-muted">{article.category}</span>
           </p>
           <span className="type-nav mt-10 text-muted transition-colors duration-300 group-hover:text-foreground desktop:hidden">
-            Read more →
+            Read more
           </span>
         </div>
       </Link>
