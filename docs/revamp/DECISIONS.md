@@ -84,3 +84,21 @@ Direction boards use Teasel, the top-scoring name, as the working name in page m
 ## D-015 Name: Teasel (2026-12-14)
 
 The owner delegated the name choice. Teasel wins: top score (28 of 30), a real word with a craft story (the plant whose dried heads raised the nap on wool), six letters, an easy wordmark in every direction, and no furniture brand found using it. Kestin and Oskel are set aside. A formal trademark and domain check stays with the owner before the sold version ships.
+
+## D-016 Direction: Umber (2026-12-14)
+
+The owner picked Direction B, Umber. Locked spec, realism standard and studio-level execution standard are in DIRECTION.md. Bleached and Sunstone are closed and their tabs shut.
+
+## D-017 Accent: fired clay #B08A72 (2026-12-14)
+
+Rust `#9A4A2B` fails the feeling profile (chroma 46, far too loud). The softer clay `#AE9B8C` passes the chroma band but sits only ΔE 4.8 from the source taupe `#A89F94`, which would make the new site traceable to the source. Fired clay `#B08A72` sits ΔE 16 from the source taupe, keeps L* 60 inside the band, and carries walnut black labels at 5.15:1. Its chroma (21) is over the 12 band, so that row scores near, not pass. Traceability outweighs one near row.
+
+## D-018 Open questions from PLAN.md section 7 (2026-12-14)
+
+1. Category scope: the 9 Common Ground pieces in COLLECTION.md (dining, living, entryway).
+2. Cart: no cart. Made to order with an enquiry, as in the source. A demo checkout would add scope with no gain for the genre.
+3. Enquiry: an on-page enquiry form on the product page posting through the same server route pattern as the newsletter, with a prefilled mailto fallback when no webhook is set. It shows the form states the quality bar needs.
+4. Theme: single light theme. Dark appears only as the walnut header bar, the footer and photographs.
+5. Domain: teasel-studio.com in demo copy and email only. Nothing is bought.
+6. Listing target: a general template marketplace format until the owner names one; screenshots at 1440 by 900, 390 by 844 and a 1600 by 1200 cover.
+7. History: waits for the owner. No action until approved.

@@ -1,5 +1,5 @@
 {
-  "status": "source brand, to be replaced in Stage B (Phase 2 pick, Phase 4 identity)",
+  "status": "Teasel in Umber picked 2026-12-14; identity files arrive in Phase 4",
   "logoStructure": "wordmark-only",
   "faviconRule": "first letter of the new wordmark, set exactly as in the wordmark (no separate icon)",
   "current": {
@@ -20,11 +20,25 @@
     }
   },
   "new": {
-    "name": null,
-    "tagline": null,
-    "direction": null,
-    "fonts": null,
-    "palette": null,
-    "notes": "Filled in after the owner picks a name and direction in Phase 2. See docs/revamp/DIRECTION.md and BRAND.md."
+    "name": "Teasel",
+    "tagline": "Made slowly, to stay.",
+    "direction": "Umber (docs/revamp/DIRECTION.md)",
+    "colors": {
+      "primary": "#2A1F17",
+      "secondary": "#6A5A4C",
+      "background": "#EAE3D7",
+      "surface": "#E1D8C9",
+      "text": "#2A1F17",
+      "accent": "#B08A72",
+      "dark": "#3A2A1F"
+    },
+    "fonts": {
+      "heading": "Fraunces",
+      "body": "Hanken Grotesk",
+      "mono": "Fragment Mono"
+    },
+    "tone": "quiet, warm, editorial; made by hand",
+    "logo": "wordmark only, lowercase teasel in Fraunces 400 soft",
+    "assets_folder": "public/brand/"
   }
 }
