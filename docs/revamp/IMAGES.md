@@ -156,15 +156,15 @@ Status values: todo, generated, pass, reject (with the reason). File is the save
 | 73 | L-04 | Lookbook | 1024x1536 portrait | pass | masters/p5-L-04.png |  |
 | 74 | L-05 | Lookbook | 1024x1536 portrait | pass | masters/p5-L-05.png |  |
 | 75 | L-06 | Lookbook | 1024x1536 portrait | pass | masters/p5-L-06.png |  |
-| 76 | L-07 | Lookbook | 1024x1536 portrait | | | |
-| 77 | L-08 | Lookbook | 1024x1536 portrait | | | |
+| 76 | L-07 | Lookbook | 1024x1536 portrait | pass | masters/p5-L-07-v2.png | second take; take 1 drew the bench without its end windows (masters/alt) |
+| 77 | L-08 | Lookbook | 1024x1536 portrait | pass | masters/p5-L-08.png |  |
 | 78 | L-09 | Lookbook | 1024x1536 portrait | pass | masters/p5-L-09.png |  |
 | 79 | L-10 | Lookbook | 1024x1536 portrait | pass | masters/p5-L-10.png |  |
-| 80 | J-01-T | Journal | 1536x1024 landscape | | | |
-| 81 | J-01-I1 | Journal | 1536x1024 landscape | | | |
-| 82 | J-01-I2 | Journal | 1024x1536 portrait | | | |
-| 83 | J-02-T | Journal | 1536x1024 landscape | | | |
-| 84 | J-02-I1 | Journal | 1536x1024 landscape | | | |
+| 80 | J-01-T | Journal | 1536x1024 landscape | pass | masters/p5-J-01-T.png |  |
+| 81 | J-01-I1 | Journal | 1536x1024 landscape | pass | masters/p5-J-01-I1.png |  |
+| 82 | J-01-I2 | Journal | 1024x1536 portrait | pass | masters/p5-J-01-I2.png |  |
+| 83 | J-02-T | Journal | 1536x1024 landscape | pass | masters/p5-J-02-T.png |  |
+| 84 | J-02-I1 | Journal | 1536x1024 landscape | pass | masters/p5-J-02-I1.png |  |
 | 85 | J-02-I2 | Journal | 1024x1536 portrait | | | |
 | 86 | J-03-T | Journal | 1536x1024 landscape | | | |
 | 87 | J-03-I1 | Journal | 1536x1024 landscape | | | |
@@ -175,9 +175,9 @@ Status values: todo, generated, pass, reject (with the reason). File is the save
 | 92 | J-05-T | Journal | 1536x1024 landscape | | | |
 | 93 | J-05-I1 | Journal | 1536x1024 landscape | | | |
 | 94 | J-05-I2 | Journal | 1024x1536 portrait | | | |
-| 95 | J-06-T | Journal | 1536x1024 landscape | | | |
+| 95 | J-06-T | Journal | 1536x1024 landscape | pass | masters/p5-J-06-T.png |  |
 | 96 | J-06-I1 | Journal | 1536x1024 landscape | | | |
-| 97 | J-06-I2 | Journal | 1024x1536 portrait | | | |
+| 97 | J-06-I2 | Journal | 1024x1536 portrait | pass | masters/p5-J-06-I2.png |  |
 | 98 | J-07-T | Journal | 1536x1024 landscape | | | |
 | 99 | J-07-I1 | Journal | 1536x1024 landscape | | | |
 | 100 | J-07-I2 | Journal | 1024x1536 portrait | | | |
