@@ -144,22 +144,22 @@ Status values: todo, generated, pass, reject (with the reason). File is the save
 | 61 | P-09-G4 | Product | 1024x1536 portrait | pass | masters/p5-P-09-G4.png |  |
 | 62 | P-09-G5 | Product | 1024x1536 portrait | pass | masters/p5-P-09-G5.png |  |
 | 63 | P-09-G6 | Product | 1024x1536 portrait | pass | masters/p5-P-09-G6.png |  |
-| 64 | H-01 | Home | 1536x1024 landscape | | | |
-| 65 | H-02 | Home | 1024x1536 portrait | | | |
-| 66 | H-03 | Home | 1024x1536 portrait | | | |
-| 67 | H-04 | Home | 1024x1536 portrait | | | |
-| 68 | H-05 | Home | 1024x1536 portrait | | | |
-| 69 | H-06 | Home | 1536x1024 landscape | | | |
-| 70 | L-01 | Lookbook | 1024x1536 portrait | | | |
-| 71 | L-02 | Lookbook | 1024x1536 portrait | | | |
-| 72 | L-03 | Lookbook | 1024x1536 portrait | | | |
-| 73 | L-04 | Lookbook | 1024x1536 portrait | | | |
-| 74 | L-05 | Lookbook | 1024x1536 portrait | | | |
-| 75 | L-06 | Lookbook | 1024x1536 portrait | | | |
+| 64 | H-01 | Home | 1536x1024 landscape | pass | masters/p5-H-01-v3.png | third take: left 35 percent clean shade for copy; takes 1 and 2 in masters/alt (chair in copy zone) |
+| 65 | H-02 | Home | 1024x1536 portrait | pass | masters/p5-H-02.png |  |
+| 66 | H-03 | Home | 1024x1536 portrait | pass | masters/p5-H-03.png |  |
+| 67 | H-04 | Home | 1024x1536 portrait | pass | masters/p5-H-04.png | second take; take 1 had a glassy loop artifact (masters/alt) |
+| 68 | H-05 | Home | 1024x1536 portrait | pass | masters/p5-H-05.png |  |
+| 69 | H-06 | Home | 1536x1024 landscape | pass | masters/p5-H-06.png | Hollin tusk tenons and Moor Stool match spec |
+| 70 | L-01 | Lookbook | 1024x1536 portrait | pass | masters/p5-L-01.png | |
+| 71 | L-02 | Lookbook | 1024x1536 portrait | pass | masters/p5-L-02.png |  |
+| 72 | L-03 | Lookbook | 1024x1536 portrait | pass | masters/p5-L-03.png |  |
+| 73 | L-04 | Lookbook | 1024x1536 portrait | pass | masters/p5-L-04.png |  |
+| 74 | L-05 | Lookbook | 1024x1536 portrait | pass | masters/p5-L-05.png |  |
+| 75 | L-06 | Lookbook | 1024x1536 portrait | pass | masters/p5-L-06.png |  |
 | 76 | L-07 | Lookbook | 1024x1536 portrait | | | |
 | 77 | L-08 | Lookbook | 1024x1536 portrait | | | |
-| 78 | L-09 | Lookbook | 1024x1536 portrait | | | |
-| 79 | L-10 | Lookbook | 1024x1536 portrait | | | |
+| 78 | L-09 | Lookbook | 1024x1536 portrait | pass | masters/p5-L-09.png |  |
+| 79 | L-10 | Lookbook | 1024x1536 portrait | pass | masters/p5-L-10.png |  |
 | 80 | J-01-T | Journal | 1536x1024 landscape | | | |
 | 81 | J-01-I1 | Journal | 1536x1024 landscape | | | |
 | 82 | J-01-I2 | Journal | 1024x1536 portrait | | | |
