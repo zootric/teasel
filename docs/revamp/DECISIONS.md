@@ -113,3 +113,7 @@ At the owner's request: the GitHub repository `zootric/Furniture` is now `zootri
 - Navigation: "Notes" for the journal and "Studio" for about, so no source page name survives. Routes keep their paths until Phase 6 decides on redirects.
 - Service claims: the site ships the versions without the invented claims (no included Fallow delivery and setup, no ten minute Hollin assembly) until the owner confirms the services are real. Same for the three day reply time and opening hours, which stay as demo placeholders a buyer edits.
 - Articles run 500 to 800 words; the Phase 6 article layout is sized for that body length.
+
+## D-021: no formal trademark or domain check (2026-12-14)
+
+The owner dropped the formal trademark and domain check for Teasel. D-015 rests on the earlier informal search, which found no furniture brand using the name.
