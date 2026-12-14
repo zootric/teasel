@@ -8,7 +8,20 @@ The session runs in a cloud container without the Claude in Chrome tools, so per
 
 ## D-002 Baseline tag (2026-12-14)
 
-`source-baseline` points at `52d7778` ("Match the reference on wide screens and add scroll-in reveals"), the last commit of the faithful copy, before any Stage A change. Run it beside the new site with:
+The baseline is commit `52d7778` ("Match the reference on wide screens and add scroll-in reveals"), the last commit of the faithful copy, before any Stage A change.
+
+- An annotated tag `source-baseline` was created locally. **The cloud session's git proxy refused to push tags** ("remote end hung up" on every attempt), while branch pushes worked.
+- As a fallback, a **branch** named `source-baseline` was pushed at the same commit. The original is safe on the remote either way.
+- **First Stage B task on the owner's machine:** turn it into a real tag, then remove the branch so the name is not ambiguous:
+
+```
+git fetch origin
+git tag -a source-baseline origin/source-baseline -m "Faithful copy before the revamp"
+git push origin refs/tags/source-baseline
+git push origin --delete source-baseline        # removes the branch, keeps the tag
+```
+
+Run the baseline beside the new site with:
 
 ```
 git worktree add ../furniture-source-baseline source-baseline
@@ -42,4 +55,4 @@ When Stage A started, the remote had a single branch, `claude/blissful-gauss-8ua
 1. Set `main` as the GitHub default branch.
 2. Point Vercel's production branch at `main`.
 
-Until then, Vercel production still follows `claude/blissful-gauss-8ua28l`, which stays at the pre-revamp site.
+Stage A also pushed its commits to `claude/blissful-gauss-8ua28l`, so both branches match. The live site is unchanged except for the Next.js patch; Stage A adds documents and scripts only. Until the owner switches it, Vercel production follows `claude/blissful-gauss-8ua28l`.

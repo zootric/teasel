@@ -16,7 +16,7 @@
 **Rule: Stage B runs only on the owner's computer,** with Claude in Chrome and ChatGPT working. Never run Stage B in a cloud session: design work without real image generation produces a downgrade.
 
 **What Stage B must do first:**
-1. `git checkout main && git pull`.
+1. `git checkout main && git pull`, then convert the `source-baseline` branch into a tag (commands in DECISIONS.md, D-002). Tags could not be pushed from the cloud session.
 2. Read `docs/revamp/PLAN.md`, then `AUDIT.md` section 10 (the quality bar), then `PARITY.md`.
 3. Preflight: confirm the Claude in Chrome tools load, and open one ChatGPT tab to confirm image generation works. If either fails, stop and report.
 4. Check which skills are installed (PLAN.md section 1). Stage A's container had none of the design or GSAP skills.
@@ -24,7 +24,7 @@
 
 **Gotchas:**
 - **Branches:** `main` was created in Stage A. Vercel production still deploys from `claude/blissful-gauss-8ua28l` until the owner points it at `main`, and the GitHub default branch may still be that branch (DECISIONS.md, D-008).
-- **Baseline tag:** `source-baseline` = the untouched copy. Run it beside the new site with a worktree (DECISIONS.md, D-002) for every side-by-side.
+- **Baseline:** `source-baseline` = the untouched copy at `52d7778`. It exists on the remote as a branch until Stage B makes it a tag. Run it beside the new site with a worktree (DECISIONS.md, D-002) for every side-by-side.
 - **Internal files:** `docs/revamp/` and `scripts/revamp/` name the source on purpose and must never ship in the sold version. The sold version needs a fresh repository or squashed history, and only with owner approval (D-004).
 - **Logo:** the source logo is **wordmark only.** The new logo must be wordmark only too, with the favicon built from its first letter (no invented icon).
 - **No live 3D:** the source has no WebGL, canvas or 3D models. Its "3D look" is rendered photography.
