@@ -11,7 +11,7 @@ A working studio at the end of the day. Low sun, walnut and linen, a dark warm f
 | Item | Spec |
 | --- | --- |
 | Name | Teasel. Wordmark lowercase `teasel`, Fraunces at 400, soft optical size, tight tracking, hand-kerned |
-| Tagline (working) | Made slowly, to stay. Final in BRAND.md |
+| Tagline | Made slowly, kept for good. (D-020) |
 | Ground | Oatmeal `#EAE3D7` |
 | Raised surface (mats) | `#E1D8C9` |
 | Ink | Walnut black `#2A1F17`, muted `#6A5A4C` |

@@ -106,3 +106,10 @@ Rust `#9A4A2B` fails the feeling profile (chroma 46, far too loud). The softer c
 ## D-019 Repository and Vercel renamed to Teasel (2026-12-14)
 
 At the owner's request: the GitHub repository `zootric/Furniture` is now `zootric/teasel` (GitHub redirects the old URL), the Vercel project `furniture` is now `teasel` (same project ID), and `teasel.vercel.app` is attached to production and serves. The package name is `teasel`. Production still deploys from `claude/blissful-gauss-8ua28l`, so teasel.vercel.app shows the old source site until the owner approves the revamp and production moves to `main` (D-008).
+
+## D-020 Copy calls (2026-12-14)
+
+- Tagline: "Made slowly, kept for good." It beats the working line, which echoed the source About page ("meant to stay").
+- Navigation: "Notes" for the journal and "Studio" for about, so no source page name survives. Routes keep their paths until Phase 6 decides on redirects.
+- Service claims: the site ships the versions without the invented claims (no included Fallow delivery and setup, no ten minute Hollin assembly) until the owner confirms the services are real. Same for the three day reply time and opening hours, which stay as demo placeholders a buyer edits.
+- Articles run 500 to 800 words; the Phase 6 article layout is sized for that body length.
