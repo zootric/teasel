@@ -222,9 +222,52 @@ The revamp may strengthen CTAs: add a CTA on About, make related products releva
 
 ## 9. Performance, accessibility and SEO
 
-Measured by the performance agent against the local production build. Lighthouse figures are simulated mobile and desktop throttling on localhost, so treat them as relative, not field data. INP cannot be measured by a Lighthouse navigation; TBT is the proxy. Full tables are in `docs/revamp/audit/perf-report.md`.
+Measured by the performance agent against the local production build. Lighthouse figures are simulated mobile and desktop throttling on localhost, so treat them as relative, not field data. INP cannot be measured by a Lighthouse navigation; TBT is the proxy. Full tables, per-route failing audits, tab order, heading outlines and tag tables are in `docs/revamp/audit/perf-report.md`.
 
-Measurement in progress at the time of this commit; the results replace this paragraph in the next commit.
+**Scores (Lighthouse 13.8, localhost, simulated throttling).**
+
+| Route | Mobile P / A / BP / SEO | Mobile LCP / TBT | Desktop P / A / BP / SEO | Desktop LCP |
+| --- | --- | --- | --- | --- |
+| / | 96 / 96 / 100 / 100 | 0.8 s / 240 ms | 100 / 96 / 100 / 100 | 0.2 s |
+| /shop | 98 / 96 / 100 / 100 | 2.4 s / 60 ms | 100 / 96 / 100 / 100 | 0.6 s |
+| /shop/oren-mirror | 100 / 93 / 100 / 100 | 1.3 s / 90 ms | 100 / 93 / 100 / 100 | 0.3 s |
+| /about | 99 / 96 / 100 / 100 | 2.2 s / 60 ms | 100 / 96 / 100 / 100 | 0.6 s |
+| /lookbook | 99 / 96 / 100 / 100 | 2.1 s / 80 ms | 100 / 96 / 100 / 100 | 0.5 s |
+| /blog | 95 / 96 / 100 / 100 | 2.2 s / 220 ms | 100 / 96 / 100 / 100 | 0.6 s |
+| /blog/on-quiet-forms | 99 / 96 / 100 / 100 | 0.8 s / 90 ms | 100 / 96 / 100 / 100 | 0.5 s |
+| /contact | 100 / 96 / 100 / 100 | 0.8 s / 70 ms | 100 / 96 / 100 / 100 | 0.2 s |
+| 404 (status rewritten to 200 so Lighthouse runs) | 99 / 100 / 100 / 58* | 0.8 s / 100 ms | 100 / 100 / 100 / 58* | 0.2 s |
+
+CLS is 0 on every route. TBT is noisy: repeat runs of `/` gave 240, 50 and 60 ms. *The 404's SEO score is an artefact of the proxy setup; its `noindex` is correct.
+
+**Performance problems.**
+- **Image-led pages sit close to the 2.5 s line:** mobile LCP is 2.1 to 2.4 s. No LCP image has `fetchpriority="high"`, and the LCP image on `/lookbook` is lazy-loaded.
+- **Cards hold LCP back:** the fade-up reveal on cards delays desktop LCP by about 0.8 s after the image has loaded.
+- **Every route** carries 27 to 29 KiB of unused JS, 14 KiB of legacy polyfills and one render-blocking 8 KB CSS file.
+- **Prefetching:** `/shop` prefetches every visible link (26 requests, 75 KB).
+- **Fonts and images:** fonts total 103 KB in 3 files. Served images are AVIF; the largest is the home hero at 36 KB. The source folder is 36.8 MB in 114 files, 34 of them byte-identical copies.
+
+**Accessibility (axe at 1440 and 390).**
+
+| Problem | Where | Measured |
+| --- | --- | --- |
+| Contrast fail | Every route except 404: "Join" | 2.35:1 |
+| Contrast fail | Taupe buttons | 2.6:1 |
+| Contrast fail | Lookbook chips | 2.97:1 |
+| Contrast fail | Unfilled statement words | 1.22:1 |
+| `aria-hidden-focus` | Duplicated gallery-strip buttons | 6 nodes |
+| `label-content-name-mismatch` | Lookbook and strip tiles, phone width | 11 nodes |
+
+What passes: a visible 2 px focus ring on the first 15 tab stops, one h1 per route with no skipped levels, alt text present or correctly empty, and reduced motion showing all content.
+
+**SEO.**
+- No canonical, no `og:url`, no sitemap.xml, no robots.txt, no structured data.
+- No manifest, apple-touch-icon or favicon.ico.
+- `/shop`, `/about`, `/lookbook`, `/blog` and `/contact` reuse the site-wide OG title and description.
+- In this local build, the OG image URLs point at `http://localhost:3000` because no site URL was set. On Vercel the production domain is used, which was fixed earlier.
+- Fine: titles, descriptions, `lang="en"`, and the 404's status and `noindex`.
+
+**What the revamp must beat:** fix all of the above. Contrast is the main gap. The new site must reach Lighthouse 90+ and LCP under 2.5 s with its final, heavier imagery. It must also render the LCP image eagerly with `fetchpriority="high"` and never put it behind a reveal.
 
 ## 10. Quality bar (the new site must match or beat every line)
 
@@ -235,7 +278,7 @@ Measurement in progress at the time of this commit; the results replace this par
 5. **Layouts:** phone, tablet and desktop each designed separately; a 1440 px frame (or a new deliberate max width) with full-bleed photographic sections; no horizontal overflow at 320 to 2560 px.
 6. **Components:** every component in the section 4 inventory exists, with at least the states listed, plus loading and empty states the source lacks.
 7. **Brand:** wordmark-only logo structure (the favicon uses the wordmark's first letter); a full favicon set (svg, ico, 16, 32, 180, 192, 512 maskable) and manifest, which the source lacks.
-8. **Accessibility:** zero axe violations, AA contrast everywhere, visible focus on every control, reduced motion that still looks finished.
+8. **Accessibility:** zero axe violations (the source has 4 rule types failing), AA contrast everywhere including buttons, chips and scroll-filled text, visible focus on every control, reduced motion that still looks finished.
 9. **Performance (with final images):** Lighthouse 90+ in all four categories on mobile and desktop, LCP under 2.5 s, CLS under 0.1, TBT under 200 ms, hero images under 250 KB.
 10. **SEO:** unique titles and descriptions, canonical URLs, OG and Twitter images on the new brand, sitemap.xml, robots.txt, and structured data (Organization, Product, Article, BreadcrumbList), all of which the source lacks or only partly has.
 11. **Zero traces** of the source name, copy, file names, alt text, comments, domains or images.
