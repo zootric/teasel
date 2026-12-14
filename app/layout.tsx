@@ -1,5 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Fragment_Mono, Fraunces, Hanken_Grotesk } from "next/font/google";
+import { ConnectionStatus } from "@/components/layout/ConnectionStatus";
+import { defaultDescription, defaultTitle, ogImage, siteName, siteUrl } from "@/lib/site";
 import "./globals.css";
 
 /*
@@ -44,50 +46,69 @@ const fragmentMono = Fragment_Mono({
   fallback: ["ui-monospace", "SFMono-Regular", "Menlo", "monospace"],
 });
 
-const description =
-  "Arlow designs calm, made-to-order furniture and objects in solid oak, ash and walnut. Built by hand, finished in natural oils, made to last.";
-
-// Absolute base for Open Graph URLs: an explicit site URL, else the Vercel production domain, else local dev.
-const vercelHost = process.env.VERCEL_PROJECT_PRODUCTION_URL ?? process.env.VERCEL_URL;
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? (vercelHost ? `https://${vercelHost}` : "http://localhost:3000");
-
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Arlow | Quiet, Handmade Solid Wood Furniture",
-    template: "%s | Arlow",
+    default: defaultTitle,
+    template: `%s · ${siteName}`,
   },
-  description,
-  applicationName: "Teasel",
+  description: defaultDescription,
+  applicationName: siteName,
   manifest: "/manifest.webmanifest",
+  alternates: { canonical: "/" },
+  // favicon.ico and apple-icon.png come from the file conventions in app/. The walnut tile with the linen t
+  // reads on light and dark tab strips (BRAND.md section 3); the oatmeal set stays in public/brand/favicon.
   icons: {
     icon: [
       { url: "/icons/icon.svg", type: "image/svg+xml" },
       { url: "/icons/favicon-32.png", sizes: "32x32", type: "image/png" },
       { url: "/icons/favicon-16.png", sizes: "16x16", type: "image/png" },
     ],
-    shortcut: "/favicon.ico",
-    apple: [{ url: "/apple-icon.png", sizes: "180x180", type: "image/png" }],
   },
   openGraph: {
-    title: "Arlow | Quiet, Handmade Solid Wood Furniture",
-    description,
-    images: ["/images/brand/og.png"],
+    type: "website",
+    siteName,
+    locale: "en_CA",
+    title: defaultTitle,
+    description: defaultDescription,
+    images: [ogImage],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: defaultTitle,
+    description: defaultDescription,
+    images: [{ url: ogImage.url, alt: ogImage.alt }],
   },
 };
 
 export const viewport: Viewport = {
   themeColor: "#EAE3D7",
+  colorScheme: "light",
 };
+
+/**
+ * Runs before first paint. On the home page, once per session, it switches on the header logo reveal
+ * (CSS in globals.css, BRAND.md section 4). Without JavaScript, or under reduced motion, nothing is set
+ * and the wordmark is simply present.
+ */
+const logoRevealScript = `(function(){try{if(location.pathname==="/"&&!matchMedia("(prefers-reduced-motion: reduce)").matches&&!sessionStorage.getItem("teasel-logo")){sessionStorage.setItem("teasel-logo","1");document.documentElement.setAttribute("data-logo-reveal","run")}}catch(e){}})();`;
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={`${fraunces.variable} ${frauncesItalic.variable} ${hanken.variable} ${fragmentMono.variable}`}>
+    <html
+      lang="en"
+      suppressHydrationWarning
+      className={`${fraunces.variable} ${frauncesItalic.variable} ${hanken.variable} ${fragmentMono.variable}`}
+    >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: logoRevealScript }} />
+      </head>
       <body>
         <noscript>
           <style>{`.blur-text-char,.reveal{opacity:1!important;animation:none!important;transform:none!important}`}</style>
         </noscript>
         {children}
+        <ConnectionStatus />
       </body>
     </html>
   );

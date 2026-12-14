@@ -115,13 +115,13 @@
   --text-copy: clamp(14px, 13.6px + 0.1vw, 15px);
   --text-copy--line-height: 1.5;
   --text-copy--letter-spacing: 0;
-  --text-nav: clamp(15px, 14.6px + 0.1vw, 16px);
+  --text-nav: 14px;
   --text-nav--line-height: 1.2;
   --text-nav--letter-spacing: 0.005em;
-  --text-label: 13px;
+  --text-label: 16px;
   --text-label--line-height: 1.3;
-  --text-label--letter-spacing: 0.08em;
-  --text-small: 13px;
+  --text-label--letter-spacing: 0.02em;
+  --text-small: 12px;
   --text-small--line-height: 1.5;
   --text-small--letter-spacing: 0.01em;
   --text-price: clamp(14px, 13.6px + 0.1vw, 16px);
@@ -140,17 +140,7 @@
   --text-logo--line-height: 1;
   --text-logo--letter-spacing: -0.045em;
 
-  /* ---------- Radius: 0 to 2 px only ---------- */
-  --radius-*: initial;
-  --radius: 2px;
-  --radius-none: 0;
-  --radius-xs: 1px;
-  --radius-sm: 1px;
-  --radius-md: 2px;
-  --radius-lg: 2px;
-  --radius-xl: 2px;
-  --radius-2xl: 2px;
-  --radius-3xl: 2px;
+  /* ---------- Radius: the source scale (Tailwind defaults): rounded 4 px, rounded-lg 8 px, rounded-2xl 16 px ---------- */
 
   /* ---------- Depth: none. Depth comes from mats and photographs. ---------- */
   --shadow-*: initial;
@@ -164,7 +154,7 @@
   --space-mat-caption: 14px;
 
   /* ---------- Motion ---------- */
-  --ease-quiet: cubic-bezier(0.22, 0.61, 0.36, 1); /* soft settle: default for everything */
+  --ease-quiet: cubic-bezier(0.44, 0, 0.56, 1); /* the source easing */
   --ease-inout: cubic-bezier(0.45, 0.05, 0.25, 1); /* symmetrical: header theme, panels */
   --ease-lift: cubic-bezier(0.2, 0.6, 0.2, 1); /* the board's image lift */
 
@@ -174,26 +164,31 @@
   --duration-slow: 600ms;
   --duration-slower: 900ms;
 
-  --motion-glyph-duration: 850ms; /* letter blur-in, per glyph (source 700) */
-  --motion-glyph-stagger: 32ms; /* (source 28) */
-  --motion-glyph-blur: 6px; /* (source 10) */
-  --motion-glyph-rise: 8px; /* (source 10) */
-  --motion-reveal-duration: 900ms; /* fade-up reveal (source 600) */
+  --motion-glyph-duration: 700ms; /* letter blur-in, per glyph (source) */
+  --motion-glyph-stagger: 28ms;
+  --motion-glyph-blur: 10px;
+  --motion-glyph-rise: 10px;
+  --motion-reveal-duration: 600ms; /* fade-up reveal (source) */
   --motion-row-stagger: 80ms; /* optional offset per column inside one grid row, capped at 240 ms */
-  --motion-reveal-scale: 0.55; /* multiplies the component's rise: 30 px becomes 16 px (source 30) */
-  --motion-wordfill-duration: 400ms; /* (source 300) */
-  --motion-card-duration: 600ms; /* mat tone and image lift (source 500) */
+  --motion-reveal-scale: 1; /* multiplies the component's rise (source 30 px) */
+  --motion-wordfill-duration: 300ms;
+  --motion-card-duration: 500ms; /* card veil and label, mat tone (source 500) */
   --motion-card-lift: 4px;
-  --motion-nav-roll-duration: 600ms; /* (source 500) */
-  --motion-header-theme-duration: 500ms; /* (source 300) */
-  --motion-strip-duration: 90s; /* gallery strip loop (source 60 s) */
-  --motion-lightbox-duration: 450ms; /* (source 300) */
-  --motion-chip-duration: 400ms; /* (source 300) */
-  --motion-journal-duration: 1100ms; /* image scale 1.02 (source 700) */
-  --motion-arrow-duration: 400ms; /* (source 300) */
-  --motion-link-duration: 400ms; /* footer and text links (source 300) */
-  --motion-panel-duration: 240ms; /* phone menu and cart panels (source instant) */
+  --motion-nav-roll-duration: 500ms;
+  --motion-header-theme-duration: 300ms;
+  --motion-strip-duration: 60s; /* gallery strip loop (source) */
+  --motion-lightbox-duration: 300ms;
+  --motion-chip-duration: 300ms;
+  --motion-journal-duration: 700ms; /* image scale 1.02 (source) */
+  --motion-arrow-duration: 300ms;
+  --motion-link-duration: 300ms; /* footer and text links (source) */
+  --motion-panel-duration: 120ms; /* phone menu and enquiry panels (source: instant) */
   --motion-skeleton-duration: 1600ms;
+  --motion-logo-duration: 900ms; /* header wordmark reveal, per letter (BRAND.md section 4) */
+  --motion-logo-stagger: 70ms;
+  --motion-logo-delay: 150ms;
+  --motion-logo-blur: 8px;
+  --motion-logo-rise: 6px;
 }
 
 :root {
@@ -215,7 +210,7 @@
 @media (min-width: 810px) {
   :root {
     --header-height: 57px;
-    --margin: 40px;
+    --margin: 20px;
     --gutter: 20px;
     --section-y: 88px;
   }
@@ -223,8 +218,8 @@
 
 @media (min-width: 1200px) {
   :root {
-    --margin: 64px;
-    --gutter: 24px;
+    --margin: 20px;
+    --gutter: 20px;
     --section-y: 112px;
   }
 }
@@ -596,9 +591,252 @@
     border-radius: 1px;
     animation: skeleton-pulse var(--motion-skeleton-duration) var(--ease-inout) infinite;
   }
+
+  /* ---------- Mat: keyboard focus and press ---------- */
+  /* Keyboard focus also takes the hover tone so the focused card is clearly identified. */
+  a.mat:focus-visible,
+  button.mat:focus-visible {
+    background-color: var(--color-sunken);
+  }
+  a.mat:focus-visible .mat-muted,
+  button.mat:focus-visible .mat-muted {
+    color: var(--color-ink-muted-strong);
+  }
+
+  /* Pressed: the mat darkens within 120 ms and the photograph is back at rest, on every device. */
+  a.mat:active,
+  button.mat:active {
+    background-color: var(--color-sunken);
+    transition-duration: var(--duration-instant);
+  }
+  a.mat:active .mat-media > img,
+  button.mat:active .mat-media > img {
+    transform: none;
+  }
+
+  /* ---------- Buttons: the source's compact filled button, 8 px radius, small uppercase label ---------- */
+  .btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 11px 24px;
+    overflow: hidden;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: center;
+    font-family: var(--font-sans);
+    font-weight: 500;
+    font-size: var(--text-label);
+    line-height: 1.2;
+    letter-spacing: var(--text-label--letter-spacing);
+    text-transform: uppercase;
+    transition:
+      background-color var(--motion-link-duration) var(--ease-quiet),
+      border-color var(--motion-link-duration) var(--ease-quiet),
+      color var(--motion-link-duration) var(--ease-quiet);
+  }
+  .btn:active {
+    transition-duration: var(--duration-instant);
+  }
+
+  .btn-primary {
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+  }
+  .btn-primary:active {
+    background-color: var(--color-accent-active);
+  }
+  .btn-secondary {
+    background-color: transparent;
+    border-color: var(--color-border-strong);
+    color: var(--color-ink);
+  }
+  .btn-secondary:active {
+    background-color: var(--color-sunken);
+  }
+  .btn-secondary-dark {
+    background-color: transparent;
+    border-color: color-mix(in srgb, var(--color-lamplight) 70%, transparent);
+    color: var(--color-lamplight);
+  }
+  .btn-secondary-dark:active {
+    background-color: color-mix(in srgb, var(--color-lamplight) 20%, transparent);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .btn-primary:hover {
+      background-color: var(--color-accent-hover);
+    }
+    .btn-secondary:hover {
+      background-color: var(--color-raised);
+    }
+    .btn-secondary-dark:hover {
+      background-color: color-mix(in srgb, var(--color-lamplight) 12%, transparent);
+    }
+  }
+
+  /* Disabled keeps the button in the tab order (aria-disabled) and drops hover. */
+  .btn[aria-disabled="true"] {
+    cursor: default;
+  }
+  .btn-primary[aria-disabled="true"] {
+    background-color: var(--color-sunken);
+    color: var(--color-ink-muted-strong);
+  }
+  .btn-secondary[aria-disabled="true"] {
+    background-color: transparent;
+    color: var(--color-ink-muted);
+    border-color: var(--color-ink-muted);
+  }
+  .btn-secondary-dark[aria-disabled="true"] {
+    background-color: transparent;
+    color: var(--color-cream-muted);
+  }
+
+  /* Loading: a 2 px bar sweeps along the bottom edge. Transform only. */
+  .btn[aria-busy="true"]::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 40%;
+    height: 2px;
+    background: currentColor;
+    animation: btn-sweep 1200ms var(--ease-inout) infinite;
+  }
+  .btn-primary[aria-busy="true"] {
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+  }
+
+  /* ---------- Text link (DESIGN.md 9.10) ---------- */
+  .text-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 2px;
+    cursor: pointer;
+  }
+  /* The 44 px tap target is extended invisibly so the compact source look is kept. */
+  .text-link::before {
+    content: "";
+    position: absolute;
+    inset: -12px -4px;
+  }
+  .text-link:not(.text-link-inline) {
+    font-family: var(--font-sans);
+    font-weight: 500;
+    font-size: var(--text-label);
+    line-height: 1.2;
+    letter-spacing: var(--text-label--letter-spacing);
+    text-transform: uppercase;
+  }
+  .text-link-label {
+    position: relative;
+    display: inline-block;
+    padding-bottom: 4px;
+  }
+  /* A 40 percent hairline at rest, and a full strength line that draws over it from the left. */
+  .text-link-label::before,
+  .text-link-label::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 1px;
+    background: currentColor;
+  }
+  .text-link-label::before {
+    opacity: 0.4;
+  }
+  .text-link-label::after {
+    transform: scaleX(0);
+    transform-origin: left center;
+    transition: transform var(--motion-link-duration) var(--ease-quiet);
+  }
+  .text-link:focus-visible .text-link-label::after,
+  .text-link:active .text-link-label::after {
+    transform: scaleX(1);
+  }
+  .text-link-icon {
+    transition: transform var(--motion-arrow-duration) var(--ease-quiet);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .text-link:hover .text-link-label::after {
+      transform: scaleX(1);
+    }
+    .text-link:hover .text-link-icon {
+      transform: translate(2px, -2px);
+    }
+  }
+  /* Inside running text: a real underline that wraps across lines, strengthening on hover. */
+  .text-link-inline {
+    display: inline;
+    padding: 0;
+  }
+  .text-link-inline::before {
+    display: none;
+  }
+  .text-link-inline .text-link-label {
+    display: inline;
+    padding-bottom: 0;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+    text-decoration-color: color-mix(in srgb, currentColor 40%, transparent);
+    transition: text-decoration-color var(--motion-link-duration) var(--ease-quiet);
+  }
+  .text-link-inline .text-link-label::before,
+  .text-link-inline .text-link-label::after {
+    display: none;
+  }
+  .text-link-inline:hover .text-link-label,
+  .text-link-inline:focus-visible .text-link-label {
+    text-decoration-color: currentColor;
+  }
+
+  /* ---------- Header wordmark reveal (BRAND.md section 4) ---------- */
+  /* Switched on before first paint by the script in app/layout.tsx, home page, once per session. */
+  html[data-logo-reveal] .logo-glyph {
+    animation: logo-in var(--motion-logo-duration) var(--ease-quiet) both;
+    animation-delay: calc(var(--motion-logo-delay) + var(--i, 0) * var(--motion-logo-stagger));
+  }
+
+  /* Panels and overlays that fade in. */
+  .anim-panel {
+    animation: fade-in var(--motion-panel-duration) var(--ease-inout) both;
+  }
+  .anim-lightbox {
+    animation: fade-in var(--motion-lightbox-duration) var(--ease-quiet) both;
+  }
 }
 
 /* ---------- Motion ---------- */
+@keyframes btn-sweep {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(250%);
+  }
+}
+
+@keyframes logo-in {
+  from {
+    opacity: 0;
+    filter: blur(var(--motion-logo-blur));
+    transform: translateY(var(--motion-logo-rise));
+  }
+  to {
+    opacity: 1;
+    filter: blur(0);
+    transform: none;
+  }
+}
 @keyframes blur-in {
   from {
     opacity: 0;
@@ -680,6 +918,16 @@
   .skeleton {
     animation: none !important;
   }
+  .anim-panel,
+  .anim-lightbox,
+  html[data-logo-reveal] .logo-glyph {
+    animation: none !important;
+  }
+  .btn[aria-busy="true"]::after {
+    animation: none !important;
+    width: 100%;
+    opacity: 0.5;
+  }
   .reveal[data-shown] {
     opacity: 1 !important;
     transform: none !important;
@@ -688,5 +936,135 @@
   *::before,
   *::after {
     transition-duration: 0.01ms !important;
+  }
+}
+
+/* ==========================================================================
+   editorial pages: notes, article, lookbook, studio, contact
+   Owned by the editorial pages stream. Unlayered on purpose: it sits after the
+   component layer and only refines it. Transform, opacity and tone only.
+   ========================================================================== */
+
+/* A "Read the note" label inside a notes row follows the row: it draws its underline when the row is hovered or focused. */
+a.note-row:focus-visible .text-link-label::after,
+a.note-row:active .text-link-label::after {
+  transform: scaleX(1);
+}
+@media (hover: hover) and (pointer: fine) {
+  a.note-row:hover .text-link-label::after {
+    transform: scaleX(1);
+  }
+}
+
+/* Pull quote in a note: Fraunces italic, set a step under the statement role, with a hairline above. */
+.article-quote {
+  font-family: var(--font-statement);
+  font-style: italic;
+  font-weight: 300;
+  font-size: clamp(24px, 20.5px + 0.9vw, 32px);
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  font-variation-settings: "SOFT" 100;
+  font-optical-sizing: auto;
+  text-wrap: balance;
+  hanging-punctuation: first last;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  a.note-row .mat-media > img,
+  a.note-row img {
+    transition: none;
+    transform: none !important;
+  }
+}
+
+/* ---------- commerce pages: product gallery strip and enquiry form fields ---------- */
+@layer components {
+  /* Gallery strip (source marquee). Full bleed, first frame at the screen edge, 373 px frames with a 20 px gap. */
+  .strip {
+    overflow: hidden;
+  }
+  .strip-track {
+    display: flex;
+    width: max-content;
+    animation: marquee var(--motion-strip-duration) linear infinite;
+  }
+  /* Each frame carries its own gap as padding, so the half-way point of the loop is exact. */
+  .strip-item {
+    flex: none;
+    width: 393px;
+    padding-right: 20px;
+  }
+  .strip:hover .strip-track,
+  .strip:focus-within .strip-track,
+  .strip:active .strip-track,
+  .strip[data-paused="true"] .strip-track {
+    animation-play-state: paused;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .strip {
+      overflow-x: auto;
+      scroll-snap-type: x proximity;
+    }
+    .strip-track {
+      animation: none;
+    }
+    .strip-item {
+      scroll-snap-align: start;
+    }
+    .strip-copy {
+      display: none;
+    }
+  }
+
+  /* Form fields: the source newsletter field language, a hairline underline on a clear ground, 48 px high, 16 px text. */
+  .field-label {
+    display: block;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 1.3;
+    color: var(--color-ink);
+  }
+  .field-control {
+    display: block;
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 0;
+    background-color: transparent;
+    border: 0;
+    border-bottom: 1px solid var(--color-border-strong);
+    border-radius: 0;
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 16px;
+    line-height: 1.4;
+    transition: border-color var(--motion-chip-duration) var(--ease-quiet);
+  }
+  .field-control::placeholder {
+    color: var(--color-ink-muted);
+    opacity: 1;
+  }
+  textarea.field-control {
+    min-height: 120px;
+    resize: vertical;
+  }
+  .field-select {
+    appearance: none;
+    padding-right: 44px;
+    cursor: pointer;
+  }
+  .field-control:focus-visible {
+    border-bottom-color: var(--color-ink);
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+  .field-control[aria-invalid="true"] {
+    border-bottom: 2px solid var(--color-error);
+    padding-bottom: 11px;
+  }
+  .field-control:disabled {
+    color: var(--color-ink-muted-strong);
+    border-bottom-style: dashed;
+    cursor: default;
   }
 }

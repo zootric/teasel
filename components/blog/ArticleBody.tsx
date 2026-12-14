@@ -1,4 +1,4 @@
-import Image from "next/image";
+import { MediaImage } from "@/components/ui/MediaImage";
 import type { ArticleBlock, InlineText } from "@/data/types";
 
 function Inline({ content }: { content: InlineText[] }) {
@@ -6,7 +6,8 @@ function Inline({ content }: { content: InlineText[] }) {
     <>
       {content.map((part, i) =>
         part.bold ? (
-          <strong key={i} className="font-bold">
+          // Hanken is loaded at 400 and 500 only, so emphasis is medium weight, never a synthesised bold.
+          <strong key={i} className="font-medium">
             {part.text}
           </strong>
         ) : (
@@ -18,8 +19,8 @@ function Inline({ content }: { content: InlineText[] }) {
 }
 
 /**
- * Spacing follows the reference rich text: paragraphs sit 20px apart, headings open
- * 40px of space, while sub-headings, pull quotes and lists run straight on.
+ * Spacing follows the source rich text: paragraphs sit 20px apart, headings open 40px of space,
+ * while sub-headings, pull quotes and lists run straight on.
  */
 function spacing(block: ArticleBlock, previous: ArticleBlock | undefined) {
   if (!previous) return "";
@@ -30,7 +31,7 @@ function spacing(block: ArticleBlock, previous: ArticleBlock | undefined) {
     case "h3":
     case "quote":
     case "list":
-      return previous.type === "image" ? "mt-10" : "";
+      return previous.type === "image" ? "mt-10" : "mt-5";
     default:
       return previous.type === "image" ? "mt-10" : "mt-5";
   }
@@ -51,44 +52,47 @@ export function ArticleBody({ blocks }: { blocks: ArticleBlock[] }) {
           case "quote":
             return (
               <blockquote key={i} className={className}>
-                <p>
+                <p className="article-quote">
                   <Inline content={block.content} />
                 </p>
               </blockquote>
             );
           case "h2":
             return (
-              <h2 key={i} className={`text-[28px] font-light leading-[1.2] tracking-[-0.04em] tablet:text-[32px] desktop:text-[40px] ${className}`}>
+              <h2
+                key={i}
+                className={`font-display text-[28px] font-light leading-[1.2] tracking-[-0.02em] tablet:text-[32px] desktop:text-[40px] ${className}`}
+              >
                 <Inline content={block.content} />
               </h2>
             );
           case "h3":
             return (
-              <h3 key={i} className={`text-[16px] leading-[1.3] tracking-normal ${className}`}>
+              <h3 key={i} className={`type-nav ${className}`}>
                 <Inline content={block.content} />
               </h3>
             );
-          case "list":
+          case "list": {
+            const List = block.ordered ? "ol" : "ul";
             return (
-              <ul key={i} className={`list-disc pl-5 ${className}`}>
+              <List key={i} className={`pl-5 marker:text-muted ${block.ordered ? "list-decimal" : "list-disc"} ${className}`}>
                 {block.items.map((item, j) => (
                   <li key={j}>
                     <Inline content={item} />
                   </li>
                 ))}
-              </ul>
+              </List>
             );
+          }
           case "image":
             return (
-              <Image
+              <div
                 key={i}
-                src={block.src}
-                alt={block.alt}
-                width={block.width}
-                height={block.height}
-                sizes="(min-width: 840px) 800px, 100vw"
-                className={`h-auto w-full rounded-lg ${className}`}
-              />
+                className={`relative w-full overflow-hidden rounded-lg bg-raised ${className}`}
+                style={{ aspectRatio: `${block.width} / ${block.height}` }}
+              >
+                <MediaImage src={block.src} alt={block.alt} sizes="(min-width: 840px) 800px, 100vw" />
+              </div>
             );
         }
       })}

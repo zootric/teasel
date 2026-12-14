@@ -4,14 +4,16 @@ import { PageHeading } from "@/components/ui/PageHeading";
 
 export const metadata: Metadata = {
   title: "Lookbook",
-  description: "Arlow pieces styled in real homes and in the workshop.",
+  description:
+    "Nine Common Ground pieces in the rooms they are made for, from the long table to the front door, and the workshop bench where each one begins. Ten photographs.",
+  alternates: { canonical: "/lookbook" },
 };
 
 export default function LookbookPage() {
   return (
     <>
-      <PageHeading title="Gallery" />
-      <section aria-label="Lookbook" className="frame px-5 pb-20 pt-[60px] tablet:pt-20">
+      <PageHeading title="The rooms" />
+      <section aria-label="Lookbook" className="frame page-margin pb-20 pt-[60px] tablet:pt-20">
         <LookbookGallery />
       </section>
     </>

@@ -6,7 +6,7 @@ type PageHeadingProps = {
   className?: string;
 };
 
-/** Large letter-spaced page title, optional one-line intro, and closing rule. */
+/** Page title in the display role, an optional one sentence intro, and a closing hairline rule. */
 export function PageHeading({ title, intro, className = "" }: PageHeadingProps) {
   return (
     <div className={`frame px-5 pt-[var(--page-top)] ${className}`}>

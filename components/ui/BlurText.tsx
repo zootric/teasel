@@ -10,7 +10,8 @@ type BlurTextProps = {
 };
 
 /**
- * Letter-by-letter blur-in reveal used for display headings on the reference.
+ * Letter-by-letter blur-in for display headings: 850 ms per glyph, 32 ms stagger, once, on entering the
+ * viewport (timings are tokens in globals.css). Reduced motion shows the heading at once.
  * The heading is labelled with the full string; the individually animated glyphs are hidden from assistive tech.
  */
 export function BlurText({ text, as: Tag = "h2", className = "", id }: BlurTextProps) {

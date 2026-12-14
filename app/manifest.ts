@@ -1,12 +1,13 @@
 import type { MetadataRoute } from "next";
 
-// Brand: docs/revamp/BRAND.md. Icons are the wordmark's first letter on walnut.
+// Brand: docs/revamp/BRAND.md section 3. Icons are the wordmark's first letter on walnut.
 export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Teasel",
     short_name: "Teasel",
-    description: "Made-to-order solid wood furniture, made slowly, to stay.",
+    description: "Solid wood furniture, made to order in white oak, ash and walnut. Made slowly, kept for good.",
     start_url: "/",
+    scope: "/",
     display: "standalone",
     background_color: "#EAE3D7",
     theme_color: "#3A2A1F",

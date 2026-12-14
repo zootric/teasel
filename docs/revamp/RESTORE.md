@@ -1,0 +1,12 @@
+# Structure restore brief (Phase 6, owner direction 2026-12-14)
+
+Owner direction, in substance: follow the source site's structure completely. Section designs, layouts, header and navbar, footer, cards, buttons, icons, animations and effects come from the source and may be improved, but must not be replaced with new inventions. The brand skin is Teasel: colours, fonts (Fraunces, Hanken Grotesk, Fragment Mono), wordmark, copy and photography. The result must feel like the same premium template structure in a new skin, not a word-for-word copy.
+
+How to work:
+- The source code is the git tag `source-baseline`. Read any file with `git show source-baseline:<path>` (for example `git show source-baseline:components/ui/MediaCard.tsx`, `git show source-baseline:app/(site)/page.tsx`, `git show source-baseline:app/globals.css`). Start each owned file from its source version: keep its JSX structure, grid, spacing, breakpoint behaviour, class layout, radii, effects and timings. Then swap in Teasel tokens, data, copy, images and fonts.
+- Visual reference of the source: `docs/revamp/audit/<page>@1440.full.jpg`, `@390.full.jpg`, and interaction states `docs/revamp/audit/state_*.jpg` (card hover, menu open, nav hover, lightbox, lookbook filter, newsletter error, cart open).
+- Keep what Teasel added that is functional and better: SEO and JSON-LD, metadata, enquiry form logic, accessibility (focus rings, 44 px targets, labels, aria), states (loading, error, empty, success), reduced motion, pending image fallbacks via MediaImage. Fit each addition into the source's visual language (hairline dividers, section headings, button style) rather than new boxes.
+- Drop the wave 2 "mat" padded card look where the source used full-bleed image cards. Use the source card: full-bleed photo with the source corner radius and the source hover (veil and sliding label). Tint the veil with walnut, not grey.
+- Typography: the source scale and placement stay; the faces are Teasel's (display Fraunces, body Hanken). Label and button text may be uppercase by CSS as in the source; strings in data stay sentence case.
+- Global copy rules still hold: no em or en dashes, no arrow glyphs after links or in buttons (drop the source's small arrow), no hyphenated UI words, no orphan words.
+- Do not git add, commit or push. Do not run next build or start a server. Run `npx tsc --noEmit` and eslint on your files.
