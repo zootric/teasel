@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phase 2: pick a name and a direction</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;1,6..72,300&family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..400,100;1,9..144,300,100&family=Archivo:wdth,wght@62..125,300..500&family=Instrument+Sans:wght@400;500&family=Hanken+Grotesk:wght@400;500&family=Source+Serif+4:wght@400&family=IBM+Plex+Mono&display=block" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { font-family: "Instrument Sans", sans-serif; background: #F4F3F0; color: #1d1d1b; padding: 64px 48px 96px; }
+  header { max-width: 1344px; margin: 0 auto 48px; display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: end; }
+  h1 { font-family: "Newsreader", serif; font-weight: 300; font-size: 56px; line-height: 1.05; letter-spacing: -.01em; }
+  header p { font-size: 16px; line-height: 1.55; color: #555; max-width: 560px; }
+  .cols { max-width: 1344px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+  .col { display: flex; flex-direction: column; }
+  .hero { position: relative; aspect-ratio: 3 / 2; overflow: hidden; }
+  .hero img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .tag { font-size: 12px; letter-spacing: .1em; text-transform: uppercase; margin: 20px 0 6px; color: #666; }
+  h2 { font-size: 30px; font-weight: 400; margin-bottom: 8px; }
+  .concept { font-size: 15px; line-height: 1.5; color: #444; min-height: 68px; }
+  .chips { display: flex; margin: 20px 0; height: 44px; }
+  .chips span { flex: 1; }
+  .wm { height: 110px; display: grid; place-items: center; font-size: 46px; }
+  .row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 12px; }
+  .row2 img { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; display: block; }
+  dl { margin-top: 20px; font-size: 14px; line-height: 1.45; display: grid; grid-template-columns: 96px 1fr; gap: 8px 12px; }
+  dt { color: #777; }
+  .score { margin-top: 20px; padding-top: 16px; border-top: 1px solid #d6d4cf; font-family: "IBM Plex Mono", monospace; font-size: 13px; line-height: 1.6; }
+  .open { margin-top: 16px; font-size: 14px; color: #1d1d1b; }
+  /* A */
+  .a .wm { background: #EEEDE8; color: #1E1F1C; font-family: "Newsreader", serif; font-weight: 300; letter-spacing: .14em; font-variation-settings: "opsz" 72; }
+  .a .row2 img { border-radius: 0; }
+  /* B */
+  .b .wm { background: #3A2A1F; color: #F4EDE0; font-family: "Fraunces", serif; font-variation-settings: "opsz" 144, "SOFT" 100; font-size: 60px; letter-spacing: -.03em; }
+  .b .row2 img { border: 10px solid #E1D8C9; border-radius: 2px; }
+  /* C */
+  .c .wm { background: #E9E6DD; color: #1C2326; font-family: "Archivo", sans-serif; font-variation-settings: "wdth" 125; font-weight: 500; font-size: 40px; letter-spacing: .04em; }
+  .c .row2 img { border-radius: 999px 999px 0 0; }
+  .names { max-width: 1344px; margin: 72px auto 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; border-top: 1px solid #d6d4cf; padding-top: 32px; }
+  .names h3 { font-family: "Newsreader", serif; font-weight: 300; font-size: 40px; }
+  .names .say { font-family: "IBM Plex Mono", monospace; font-size: 13px; color: #666; margin: 4px 0 12px; }
+  .names p { font-size: 14px; line-height: 1.5; color: #444; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Three directions,<br>one feeling</h1>
+  <p>All three keep the source's genre: a calm light ground, photo-led pages, light headings and a quiet accent. They differ in skin. Every photo here is a real ChatGPT image of the new collection. Open each board for the full system, page mocks at 1440 and 390, the source side by side and the feeling score.</p>
+</header>
+<div class="cols">
+  <section class="col a">
+    <div class="hero"><img src="web/p2-A-hero.jpg" alt="Direction A hero: a pale living room in north light"></div>
+    <div class="tag">Direction A</div>
+    <h2>Bleached</h2>
+    <p class="concept">A gallery of pale timber in north light. The page feels like a white room with one piece placed in it.</p>
+    <div class="chips"><span style="background:#EEEDE8"></span><span style="background:#F7F6F2"></span><span style="background:#1E1F1C"></span><span style="background:#8C9784"></span><span style="background:#2A2C28"></span></div>
+    <div class="wm">TEASEL</div>
+    <div class="row2"><img src="web/p2-A-product1.jpg" alt="Hollin Shelf"><img src="web/p2-A-product2.jpg" alt="Bramble Table"></div>
+    <dl><dt>Type</dt><dd>Newsreader light, Instrument Sans, IBM Plex Mono</dd><dt>Cards</dt><dd>Museum label: square corners, hairline, caption below</dd><dt>Hero</dt><dd>Light room, wordmark small, copy in the empty wall</dd><dt>Mood</dt><dd>Quiet, airy, exact</dd></dl>
+    <div class="score">Feeling score: 11 pass, 3 near, 1 miss<br>Miss fixed by a lighter sage fill tint</div>
+    <div class="open">Full board: board-a.html</div>
+  </section>
+  <section class="col b">
+    <div class="hero"><img src="web/p2-B-hero.jpg" alt="Direction B hero: a walnut console in low warm sun"></div>
+    <div class="tag">Direction B</div>
+    <h2>Umber</h2>
+    <p class="concept">A working studio at the end of the day. Low sun, walnut and linen, a dark warm frame around a light reading ground.</p>
+    <div class="chips"><span style="background:#EAE3D7"></span><span style="background:#E1D8C9"></span><span style="background:#2A1F17"></span><span style="background:#AE9B8C"></span><span style="background:#3A2A1F"></span></div>
+    <div class="wm">teasel</div>
+    <div class="row2"><img src="web/p2-B-product1.jpg" alt="Moor Stool"><img src="web/p2-B-product2.jpg" alt="Wren Board"></div>
+    <dl><dt>Type</dt><dd>Fraunces soft, Hanken Grotesk, Fragment Mono</dd><dt>Cards</dt><dd>Mat frame with a ledger of specs and dotted leaders</dd><dt>Hero</dt><dd>Dark warm room, light wordmark, closest to the source rhythm</dd><dt>Mood</dt><dd>Warm, grounded, handmade</dd></dl>
+    <div class="score">Feeling score: 11 pass, 4 near, 0 miss<br>with the clay accent (rust would miss)</div>
+    <div class="open">Full board: board-b.html</div>
+  </section>
+  <section class="col c">
+    <div class="hero"><img src="web/p2-C-hero.jpg" alt="Direction C hero: a sunlit dining room with crisp shadows"></div>
+    <div class="tag">Direction C</div>
+    <h2>Sunstone</h2>
+    <p class="concept">Stone rooms in hard Mediterranean sun. Architectural, crisp and calm, with the arch as the one recurring shape.</p>
+    <div class="chips"><span style="background:#E9E6DD"></span><span style="background:#F3F1EB"></span><span style="background:#1C2326"></span><span style="background:#A59C88"></span><span style="background:#23292B"></span></div>
+    <div class="wm">TEASEL</div>
+    <div class="row2"><img src="web/p2-C-product1.jpg" alt="Furrow Bench"><img src="web/p2-C-product2.jpg" alt="Linnet Rail"></div>
+    <dl><dt>Type</dt><dd>Archivo with width axis, Source Serif 4</dd><dt>Cards</dt><dd>Arched product frames, square buttons and chips</dd><dt>Hero</dt><dd>Bright room, expanded wordmark across the full width</dd><dt>Mood</dt><dd>Calm, crisp, architectural</dd></dl>
+    <div class="score">Feeling score: 8 pass, 6 near, 1 miss<br>Miss is the arch shape, deliberate</div>
+    <div class="open">Full board: board-c.html</div>
+  </section>
+</div>
+<div class="names">
+  <div><h3>Teasel</h3><div class="say">TEE-zel · 6 letters · 28 of 30</div><p>The field plant whose dried heads raised the nap on wool. Links craft, cloth and the quiet tone. No furniture brand found; a Vermont interior designer uses "Teaselwood".</p></div>
+  <div><h3>Kestin</h3><div class="say">KES-tin · 6 letters · 27 of 30</div><p>Coined, with a surname feel and the strongest stamp letters (K, T, N). Cleanest clash result of the fourteen names checked.</p></div>
+  <div><h3>Oskel</h3><div class="say">OSS-kel · 5 letters · 25 of 30</div><p>Coined, loosely echoing the Old Norse word for ash tree. Clean on clash. Risk: some will hear "Oskar".</p></div>
+</div>
+</body>
+</html>

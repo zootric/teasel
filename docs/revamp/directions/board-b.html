@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Direction B. Umber</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..600,0..100;1,9..144,300..600,0..100&family=Hanken+Grotesk:wght@400;500&family=Fragment+Mono&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ground:#EAE3D7; --mat:#E1D8C9; --mat-hover:#D5C9B6; --ink:#2A1F17; --muted:#6A5A4C;
+  --rust:#9A4A2B; --clay:#AE9B8C; --walnut:#3A2A1F; --light:#F4EDE0; --soft-light:#CDBFAB;
+  --hair:rgba(42,31,23,.22);
+  --display:"Fraunces",Georgia,serif; --text:"Hanken Grotesk",system-ui,sans-serif; --mono:"Fragment Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--ground);color:var(--ink);font-family:var(--text);font-weight:400;font-size:16px;line-height:1.6;overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.display{font-family:var(--display);font-weight:300;font-variation-settings:"SOFT" 100;letter-spacing:-.02em}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.label{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.wrap{max-width:1440px;margin:0 auto;padding:0 64px}
+section.b{padding:112px 0 0}
+.sec-head{display:grid;grid-template-columns:200px 1fr;gap:32px;margin-bottom:48px;align-items:baseline}
+.sec-head h2{font-family:var(--display);font-weight:300;font-size:44px;line-height:1.1;letter-spacing:-.02em;font-variation-settings:"SOFT" 100}
+.sec-head p{grid-column:2;max-width:64ch;color:var(--muted)}
+.note{font-size:14px;color:var(--muted);max-width:70ch}
+
+/* title band */
+.title{background:var(--walnut);color:var(--light);padding:88px 0 72px}
+.title .label{color:var(--soft-light)}
+.title h1{font-family:var(--display);font-weight:300;font-size:clamp(52px,8vw,112px);line-height:1;letter-spacing:-.03em;margin:24px 0 32px;font-variation-settings:"SOFT" 100}
+.title p.concept{font-family:var(--display);font-style:italic;font-weight:300;font-size:clamp(22px,2.4vw,32px);max-width:34ch;line-height:1.3;color:var(--light)}
+.moods{display:flex;gap:48px;margin-top:56px;flex-wrap:wrap}
+.moods span{font-family:var(--mono);font-size:14px;color:var(--soft-light);border-top:1px solid rgba(244,237,224,.35);padding-top:12px;min-width:120px}
+
+/* palette */
+.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.chip{background:var(--mat);padding:12px;border-radius:2px}
+.chip .sw{height:112px;border-radius:2px;border:1px solid var(--hair)}
+.chip h3{font-size:16px;font-weight:500;margin-top:12px}
+.chip .hex{font-family:var(--mono);font-size:14px}
+.chip p{font-size:14px;color:var(--muted);line-height:1.4;margin-top:4px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:12px 16px 12px 0;border-bottom:1px solid var(--hair);vertical-align:top;font-size:14px}
+th{font-weight:400;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.pair{display:flex;align-items:center;gap:12px}
+.pair i{display:inline-grid;place-items:center;width:56px;height:32px;border-radius:2px;font-style:normal;font-family:var(--display);font-size:18px;border:1px solid var(--hair)}
+.res{font-family:var(--mono)}
+.ok{color:#2F5A2B} .bad{color:#8A2B1B}
+.tag{font-family:var(--mono);font-size:12px;padding:2px 8px;border-radius:2px;border:1px solid currentColor;white-space:nowrap}
+.tbl-wrap{overflow-x:auto}
+
+/* type */
+.spec-row{display:grid;grid-template-columns:200px 1fr 260px;gap:32px;padding:32px 0;border-top:1px solid var(--hair);align-items:baseline}
+.spec-row .meta{font-family:var(--mono);font-size:13px;color:var(--muted);line-height:1.5}
+.spec-row .role{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.h1s{font-size:96px;line-height:1;letter-spacing:-.03em}
+.h2s{font-size:48px;line-height:1.1}
+.leads{font-size:22px;line-height:1.5;max-width:52ch}
+.stm{font-family:var(--display);font-style:italic;font-weight:300;font-size:36px;line-height:1.25;max-width:26ch;font-variation-settings:"SOFT" 100}
+.ledger{max-width:420px}
+.ledger li{list-style:none;display:flex;align-items:baseline;gap:8px;font-size:14px;padding:6px 0}
+.ledger .k{white-space:nowrap}
+.ledger .dots{flex:1;border-bottom:2px dotted rgba(42,31,23,.45);transform:translateY(-4px);min-width:16px}
+.ledger .v{font-family:var(--mono);font-variant-numeric:tabular-nums;white-space:nowrap}
+.price{font-family:var(--mono);font-size:28px;font-variant-numeric:tabular-nums}
+
+/* wordmarks */
+.wm-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.wm{padding:56px 32px;border-radius:2px;display:grid;place-items:center}
+.wm span{font-family:var(--display);font-weight:400;font-size:88px;letter-spacing:-.045em;line-height:1;font-variation-settings:"SOFT" 100,"opsz" 144}
+.wm.g{background:var(--mat);color:var(--ink)} .wm.d{background:var(--walnut);color:var(--light)}
+.wm-extra{display:flex;gap:48px;align-items:center;margin-top:24px;flex-wrap:wrap}
+.fav{width:64px;height:64px;background:var(--walnut);color:var(--light);border-radius:2px;display:grid;place-items:center;font-family:var(--display);font-weight:400;font-size:44px;line-height:1;padding-bottom:6px;font-variation-settings:"SOFT" 100,"opsz" 144}
+.fav.s{width:32px;height:32px;font-size:22px;padding-bottom:3px}
+.mark{display:inline-block;border:1px solid var(--ink);padding:3px 10px 5px;font-family:var(--display);font-weight:400;font-size:15px;letter-spacing:-.02em;border-radius:1px}
+
+/* cards */
+.mat-card{background:var(--mat);padding:12px 12px 16px;border-radius:2px;display:block;color:inherit;text-decoration:none}
+.mat-card .im{aspect-ratio:4/5;overflow:hidden;border-radius:1px}
+.mat-card .im img{transition:transform .5s cubic-bezier(.2,.6,.2,1)}
+.mat-card .cap{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:14px 4px 0}
+.mat-card .nm{font-weight:500;font-size:16px}
+.mat-card .pr{font-family:var(--mono);font-size:14px;font-variant-numeric:tabular-nums}
+.mat-card .col{font-size:13px;color:var(--muted);padding:2px 4px 0}
+.mat-card.hover{background:var(--mat-hover)}
+.mat-card.hover .im img{transform:translateY(-4px)}
+.mat-card:hover{background:var(--mat-hover)} .mat-card:hover .im img{transform:translateY(-4px)}
+.cards3{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;align-items:start}
+.cards3 .lab{font-family:var(--mono);font-size:12px;color:var(--muted);margin-bottom:12px;text-transform:uppercase;letter-spacing:.06em}
+.mat-mat{background:var(--mat);padding:12px;border-radius:2px}
+.mat-mat .im{aspect-ratio:4/5;overflow:hidden;border-radius:1px}
+.mat-mat h4{font-weight:500;font-size:16px;margin-top:14px;padding:0 4px}
+.mat-mat p{font-size:14px;color:var(--muted);padding:4px 4px 6px;line-height:1.5}
+.art{background:var(--mat);padding:12px;border-radius:2px;display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:center}
+.art .im{aspect-ratio:1;overflow:hidden;border-radius:1px}
+.art .t{font-family:var(--display);font-weight:400;font-size:20px;line-height:1.25;margin:2px 0 6px;font-variation-settings:"SOFT" 100}
+.art p{font-size:14px;color:var(--muted);line-height:1.5}
+
+/* buttons */
+.btn{display:inline-block;font-family:var(--text);font-weight:500;font-size:16px;line-height:1;padding:16px 28px;min-height:48px;border-radius:2px;background:var(--clay);color:var(--ink);border:1px solid var(--clay);text-decoration:none;cursor:pointer}
+.btn.rust{background:var(--rust);color:var(--light);border-color:var(--rust)}
+.btn.ghost{background:transparent;color:var(--light);border:1px solid rgba(244,237,224,.7)}
+a.tl{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--hair)}
+
+/* mocks */
+.mock{container-type:inline-size;background:var(--ground);width:100%;position:relative}
+.frame-label{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-bottom:16px}
+.frame-label b{font-weight:500}
+.frame-label span{font-family:var(--mono);font-size:13px;color:var(--muted)}
+.hero{position:relative;height:800px;background:var(--walnut);color:var(--light);overflow:hidden}
+.hero>img{position:absolute;left:0;right:0;bottom:0;top:84px;height:calc(100% - 84px);object-position:60% 50%}
+.hero .nav{position:absolute;top:0;left:0;right:0;height:84px;align-items:center;display:flex;justify-content:space-between;padding:0 64px;font-size:16px;z-index:2;background:var(--walnut)}
+.hero .nav span{opacity:.92}
+.hero .nav .l,.hero .nav .r{display:flex;gap:32px}
+.hero .wm-big{position:absolute;left:64px;top:112px;z-index:2;font-family:var(--display);font-weight:400;font-size:176px;line-height:.9;letter-spacing:-.05em;font-variation-settings:"SOFT" 100,"opsz" 144}
+.hero .copy{position:absolute;left:64px;bottom:64px;z-index:2;display:grid;grid-template-columns:380px;gap:20px;align-items:end}
+.hero .stm2{white-space:nowrap;font-family:var(--display);font-style:italic;font-weight:300;font-size:32px;line-height:1.2;font-variation-settings:"SOFT" 100}
+.hero .copy p{font-size:16px;line-height:1.55;color:var(--light);margin-bottom:24px;max-width:250px}
+.hero .copy .eyebrow{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft-light);margin-bottom:12px}
+@container (max-width:700px){
+  .hero{height:660px}
+  .hero>img{height:56%;object-position:30% 50%}
+  .hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:44%;background:var(--walnut)}
+  .hero>img{top:0}
+  .hero .nav{padding:20px 20px;font-size:14px;height:auto;background:transparent}
+  .hero .nav .l,.hero .nav .r{gap:16px}
+  .hero .nav .l span:nth-child(n+2),.hero .nav .r span:nth-child(-n+2){display:none}
+  .hero .wm-big{left:20px;top:84px;font-size:30cqw}
+  .hero .copy{left:20px;right:20px;bottom:24px;grid-template-columns:1fr;gap:14px}
+  .hero .stm2{font-size:26px;white-space:nowrap}
+  .hero .copy p{font-size:15px;margin-bottom:14px;line-height:1.5;max-width:none}
+}
+.shop{padding:64px 64px 80px}
+.shop h3.display{font-size:80px;line-height:1;margin-bottom:12px}
+.shop .sub{color:var(--muted);margin-bottom:32px}
+.shop .filters,.lb .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:32px}
+.tab{font-size:16px;font-weight:500;padding:10px 18px;min-height:44px;display:inline-flex;align-items:center;background:var(--mat);color:var(--ink);border-radius:2px;border:1px solid transparent}
+.tab.on{background:var(--walnut);color:var(--light)}
+.shop-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;align-items:stretch}
+.shop-grid .mat-card{display:flex;flex-direction:column}
+.shop-grid .mat-card .im{aspect-ratio:auto;flex:1;min-height:0}
+.feature{grid-column:span 2;background:var(--mat);padding:12px;border-radius:2px;display:grid;grid-template-rows:1fr auto}
+.feature .im{overflow:hidden;border-radius:1px;min-height:420px}
+.feature .im img{object-position:50% 60%}
+.feature .cap{display:flex;justify-content:space-between;align-items:baseline;padding:14px 4px 4px;gap:12px}
+.feature .cap .nm{font-weight:500;font-size:16px}
+.feature .cap .pr{font-family:var(--mono);font-size:14px}
+.feature .cap .col{font-size:13px;color:var(--muted)}
+@container (max-width:900px){
+  .shop{padding:40px 20px 56px}
+  .shop h3.display{font-size:52px}
+  .shop-grid{grid-template-columns:1fr 1fr;gap:12px}
+  .feature{grid-column:span 2}
+  .feature .im{min-height:240px}
+  .mat-card .cap{flex-direction:column;gap:2px}
+}
+.pdp{padding:56px 64px 88px}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:32px;letter-spacing:.04em}
+.pdp-grid{display:grid;grid-template-columns:7fr 5fr;gap:64px;align-items:start}
+.pdp .mainmat{background:var(--mat);padding:12px;border-radius:2px}
+.pdp .mainmat .im{aspect-ratio:4/5;overflow:hidden;border-radius:1px}
+.pdp .col-label{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.pdp h3.display{font-size:80px;line-height:1;margin:16px 0 20px}
+.pdp .price{margin-bottom:24px}
+.pdp .desc p{max-width:52ch;margin-bottom:12px}
+.pdp .ledger{max-width:none;margin:28px 0 32px}
+.pdp .ledger li{padding:8px 0;font-size:15px}
+.pdp .lead{font-size:14px;color:var(--muted);margin-top:14px}
+.strip{margin-top:64px}
+.strip .lab{display:flex;justify-content:space-between;margin-bottom:16px}
+.strip-row{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-right:-64px}
+.strip-row .mat-mat .im{aspect-ratio:1}
+@container (max-width:900px){
+  .pdp{padding:32px 20px 56px}
+  .pdp-grid{grid-template-columns:1fr;gap:32px}
+  .pdp h3.display{font-size:52px}
+  .strip-row{grid-template-columns:repeat(2,1fr);margin-right:0}
+  .strip-row .mat-mat:nth-child(n+3){display:none}
+}
+.lb{padding:64px 64px 88px}
+.lb h3.display{font-size:80px;line-height:1;margin-bottom:12px}
+.lb .sub{color:var(--muted);margin-bottom:32px}
+.lb-cols{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:24px;align-items:start}
+.lb-cols>div{display:grid;gap:24px}
+.tile{background:var(--mat);padding:12px 12px 14px;border-radius:2px}
+.tile .im{overflow:hidden;border-radius:1px}
+.tile .tcap{display:flex;justify-content:space-between;padding:12px 4px 0;font-size:14px;gap:12px}
+.tile .tcap b{font-weight:500;font-size:16px}
+.tile .tcap span{color:var(--muted);font-size:13px}
+@container (max-width:900px){
+  .lb{padding:40px 20px 56px}
+  .lb h3.display{font-size:52px}
+  .lb-cols{grid-template-columns:1fr 1fr;gap:12px}
+  .lb-cols>div{gap:12px}
+  .lb-cols>div:nth-child(3){display:none}
+}
+.mats{display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:center;padding:0 0 0}
+.mats .mat-mat .im{aspect-ratio:3/4}
+.mats h3.display{font-size:64px;line-height:1.05;margin:16px 0 20px}
+.mats p.lead{font-size:20px;line-height:1.55;max-width:48ch;margin-bottom:28px}
+
+/* phone */
+.hero-row{display:grid;grid-template-columns:1fr 360px;gap:48px;align-items:start}
+.fit{overflow:hidden;position:relative;min-width:0}
+.fit>.mock{width:1440px}
+.phone{width:360px;border:10px solid var(--walnut);border-radius:30px;background:var(--walnut);overflow:hidden;height:700px;justify-self:end}
+.phone .scr{width:340px;height:680px;overflow:hidden;border-radius:20px}
+.phone .mock{width:340px}
+
+/* compare */
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:48px}
+.cmp h4{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:400;margin-bottom:10px;display:flex;justify-content:space-between}
+.cmp .box{aspect-ratio:1440/900;overflow:hidden;position:relative;background:var(--ground);outline:1px solid var(--hair);outline-offset:-1px}
+.cmp .box img.src{width:100%;height:auto;position:absolute;top:0;left:0}
+.cmp .box .clone{position:absolute;top:0;left:0;width:1440px}
+
+/* score */
+.score td:nth-child(1){font-family:var(--mono);width:40px}
+.verdict{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:3px 10px;border-radius:2px;border:1px solid currentColor;white-space:nowrap}
+.v-pass{color:#2F5A2B}.v-near{color:#8A5A0F}.v-miss{color:#8A2B1B}
+.sum{display:flex;gap:32px;margin:0 0 32px;flex-wrap:wrap}
+.sum div{font-family:var(--display);font-size:56px;font-weight:300;line-height:1}
+.sum small{display:block;font-family:var(--text);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+.accent-demo{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:32px}
+.accent-demo .box{background:var(--mat);padding:24px;border-radius:2px}
+footer.f{background:var(--walnut);color:var(--soft-light);margin-top:112px;padding:56px 0;font-size:14px}
+footer.f b{font-family:var(--display);font-weight:400;font-size:40px;letter-spacing:-.04em;color:var(--light);display:block;margin-bottom:8px}
+
+@media (max-width:900px){
+  .wrap{padding:0 20px}
+  section.b{padding-top:72px}
+  .sec-head{grid-template-columns:1fr;gap:8px;margin-bottom:32px}
+  .sec-head p{grid-column:1}
+  .sec-head h2{font-size:34px}
+  .chips{grid-template-columns:repeat(2,1fr)}
+  .spec-row{grid-template-columns:1fr;gap:12px}
+  .h1s{font-size:52px}
+  .h2s{font-size:34px}
+  .wm-grid{grid-template-columns:1fr}
+  .wm span{font-size:64px}
+  .cards3{grid-template-columns:1fr}
+  .art-grid{grid-template-columns:1fr !important}
+  .hero-row{grid-template-columns:1fr}
+  .phone{justify-self:center}
+  .cmp{grid-template-columns:1fr;gap:12px}
+  .mats{grid-template-columns:1fr;gap:32px}
+  .mats h3.display{font-size:44px}
+  .accent-demo{grid-template-columns:1fr}
+  .title{padding:56px 0}
+  .moods{gap:20px;margin-top:36px}
+}
+</style>
+</head>
+<body>
+
+<header class="title">
+  <div class="wrap">
+    <div class="label">Teasel revamp · Phase 2 · Direction board</div>
+    <h1>Direction B. Umber</h1>
+    <p class="concept">A working studio at the end of the day. Low sun, walnut and leather, a darker and richer frame around a light reading ground.</p>
+    <div class="moods"><span>Warm</span><span>Grounded</span><span>Handmade</span></div>
+  </div>
+</header>
+
+<main>
+
+<!-- 2 PALETTE -->
+<section class="b"><div class="wrap">
+  <div class="sec-head"><div class="label">01 · Palette</div><h2>Oatmeal ground, walnut frame</h2>
+    <p>Ratios are computed from the hex values on this page using the WCAG 2.x relative luminance formula. Pass and fail are printed as measured.</p></div>
+  <div class="chips">
+    <div class="chip"><div class="sw" style="background:#EAE3D7"></div><h3>Oatmeal</h3><div class="hex">#EAE3D7</div><p>Page ground. 60 percent of the page.</p></div>
+    <div class="chip"><div class="sw" style="background:#E1D8C9"></div><h3>Mat</h3><div class="hex">#E1D8C9</div><p>Raised surface. Card frames and chips.</p></div>
+    <div class="chip"><div class="sw" style="background:#2A1F17"></div><h3>Walnut black</h3><div class="hex">#2A1F17</div><p>Ink for headings and body.</p></div>
+    <div class="chip"><div class="sw" style="background:#6A5A4C"></div><h3>Muted walnut</h3><div class="hex">#6A5A4C</div><p>Labels, captions and meta.</p></div>
+    <div class="chip"><div class="sw" style="background:#3A2A1F"></div><h3>Walnut</h3><div class="hex">#3A2A1F</div><p>Hero frame and footer. Warm, never pure black.</p></div>
+    <div class="chip"><div class="sw" style="background:#F4EDE0"></div><h3>Lamplight</h3><div class="hex">#F4EDE0</div><p>Text on walnut and over the hero photo.</p></div>
+    <div class="chip"><div class="sw" style="background:#9A4A2B"></div><h3>Rust, as specced</h3><div class="hex">#9A4A2B</div><p>Price and enquiry button. Misses the feeling band.</p></div>
+    <div class="chip"><div class="sw" style="background:#AE9B8C"></div><h3>Clay, proposed</h3><div class="hex">#AE9B8C</div><p>Enquiry button fill only. In band for lightness and chroma.</p></div>
+  </div>
+  <div style="height:48px"></div>
+  <div class="tbl-wrap"><table id="contrast"><thead><tr><th>Text on ground</th><th>Pair</th><th>Ratio</th><th>Needs</th><th>Result</th></tr></thead><tbody></tbody></table></div>
+  <div class="accent-demo">
+    <div class="box"><div class="label" style="margin-bottom:16px">Button as specced</div><a class="btn rust">Enquire about this piece</a>
+      <p class="note" style="margin-top:16px" id="rustnote"></p></div>
+    <div class="box"><div class="label" style="margin-bottom:16px">Button, proposed muted clay</div><a class="btn">Enquire about this piece</a>
+      <p class="note" style="margin-top:16px" id="claynote"></p></div>
+  </div>
+</div></section>
+
+<!-- 3 TYPE -->
+<section class="b"><div class="wrap">
+  <div class="sec-head"><div class="label">02 · Type</div><h2>Fraunces for the voice, Hanken for the work</h2>
+    <p>Three faces in total. Fraunces is set light with the soft optical axis at full, so the serifs read as warm rather than sharp. Weight 500 is used only at 16 px.</p></div>
+  <div>
+    <div class="spec-row"><div class="role">Display H1</div><div class="display h1s">Made to be kept</div><div class="meta">Fraunces 300, SOFT 100<br>96 px, line 1.0, tracking -0.03em</div></div>
+    <div class="spec-row"><div class="role">Section heading</div><div class="display h2s">Nine pieces for three rooms</div><div class="meta">Fraunces 300, SOFT 100<br>48 px, line 1.1</div></div>
+    <div class="spec-row"><div class="role">Lead</div><p class="leads">Teasel is a small workshop making solid wood furniture to order, one piece at a time.</p><div class="meta">Hanken Grotesk 400<br>22 px, line 1.5</div></div>
+    <div class="spec-row"><div class="role">Body</div><p style="max-width:60ch">Each piece is cut from a single run of boards so the grain sits together. Joints are cut by hand and locked with walnut wedges, with no screws and no glue where a tenon will do. Finished in hardwax oil that you can renew yourself.</p><div class="meta">Hanken Grotesk 400<br>16 px, line 1.6</div></div>
+    <div class="spec-row"><div class="role">Label</div><div><span class="label">No. 2 · Resting</span> <span style="font-weight:500;margin-left:24px">Moor Stool</span></div><div class="meta">Hanken Grotesk 400, 13 px, caps +0.08em<br>Names and buttons 500 at 16 px</div></div>
+    <div class="spec-row"><div class="role">Small</div><p style="font-size:14px;color:var(--muted);max-width:60ch">Made to order in 4 to 6 weeks. Delivered and placed in your room.</p><div class="meta">Hanken Grotesk 400<br>14 px, muted walnut</div></div>
+    <div class="spec-row"><div class="role">Statement</div><p class="stm">The good chair is the one you stop noticing.</p><div class="meta">Fraunces 300 italic<br>36 px, line 1.25</div></div>
+    <div class="spec-row"><div class="role">Spec figures</div>
+      <ul class="ledger" style="max-width:480px"><li><span class="k">Height</span><span class="dots"></span><span class="v">40 cm</span></li><li><span class="k">Width</span><span class="dots"></span><span class="v">50 cm</span></li><li><span class="k">Depth</span><span class="dots"></span><span class="v">38 cm</span></li><li><span class="k">Weight</span><span class="dots"></span><span class="v">4.5 kg</span></li></ul>
+      <div class="meta">Fragment Mono 400, 14 px<br>Tabular figures, 2 px dotted leaders</div></div>
+    <div class="spec-row"><div class="role">Price</div><div class="price">$1,760</div><div class="meta">Fragment Mono 400<br>28 px on product, 14 px on cards<br>Ink, not rust (see score)</div></div>
+  </div>
+</div></section>
+
+<!-- 4 WORDMARKS -->
+<section class="b"><div class="wrap">
+  <div class="sec-head"><div class="label">03 · Wordmark</div><h2>Three names, one lowercase voice</h2>
+    <p>Fraunces 400, lowercase, tracking -0.045em, soft axis at full. Teasel is the working name.</p></div>
+  <div class="wm-grid">
+    <div class="wm g"><span>teasel</span></div><div class="wm g"><span>kestin</span></div><div class="wm g"><span>oskel</span></div>
+    <div class="wm d"><span>teasel</span></div><div class="wm d"><span>kestin</span></div><div class="wm d"><span>oskel</span></div>
+  </div>
+  <div class="wm-extra">
+    <div style="display:flex;gap:16px;align-items:center"><div class="fav">t</div><div class="fav s">t</div><span class="note">Favicon tile, first letter, at 64 and 32 px</span></div>
+    <div style="display:flex;gap:16px;align-items:center"><span class="mark">teasel</span><span class="note">Maker's mark size, 15 px, for burning into the underside of a piece</span></div>
+  </div>
+</div></section>
+
+<!-- 5 CARDS -->
+<section class="b"><div class="wrap">
+  <div class="sec-head"><div class="label">04 · Cards</div><h2>The mat frame</h2>
+    <p>The image sits in a 12 px mat with a 2 px radius, and the name and price sit inside the mat. Hover darkens the mat one step and lifts the image 4 px with transform alone. There are no shadows and no borders.</p></div>
+  <div class="cards3">
+    <div><div class="lab">Mat card · default</div>
+      <a class="mat-card"><div class="im"><img src="web/p2-B-product1.jpg" alt="Moor Stool in walnut with an oatmeal linen pad on a smoked oak floor"></div><div class="cap"><span class="nm">Moor Stool</span><span class="pr">$480</span></div><div class="col">No. 2 · Resting</div></a></div>
+    <div><div class="lab">Mat card · hover</div>
+      <a class="mat-card hover"><div class="im"><img src="web/p2-B-product1.jpg" alt="Moor Stool in walnut with an oatmeal linen pad on a smoked oak floor"></div><div class="cap"><span class="nm">Moor Stool</span><span class="pr">$480</span></div><div class="col">No. 2 · Resting</div></a></div>
+    <div><div class="lab">Mat card · Wren Board</div>
+      <a class="mat-card"><div class="im"><img src="web/p2-B-product2.jpg" alt="Wren Board in walnut with bread, figs and a dish of salt"></div><div class="cap"><span class="nm">Wren Board</span><span class="pr">$110</span></div><div class="col">No. 1 · Gathering</div></a></div>
+    <div><div class="lab">Material card</div>
+      <div class="mat-mat"><div class="im"><img src="web/p2-B-material.jpg" alt="Walnut dovetail corner with tan leather and oatmeal wool"></div><h4>Walnut, hand cut</h4><p>Sliding dovetails, leather and wool, all kept in the room.</p></div></div>
+  </div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:40px" class="art-grid">
+    <div><div class="cards3" style="grid-template-columns:1fr;"><div class="lab">Article row card</div></div>
+      <a class="art"><div class="im"><img src="web/p2-B-product2.jpg" alt="Wren Board with bread and figs" style="object-position:50% 40%"></div><div><div class="label" style="font-size:12px">Journal · 5 min read</div><div class="t">How a Wren Board is cut from a single plank</div><p>Why every board has its own grain, and what we do with the offcuts.</p></div></a>
+      <a class="art" style="margin-top:16px"><div class="im"><img src="web/p2-B-material.jpg" alt="Walnut dovetail with leather and wool" style="object-position:50% 75%"></div><div><div class="label" style="font-size:12px">Journal · 4 min read</div><div class="t">Why we oil our timber and never lacquer it</div><p>A finish you can renew yourself, and what it does for the grain.</p></div></a></div>
+    <div><div class="cards3" style="grid-template-columns:1fr;"><div class="lab">Mat card · Verge Console</div></div>
+      <a class="mat-card"><div class="im" style="aspect-ratio:3/2"><img src="web/p2-B-hero.jpg" alt="Verge Console in walnut with a stoneware jug and books, low sun" style="object-position:50% 50%"></div><div class="cap"><span class="nm">Verge Console</span><span class="pr">$1,760</span></div><div class="col">No. 3 · Arriving</div></a></div>
+  </div>
+</div></section>
+
+<!-- 6 HERO -->
+<section class="b"><div class="wrap">
+  <div class="sec-head"><div class="label">05 · Home hero</div><h2>Dark warm room, light wordmark</h2>
+    <p>The photo is full bleed and already dark on the left, so the wordmark and copy sit directly on it with no scrim. The measured mean colour of the left half is #3B2210.</p></div>
+  <div class="hero-row">
+    <div class="fit" id="fit-hero" data-w="1440"><div class="mock" id="hero-mock">
+      <div class="hero">
+        <img src="web/p2-B-hero.jpg" alt="A walnut Verge Console and Moor Stool in low late afternoon sun">
+        <div class="nav"><div class="l"><span>Shop</span><span>Lookbook</span><span>About</span></div><div class="r"><span>Journal</span><span>Contact</span><span>Cart (0)</span></div></div>
+        <div class="wm-big">teasel</div>
+        <div class="copy">
+          <div><div class="eyebrow">Common Ground · Nine pieces</div><div class="stm2">Made slowly, kept for good.</div></div>
+          <div><p>Solid walnut, ash and oak furniture, cut and joined by hand in one small workshop and finished with oil, never lacquer.</p><a class="btn ghost">Explore the collection</a></div>
+        </div>
+      </div></div></div>
+    <div class="phone"><div class="scr" id="phone-scr"></div></div>
+  </div>
+</div></section>
+
+<!-- 7 SHOP -->
+<section class="b"><div class="wrap">
+  <div class="sec-head"><div class="label">06 · Shop grid</div><h2>Four columns, one wide opening</h2>
+    <p>The first row opens on a two column feature card, then equal mats. Only four images exist for this board, so one row is shown.</p></div>
+</div>
+<div class="mock" id="shop-mock"><div class="shop">
+  <h3 class="display">Furniture and objects</h3>
+  <p class="sub">Made to order in solid wood. Nine pieces, in three rooms.</p>
+  <div class="filters"><span class="tab on">All</span><span class="tab">Dining</span><span class="tab">Living</span><span class="tab">Entryway</span></div>
+  <div class="shop-grid">
+    <a class="feature"><div class="im"><img src="web/p2-B-hero.jpg" alt="Verge Console in walnut with a stoneware jug, books and a Moor Stool beneath, in low sun"></div><div class="cap"><div><span class="nm">Verge Console</span><div class="col">No. 3 · Arriving</div></div><span class="pr">$1,760</span></div></a>
+    <a class="mat-card"><div class="im"><img src="web/p2-B-product1.jpg" alt="Moor Stool in walnut with an oatmeal linen pad"></div><div class="cap"><span class="nm">Moor Stool</span><span class="pr">$480</span></div><div class="col">No. 2 · Resting</div></a>
+    <a class="mat-card"><div class="im"><img src="web/p2-B-product2.jpg" alt="Wren Board in walnut with bread and figs"></div><div class="cap"><span class="nm">Wren Board</span><span class="pr">$110</span></div><div class="col">No. 1 · Gathering</div></a>
+  </div>
+</div></div></section>
+
+<!-- 8 PRODUCT -->
+<section class="b"><div class="wrap">
+  <div class="sec-head"><div class="label">07 · Product page</div><h2>A matted image and a ledger</h2>
+    <p>Dimensions, materials and lead time are set as a ledger with dotted leaders. The enquiry button carries the only accent fill.</p></div>
+</div>
+<div class="mock" id="pdp-mock"><div class="pdp">
+  <div class="crumb">Shop · Living · Moor Stool</div>
+  <div class="pdp-grid">
+    <div class="mainmat"><div class="im"><img src="web/p2-B-product1.jpg" alt="Moor Stool in walnut with an oatmeal linen pad, seen from above in low sun"></div></div>
+    <div>
+      <div class="col-label">No. 2 · Resting</div>
+      <h3 class="display">Moor Stool</h3>
+      <div class="price">$480</div>
+      <div class="desc"><p>A low seat that earns its place three ways. The Moor Stool is a footrest by the sofa, an extra seat when friends stay late, and a perch at the end of the bed.</p>
+      <p>The linen pad sits inside a walnut frame, and the four legs rise through the corners so the round end grain shows on top.</p></div>
+      <ul class="ledger">
+        <li><span class="k">Height</span><span class="dots"></span><span class="v">40 cm</span></li>
+        <li><span class="k">Width</span><span class="dots"></span><span class="v">50 cm</span></li>
+        <li><span class="k">Depth</span><span class="dots"></span><span class="v">38 cm</span></li>
+        <li><span class="k">Pad crown</span><span class="dots"></span><span class="v">4 cm</span></li>
+        <li><span class="k">Weight</span><span class="dots"></span><span class="v">4.5 kg</span></li>
+        <li><span class="k">Materials</span><span class="dots"></span><span class="v">Walnut, linen</span></li>
+        <li><span class="k">Lead time</span><span class="dots"></span><span class="v">4 to 6 weeks</span></li>
+      </ul>
+      <a class="btn">Enquire about this piece</a>
+      <div class="lead">Made to order. The linen pad is sewn in the workshop and fitted before it ships.</div>
+    </div>
+  </div>
+  <div class="strip"><div class="lab"><span class="label">In the room and in the making</span><span class="mono" style="font-size:13px;color:var(--muted)">1 of 4</span></div>
+    <div class="strip-row">
+      <div class="mat-mat"><div class="im"><img src="web/p2-B-hero.jpg" alt="Moor Stool beneath the Verge Console in low sun" style="object-position:55% 85%"></div></div>
+      <div class="mat-mat"><div class="im"><img src="web/p2-B-material.jpg" alt="Walnut dovetail with leather and wool"></div></div>
+      <div class="mat-mat"><div class="im"><img src="web/p2-B-product2.jpg" alt="Wren Board with bread and figs" style="object-position:50% 80%"></div></div>
+      <div class="mat-mat"><div class="im"><img src="web/p2-B-product1.jpg" alt="Moor Stool pad detail" style="object-position:50% 30%"></div></div>
+    </div></div>
+</div></div></section>
+
+<!-- 9 LOOKBOOK -->
+<section class="b"><div class="wrap">
+  <div class="sec-head"><div class="label">08 · Lookbook</div><h2>Two heights, one rhythm</h2>
+    <p>Tall and wide mats alternate down three columns. Filter chips are small oatmeal tabs that turn walnut when active.</p></div>
+</div>
+<div class="mock" id="lb-mock"><div class="lb">
+  <h3 class="display">Lookbook</h3>
+  <p class="sub">The pieces at home, room by room.</p>
+  <div class="filters"><span class="tab">All</span><span class="tab">Dining</span><span class="tab">Living</span><span class="tab on">Entryway</span><span class="tab">Workshop</span></div>
+  <div class="lb-cols">
+    <div>
+      <div class="tile"><div class="im" style="aspect-ratio:1/1.75"><img src="web/p2-B-product2.jpg" alt="Wren Board with bread and figs on a walnut sideboard"></div><div class="tcap"><b>Wren Board</b><span>Dining</span></div></div>
+    </div>
+    <div>
+      <div class="tile"><div class="im" style="aspect-ratio:3/2"><img src="web/p2-B-hero.jpg" alt="Verge Console and Moor Stool in the entryway at the end of the day" style="object-position:50% 55%"></div><div class="tcap"><b>Verge Console</b><span>Entryway</span></div></div>
+      <div class="tile"><div class="im" style="aspect-ratio:4/3"><img src="web/p2-B-material.jpg" alt="Dovetail corner of a walnut drawer box" style="object-position:50% 70%"></div><div class="tcap"><b>The drawer box</b><span>Workshop</span></div></div>
+    </div>
+    <div>
+      <div class="tile"><div class="im" style="aspect-ratio:1/1.75"><img src="web/p2-B-product1.jpg" alt="Moor Stool on a smoked oak floor"></div><div class="tcap"><b>Moor Stool</b><span>Living</span></div></div>
+    </div>
+  </div>
+</div></div></section>
+
+<!-- 10 MATERIALS -->
+<section class="b"><div class="wrap">
+  <div class="sec-head"><div class="label">09 · Materials</div><h2>Where the material gets its say</h2>
+    <p>One image of the grain, the joint and the textile, with a short ledger beside it.</p></div>
+  <div class="mats mock" style="background:transparent">
+    <div class="mat-mat"><div class="im"><img src="web/p2-B-material.jpg" alt="Walnut dovetail corner with tan leather and oatmeal wool in low sun"></div></div>
+    <div>
+      <div class="label">Materials</div>
+      <h3 class="display">Walnut, leather, wool</h3>
+      <p class="lead">We choose timber for its grain and keep every other material plain: oiled leather, undyed linen, loose wool. They age together and look better for it.</p>
+      <ul class="ledger" style="max-width:520px;margin-bottom:28px">
+        <li><span class="k">Timber</span><span class="dots"></span><span class="v">Walnut, ash, oak</span></li>
+        <li><span class="k">Joinery</span><span class="dots"></span><span class="v">Dovetail, tenon</span></li>
+        <li><span class="k">Finish</span><span class="dots"></span><span class="v">Hardwax oil</span></li>
+        <li><span class="k">Textile</span><span class="dots"></span><span class="v">Linen, wool</span></li>
+      </ul>
+      <a class="tl">Read about our materials</a>
+    </div>
+  </div>
+</div></section>
+
+<!-- 11 COMPARE -->
+<section class="b"><div class="wrap">
+  <div class="sec-head"><div class="label">10 · Side by side</div><h2>Source and Umber</h2>
+    <p>Each source capture is cropped to the same frame as the Direction B mock beside it.</p></div>
+  <div id="compare"></div>
+</div></section>
+
+<!-- 12 SCORE -->
+<section class="b"><div class="wrap">
+  <div class="sec-head"><div class="label">11 · Feeling profile</div><h2>Fifteen rows, scored honestly</h2>
+    <p>Rows are scored on the board's design values and on colours and images measured from the files. Rows that depend on a built site are marked as estimates and must be re-run with the feeling profile script after the build.</p></div>
+  <div class="sum" id="sum"></div>
+  <div class="tbl-wrap"><table class="score" id="score"><thead><tr><th>#</th><th>Dimension</th><th>Allowed band</th><th>Direction B</th><th>Result</th></tr></thead><tbody></tbody></table></div>
+</div></section>
+
+</main>
+
+<footer class="f"><div class="wrap"><b>teasel</b>Direction B. Umber. Board for review. Photographs are generated studies, approved for this board.</div></footer>
+
+<script>
+const $=s=>document.querySelector(s);
+const lin=v=>{v/=255;return v<=.04045?v/12.92:Math.pow((v+.055)/1.055,2.4)};
+const rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+const Y=h=>{const[r,g,b]=rgb(h).map(lin);return .2126*r+.7152*g+.0722*b};
+const ratio=(a,b)=>{const[p,q]=[Y(a),Y(b)].sort((x,y)=>y-x);return (p+.05)/(q+.05)};
+const lab=h=>{const[r,g,b]=rgb(h).map(lin);const x=(.4124*r+.3576*g+.1805*b)/.95047,y=Y(h),z=(.0193*r+.1192*g+.9505*b)/1.08883;const f=t=>t>216/24389?Math.cbrt(t):(24389/27*t+16)/116;const[fx,fy,fz]=[f(x),f(y),f(z)];const L=116*fy-16,a=500*(fx-fy),bb=200*(fy-fz);return{L,C:Math.hypot(a,bb),b:bb}};
+
+const pairs=[
+ ['Ink on oatmeal','#2A1F17','#EAE3D7',4.5],
+ ['Ink on mat','#2A1F17','#E1D8C9',4.5],
+ ['Muted walnut on oatmeal','#6A5A4C','#EAE3D7',4.5],
+ ['Muted walnut on mat','#6A5A4C','#E1D8C9',4.5],
+ ['Lamplight on walnut','#F4EDE0','#3A2A1F',4.5],
+ ['Soft lamplight on walnut','#CDBFAB','#3A2A1F',4.5],
+ ['Lamplight over hero, left half mean','#F4EDE0','#3B2210',4.5],
+ ['Rust text (price as specced) on oatmeal','#9A4A2B','#EAE3D7',4.5],
+ ['Rust text on mat','#9A4A2B','#E1D8C9',4.5],
+ ['Lamplight label on rust button','#F4EDE0','#9A4A2B',4.5],
+ ['Ink label on clay button (proposed)','#2A1F17','#AE9B8C',4.5],
+ ['Lamplight label on clay button','#F4EDE0','#AE9B8C',4.5],
+ ['Clay button edge against oatmeal (UI part)','#AE9B8C','#EAE3D7',3],
+ ['Rust button edge against oatmeal (UI part)','#9A4A2B','#EAE3D7',3],
+];
+const tb=$('#contrast tbody');
+const R={};
+pairs.forEach(([n,fg,bg,need])=>{const r=ratio(fg,bg);R[n]=r;const ok=r>=need;
+ tb.insertAdjacentHTML('beforeend',`<tr><td>${n}</td><td><div class="pair"><i style="background:${bg};color:${fg}">Aa</i><span class="res">${fg} on ${bg}</span></div></td><td class="res">${r.toFixed(2)} : 1</td><td class="res">${need} : 1</td><td><span class="tag ${ok?'ok':'bad'}">${ok?'AA pass':'AA fail'}</span></td></tr>`)});
+const lr=lab('#9A4A2B'),lc=lab('#AE9B8C'),lg=lab('#EAE3D7'),lm=lab('#E1D8C9'),lw=lab('#3A2A1F');
+$('#rustnote').textContent=`L* ${lr.L.toFixed(1)}, chroma ${lr.C.toFixed(1)}. Band is L* 55 to 75, chroma 12 or less. Misses on both. Light label on it is ${R['Lamplight label on rust button'].toFixed(1)} : 1.`;
+$('#claynote').textContent=`L* ${lc.L.toFixed(1)}, chroma ${lc.C.toFixed(1)}. In band. Ink label is ${R['Ink label on clay button (proposed)'].toFixed(1)} : 1. Its edge against the ground is only ${R['Clay button edge against oatmeal (UI part)'].toFixed(1)} : 1, so the label has to carry the button.`;
+
+/* fit scaling + clones */
+function fit(el){const w=+el.dataset.w;const z=el.clientWidth/w;el.firstElementChild.style.zoom=z;el.dataset.z=z;}
+function fitBox(box){const c=box.querySelector('.clone');const z=box.clientWidth/1440;c.style.zoom=z;}
+// phone clone
+const hero=$('#hero-mock').cloneNode(true);hero.removeAttribute('id');$('#phone-scr').appendChild(hero);
+// compare
+const items=[
+ ['Home hero','source/home-hero@1440.png',()=>$('#hero-mock').cloneNode(true)],
+ ['Shop','source/shop@1440.png',()=>$('#shop-mock').cloneNode(true)],
+ ['Product page','source/product@1440.png',()=>$('#pdp-mock').cloneNode(true)],
+ ['Lookbook','source/lookbook@1440.png',()=>$('#lb-mock').cloneNode(true)],
+];
+const cmp=$('#compare');
+items.forEach(([n,src,mk])=>{
+ const d=document.createElement('div');d.className='cmp';
+ d.innerHTML=`<div><h4><span>Source</span><span>${n}</span></h4><div class="box"><img class="src" src="${src}" alt="Source ${n} capture"></div></div><div><h4><span>Direction B</span><span>${n}</span></h4><div class="box"></div></div>`;
+ const c=mk();c.removeAttribute('id');c.classList.add('clone');d.querySelectorAll('.box')[1].appendChild(c);cmp.appendChild(d);
+});
+function layout(){
+ document.querySelectorAll('.fit').forEach(fit);
+ document.querySelectorAll('.cmp .box').forEach(b=>{if(b.querySelector('.clone'))fitBox(b)});
+ const fh=$('#fit-hero');fh.style.height=(800*parseFloat(fh.dataset.z))+'px';
+}
+
+/* score */
+const rows=[
+ [1,'Light ground share of page height','45 to 88% per route, mean 60 to 80%','About 65 to 75% by band height. Oatmeal ground with one dark hero and the footer. Estimate.','pass'],
+ [2,'Dark share of page height','12 to 40% mean; every page ends dark; dark bands are photo or footer','About 25 to 35%. Dark bands are the hero photograph and the walnut footer only. Estimate.','pass'],
+ [3,'Light ground lightness','L* 90 to 98, b* +1 to +8',`Ground #EAE3D7 is L* ${lg.L.toFixed(1)}, b* ${lg.b.toFixed(1)}. Inside the band by half a point. Mats #E1D8C9 are L* ${lm.L.toFixed(1)}, below 90, but they are card surfaces, not ground.`,'near'],
+ [4,'Dark ground and dark photo bands','Footer L* 5 to 20; photo bands mean L* 10 to 40; no flat mid-tone bands',`Footer #3A2A1F is L* ${lw.L.toFixed(1)}. Hero photo mean colour #734E2E is L* ${lab('#734E2E').L.toFixed(0)}. No flat mid-tone band.`,'pass'],
+ [5,'Card shape and radius','Radius 0 to 12 px, no pills','2 px on mats, buttons, chips. No circles.','pass'],
+ [6,'Box-shadow and borders','0 shadows, borders 1 px hairline only','0 shadows. Hover lift is transform only. Only 1 px hairlines on ledger rules and the ghost button.','pass'],
+ [7,'Card area share (1440)','50% or less on any route; 30% or less on home, about, contact, blog','Mats add 12 px of frame to every image, so shop and lookbook run about 45 to 50%. Home is under 30%. Estimate; likely at the limit.','near'],
+ [8,'Raster photo share of page area','25 to 70% per route, mean 40 to 62%','About 45 to 60% with mats counted as photo plus frame. Estimate.','pass'],
+ [9,'Photographic share; graphic content','100% photography; SVG 10% or less','100% photography. Wordmark is live text, no SVG, no pattern, no illustration.','pass'],
+ [10,'Product shots mix','In-room 55 to 75%, studio 5 to 20%, detail 15 to 30%; mains show the named product','All three mains on this board show the named piece. The mix cannot be checked on four images. Needs the full set.','near'],
+ [11,'First screen density, 1440 non-hero','Text 20% or less; empty 30% or more; image 10 to 65%','Shop: heading and filters about 12% text, feature row about 45% image, empty above 35%. Estimate.','pass'],
+ [12,'First screen density, 390 non-hero','Text 40% or less; empty 30% or more; image 8 to 55%','Shop at 390: about 25% text, 35% image. Estimate.','pass'],
+ [13,'Heading weight and display role','H1 to H3 300 to 400; 500 only at 16 px; H1 80 to 120 px desktop, 44 to 64 phone; display to body 6:1; not Inter','Fraunces 300 at 96 px (52 px on phone), 6:1 against 16 px body. Weight 500 used only at 16 px. Not Inter.','pass'],
+ [14,'Accent, as specced (rust #9A4A2B)','One accent, L* 55 to 75, chroma 12 or less, fill on buttons only, label 4.5:1',`L* ${lr.L.toFixed(1)}, chroma ${lr.C.toFixed(1)}. Misses lightness and chroma. Spec also sets rust on price text, which breaks the fills-only rule. Label ${R['Lamplight label on rust button'].toFixed(1)} : 1 passes.`,'miss'],
+ ['14b','Accent, with muted clay (#AE9B8C)','Same as row 14',`L* ${lc.L.toFixed(1)}, chroma ${lc.C.toFixed(1)}. Enquiry button fill only, price in ink, ink label ${R['Ink label on clay button (proposed)'].toFixed(1)} : 1. In band, but it sits close to the source taupe, so Umber loses its warm accent.`,'pass'],
+ [15,'Mood in three words','At least 2 of quiet, warm, editorial; none of loud, glossy, playful, techy','Warm, grounded, handmade. Warm and editorial fit. Quiet is the risk, because the dark hero reads more dramatic than the source. Needs an outside reviewer.','near'],
+];
+const sb=$('#score tbody');
+const cnt={pass:0,near:0,miss:0};
+rows.forEach(([n,d,b,v,res])=>{
+ if(n!=='14b')cnt[res]++;
+ sb.insertAdjacentHTML('beforeend',`<tr><td>${n}</td><td>${d}</td><td>${b}</td><td>${v}</td><td><span class="verdict v-${res}">${res}</span></td></tr>`)});
+// summary counts: row 14 counted with the clay alternative
+const withClay={...cnt};withClay.miss--;withClay.pass++;
+$('#sum').innerHTML=`<div>${cnt.pass}<small>Pass, as specced</small></div><div>${cnt.near}<small>Near</small></div><div>${cnt.miss}<small>Miss, as specced</small></div><div>${withClay.pass}<small>Pass with clay</small></div><div>${withClay.miss}<small>Miss with clay</small></div>`;
+window.__counts={cnt,withClay};
+
+(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>{layout();requestAnimationFrame(layout);window.__ready=true});
+addEventListener('resize',layout);
+addEventListener('load',()=>setTimeout(layout,50));
+</script>
+</body>
+</html>

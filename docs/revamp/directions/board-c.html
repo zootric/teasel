@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Direction C. Sunstone</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --putty:#E9E6DD; --raised:#F3F1EB; --slate:#1C2326; --muted:#58605F; --band:#23292B;
+  --ochre:#9C7A33; --stone:#A59C88; --ochre-ink:#7A5F1F; --hair:#C6C2B4;
+  --grot:"Archivo",system-ui,sans-serif; --serif:"Source Serif 4",Georgia,serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--putty);color:var(--slate);font:400 16px/1.625 var(--serif);font-optical-sizing:auto;overflow-x:hidden}
+img{display:block;max-width:100%}
+h1,h2,h3,h4{font-family:var(--grot);font-weight:300;text-wrap:balance}
+p{text-wrap:pretty}
+.lbl{font-family:var(--grot);font-stretch:75%;font-weight:400;text-transform:uppercase;letter-spacing:.08em;font-size:12px;line-height:1.4;color:var(--muted)}
+.num{font-family:var(--grot);font-stretch:100%;font-variant-numeric:tabular-nums;font-feature-settings:"tnum"}
+.board{max-width:1440px;margin:0 auto;padding:0 80px}
+.sec{padding-top:112px}
+.sec-head{display:grid;grid-template-columns:200px 1fr;gap:32px;align-items:baseline;border-top:1px solid var(--hair);padding-top:20px;margin-bottom:56px}
+.sec-head h2{font-size:44px;line-height:1.1;font-stretch:100%}
+.sec-head p{grid-column:2;max-width:64ch;color:var(--muted)}
+.bleed{margin-left:-80px;margin-right:-80px}
+.frame{border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.tag{display:flex;justify-content:space-between;gap:16px;padding:12px 80px;background:var(--raised)}
+.mock{container-type:inline-size;background:var(--putty);position:relative}
+
+/* title */
+.title{padding:72px 0 0}
+.title .top{display:flex;justify-content:space-between;gap:24px;margin-bottom:96px}
+.title h1{font-size:88px;line-height:1;font-stretch:112%;letter-spacing:-.01em;margin-bottom:40px}
+.title .concept{font-size:24px;line-height:1.5;max-width:44ch;margin-bottom:48px}
+.moods{display:flex;gap:0;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair)}
+.moods div{flex:1;padding:20px 0;font-family:var(--grot);font-weight:300;font-size:28px;font-stretch:100%}
+.moods div+div{padding-left:24px;border-left:1px solid var(--hair)}
+
+/* palette */
+.chips{display:grid;grid-template-columns:repeat(8,1fr);gap:16px}
+.chip .sw{height:128px;border:1px solid var(--hair)}
+.chip b{display:block;font:400 15px/1.3 var(--grot);margin-top:12px}
+.chip code{font:400 13px/1.4 var(--grot);font-variant-numeric:tabular-nums;color:var(--muted);display:block}
+.chip .lbl{display:block;margin-top:4px}
+.ct{margin-top:64px;width:100%;border-collapse:collapse;font-family:var(--grot);font-size:14px}
+.ct th{font-weight:400;text-align:left;padding:12px 16px 12px 0;border-bottom:1px solid var(--slate)}
+.ct td{padding:14px 16px 14px 0;border-bottom:1px solid var(--hair);vertical-align:middle}
+.ct .aa{display:inline-flex;align-items:center;justify-content:center;width:72px;height:56px;font:400 22px/1 var(--grot);border:1px solid var(--hair)}
+.ct .r{font-variant-numeric:tabular-nums}
+.ct .res{font-weight:500}
+.note{margin-top:32px;max-width:78ch;color:var(--muted);font-size:15px}
+
+/* type */
+.specimen{display:grid;grid-template-columns:1fr}
+.trow{display:grid;grid-template-columns:200px 1fr 300px;gap:32px;align-items:center;padding:28px 0;border-top:1px solid var(--hair)}
+.trow .meta{font:400 13px/1.5 var(--grot);color:var(--muted);font-variant-numeric:tabular-nums}
+.t-h1,.t-h2{font-family:var(--grot)}
+.t-h1{font-size:96px;line-height:1;font-weight:300;font-stretch:112%;letter-spacing:-.01em}
+.t-wm{font-family:var(--grot);font-weight:500;font-stretch:125%;text-transform:uppercase;font-size:56px;line-height:1;letter-spacing:.02em}
+.t-h2{font-size:48px;line-height:1.1;font-weight:300;font-stretch:100%}
+.t-lead{font-size:22px;line-height:1.55;max-width:52ch}
+.t-body{font-size:16px;line-height:1.65;max-width:62ch}
+.t-state{font-style:italic;font-size:36px;line-height:1.3;max-width:28ch;font-weight:400}
+.t-fig{font:400 28px/1.3 var(--grot);font-stretch:100%;font-variant-numeric:tabular-nums;letter-spacing:.01em}
+
+/* wordmarks */
+.wmgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.wmcell{padding:56px 40px;display:flex;align-items:center;justify-content:center;min-height:200px}
+.wmcell.g{background:var(--raised)}
+.wmcell.d{background:var(--band);color:var(--putty)}
+.wmcell span{font-family:var(--grot);font-weight:500;font-stretch:125%;text-transform:uppercase;font-size:44px;letter-spacing:.02em;line-height:1}
+.wmsmall{display:flex;gap:56px;align-items:center;margin-top:48px;flex-wrap:wrap}
+.tile{width:64px;height:64px;background:var(--slate);color:var(--putty);display:flex;align-items:center;justify-content:center;font:500 32px/1 var(--grot);font-stretch:125%}
+.tile.s{width:32px;height:32px;font-size:16px}
+.tile.l{background:var(--raised);color:var(--slate);border:1px solid var(--hair)}
+.stamp{display:inline-block;border:1px solid var(--slate);padding:6px 10px 5px;font:500 10px/1 var(--grot);font-stretch:125%;letter-spacing:.14em;text-transform:uppercase}
+.fav{display:flex;gap:12px;align-items:center}
+
+/* arch cards and ph */
+.ph{position:relative;overflow:hidden;background:var(--raised)}
+.ph img{width:100%;height:100%;object-fit:cover;transform-origin:var(--ox,50%) var(--oy,50%);transform:translateY(var(--ty,0)) scale(var(--s,1));transition:transform .9s cubic-bezier(.2,.6,.2,1)}
+.arch{border-radius:9999px 9999px 0 0;aspect-ratio:2/3}
+.card{display:block;text-align:center;color:inherit;text-decoration:none}
+.card .arch img{height:104%}
+.card:hover .arch img,.card.is-hover .arch img{transform:translateY(-2%) scale(var(--s,1))}
+.card .meta{padding-top:24px}
+.card .nm{font:400 16px/1.3 var(--grot);font-stretch:100%;letter-spacing:.06em;text-transform:uppercase;margin-top:6px}
+.card .pr{font:400 16px/1.4 var(--grot);font-variant-numeric:tabular-nums;margin-top:8px;color:var(--slate)}
+.card .rule{display:block;height:1px;width:0;background:var(--ochre);margin:10px auto 0;transition:width .5s ease}
+.card:hover .rule,.card.is-hover .rule{width:56px}
+.cs{display:grid;grid-template-columns:repeat(3,1fr);gap:64px;align-items:start}
+.cs .cap{margin-top:20px}
+.rect{display:block;color:inherit;text-decoration:none}
+.rect .ph{aspect-ratio:4/5}
+.rect h4{font-size:24px;line-height:1.2;margin:8px 0 8px}
+.rect p{color:var(--muted);font-size:15px;line-height:1.55}
+.rect .t{padding-top:20px}
+.art{display:grid;grid-template-columns:200px 1fr;gap:32px;padding:24px 0;border-top:1px solid var(--hair);color:inherit;text-decoration:none}
+.art .ph{aspect-ratio:4/3}
+.art h4{font-size:24px;line-height:1.2;margin:6px 0 8px}
+.art p{color:var(--muted);font-size:15px;line-height:1.55}
+.arts{margin-top:64px;display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 32px;background:var(--stone);color:var(--slate);font:400 14px/1 var(--grot);font-stretch:85%;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;border:0;border-radius:0}
+.btn:hover{background:#948B77}
+.lnk{font:400 14px/1 var(--grot);font-stretch:85%;letter-spacing:.1em;text-transform:uppercase;color:var(--slate);text-decoration:none;border-bottom:1px solid var(--slate);padding-bottom:4px}
+.chipbtn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:1px solid var(--hair);font:400 12px/1 var(--grot);font-stretch:75%;letter-spacing:.08em;text-transform:uppercase;color:var(--slate);background:transparent;border-radius:0}
+.chipbtn.on{background:var(--stone);border-color:var(--stone)}
+
+/* mock: hero */
+.m-hero .hi{position:relative;aspect-ratio:1440/800;overflow:hidden;background:var(--raised)}
+.m-hero .hi img{width:100%;height:100%;object-fit:cover;object-position:50% 60%;transform:scale(1.2);transform-origin:100% 60%}
+.m-hero .nav{position:absolute;top:24px;left:40px;right:40px;display:flex;justify-content:flex-end;z-index:2}
+.m-hero .nav div{display:flex;gap:32px}
+.m-hero .nav .lbl{color:var(--slate)}
+.m-hero .nav .m{display:none}
+.wm{position:absolute;left:40px;right:40px;top:52px;z-index:2;line-height:.8;color:var(--slate)}
+.wm span{display:inline-block;white-space:nowrap;font-family:var(--grot);font-weight:500;font-stretch:125%;text-transform:uppercase;font-size:100px;letter-spacing:.02em;margin-right:-.02em}
+.m-hero .copy{display:grid;grid-template-columns:5fr 6fr;gap:96px;padding:64px 40px 88px;align-items:start}
+.m-hero h2{font-size:clamp(32px,3.9cqw,56px);line-height:1.08;font-stretch:100%}
+.m-hero .lead{font-size:clamp(18px,1.5cqw,22px);line-height:1.6;max-width:46ch;margin-bottom:32px}
+.m-hero .acts{display:flex;gap:32px;align-items:center;flex-wrap:wrap}
+@container (max-width:700px){
+  .m-hero .hi{aspect-ratio:4/5}
+  .m-hero .hi img{object-position:46% 50%;transform:none}
+  .m-hero .nav{left:20px;right:20px;top:16px;justify-content:space-between}
+  .m-hero .nav div{display:none}
+  .m-hero .nav .m{display:block}
+  .m-hero .wm{left:20px;right:20px;top:48px}
+  .m-hero .copy{grid-template-columns:1fr;gap:24px;padding:32px 20px 48px}
+  .m-hero h2{font-size:34px}
+  .m-hero .lead{font-size:18px;margin-bottom:24px}
+}
+/* mock: shop */
+.m-shop .in2{padding:72px 120px 112px}
+.m-shop .hd{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:72px}
+.m-shop h2{font-size:clamp(40px,4.4cqw,64px);line-height:1;font-stretch:100%}
+.m-shop .sub{margin-top:16px;color:var(--muted);max-width:44ch}
+.m-shop .chips2{display:flex;gap:8px;flex-wrap:wrap}
+.m-shop .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:96px}
+@container (max-width:700px){
+  .m-shop .in2{padding:48px 20px 64px}
+  .m-shop .hd{flex-direction:column;align-items:start;margin-bottom:40px}
+  .m-shop .grid{grid-template-columns:1fr;gap:56px}
+  .m-shop .grid .card{width:80%;margin:0 auto}
+}
+/* mock: pdp */
+.m-pdp .top{display:grid;grid-template-columns:5fr 7fr;gap:112px;padding:72px 120px 96px;align-items:start}
+.m-pdp .arch{width:100%}
+.m-pdp h2{font-size:clamp(44px,5cqw,72px);line-height:1.02;font-stretch:112%;margin:12px 0 20px}
+.m-pdp .price{font:400 28px/1 var(--grot);font-variant-numeric:tabular-nums;margin-bottom:32px}
+.m-pdp .desc p{font-size:18px;line-height:1.65;max-width:52ch;margin-bottom:16px}
+.m-pdp dl{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;margin:40px 0}
+.m-pdp dl div{padding:14px 0;border-top:1px solid var(--hair)}
+.m-pdp dt{font:400 12px/1.4 var(--grot);font-stretch:75%;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.m-pdp dd{font:400 18px/1.4 var(--grot);font-variant-numeric:tabular-nums;margin-top:4px}
+.m-pdp .acts{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.m-pdp .acts small{color:var(--muted);font-size:14px}
+.strip{border-top:1px solid var(--hair);padding:40px 0 80px 120px;overflow:hidden}
+.strip .row{display:flex;gap:32px;align-items:flex-end;margin-top:24px;width:1500px}
+.strip .it{flex:none}
+.strip .a{width:240px;height:360px}
+.strip .r{height:360px}
+@container (max-width:700px){
+  .m-pdp .top{grid-template-columns:1fr;gap:32px;padding:40px 20px 56px}
+  .m-pdp .arch{width:80%;margin:0 auto}
+  .m-pdp dl{grid-template-columns:1fr 1fr;gap:0 24px}
+  .m-pdp h2{font-size:40px}
+  .strip{padding:32px 0 48px 20px}
+  .strip .a{width:160px;height:240px}.strip .r{height:240px}
+}
+/* mock: lookbook */
+.m-look{padding:72px 0 112px}
+.m-look .hd{text-align:center;margin-bottom:48px;padding:0 20px}
+.m-look h2{font-size:clamp(40px,4.4cqw,64px);line-height:1;font-stretch:100%;margin-bottom:32px}
+.m-look .fl{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.m-look .col{width:min(880px,calc(100% - 40px));margin:0 auto;text-align:center}
+.m-look .room{margin:72px 0 32px}
+.m-look .room h3{font-size:36px;line-height:1.1;margin-top:8px;font-stretch:100%}
+.m-look .arch{width:min(520px,100%);margin:0 auto}
+.m-look .wide{aspect-ratio:3/2;margin-top:56px}
+.m-look figcaption{margin-top:16px;font-size:15px;color:var(--muted)}
+.m-look figcaption b{font-weight:400;color:var(--slate)}
+/* mock: materials */
+.m-mat .g{display:grid;grid-template-columns:5fr 7fr;gap:112px;padding:96px 120px;align-items:center}
+.m-mat .ph{aspect-ratio:2/3}
+.m-mat h2{font-size:clamp(36px,4cqw,56px);line-height:1.08;margin:12px 0 24px;font-stretch:100%}
+.m-mat .lead{font-size:20px;line-height:1.6;max-width:44ch;margin-bottom:40px}
+.m-mat ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
+.m-mat li{padding:16px 0;border-top:1px solid var(--hair)}
+.m-mat li b{display:block;font:400 17px/1.3 var(--grot);margin-bottom:4px}
+.m-mat li span{font-size:15px;color:var(--muted);line-height:1.5;display:block}
+.m-mat .band{background:var(--band);color:var(--putty);padding:104px 120px}
+.m-mat .band .lbl{color:#B3AD9C}
+.m-mat .band p{font-style:italic;font-size:clamp(28px,3cqw,44px);line-height:1.3;max-width:30ch;margin-top:20px;font-weight:300}
+@container (max-width:700px){
+  .m-mat .g{grid-template-columns:1fr;gap:32px;padding:48px 20px}
+  .m-mat ul{grid-template-columns:1fr}
+  .m-mat .band{padding:56px 20px}
+}
+
+/* compare */
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-bottom:96px}
+.cmp .cap{display:flex;justify-content:space-between;margin-bottom:12px}
+.cmp .box{border:1px solid var(--hair);overflow:hidden;position:relative;background:var(--raised)}
+.cmp .box img.src{width:100%;height:auto;position:absolute;top:0;left:0}
+.cmp .sb{position:relative;overflow:hidden}
+.cmp .sb>.in{position:absolute;top:0;left:0;transform-origin:0 0}
+.cmp h3{font-size:28px;margin-bottom:20px}
+.sbx{position:relative;overflow:hidden}
+.sbx>.in{position:absolute;top:0;left:0;transform-origin:0 0}
+.hero-row{display:grid;grid-template-columns:1fr 360px;gap:96px;padding:64px 80px;align-items:start}
+.hero-row h3{font-size:28px;margin-bottom:16px}
+.hero-row ul{list-style:none;max-width:60ch}
+.hero-row li{padding:12px 0;border-top:1px solid var(--hair)}
+.phone{width:360px;border:1px solid var(--slate);border-radius:40px;padding:14px;background:var(--raised)}
+.phone .sbx{border-radius:28px;border:1px solid var(--hair);background:var(--putty)}
+
+/* score */
+.sc{width:100%;border-collapse:collapse;font-family:var(--grot);font-size:14px;line-height:1.5}
+.sc th{font-weight:400;text-align:left;padding:12px 20px 12px 0;border-bottom:1px solid var(--slate);font-stretch:85%;text-transform:uppercase;letter-spacing:.08em;font-size:12px}
+.sc td{padding:16px 20px 16px 0;border-bottom:1px solid var(--hair);vertical-align:top}
+.sc td:first-child{font-variant-numeric:tabular-nums;color:var(--muted)}
+.vd{display:inline-block;min-width:56px;text-align:center;padding:6px 10px;font-weight:500;font-size:12px;letter-spacing:.08em;text-transform:uppercase;font-stretch:90%}
+.vd.pass{background:var(--stone);color:var(--slate)}
+.vd.near{border:1px solid var(--slate);color:var(--slate)}
+.vd.miss{background:var(--slate);color:var(--putty)}
+.tally{display:flex;gap:48px;margin-bottom:40px;flex-wrap:wrap}
+.tally div{font:300 56px/1 var(--grot)}
+.tally span{display:block;margin-top:8px}
+.foot{margin-top:112px;background:var(--band);color:var(--putty);padding:56px 0}
+.foot .board{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:end}
+.foot span.w{font-family:var(--grot);font-weight:500;font-stretch:125%;text-transform:uppercase;font-size:28px;letter-spacing:.02em}
+.foot .lbl{color:#B3AD9C}
+
+@media (max-width:900px){
+  .board{padding:0 24px}
+  .bleed{margin-left:-24px;margin-right:-24px}
+  .tag{padding:12px 24px;flex-direction:column;gap:4px}
+  .sec{padding-top:72px}
+  .sec-head{grid-template-columns:1fr;gap:8px;margin-bottom:32px}
+  .sec-head p{grid-column:1}
+  .sec-head h2{font-size:32px}
+  .title{padding-top:32px}
+  .title .top{margin-bottom:56px}
+  .title h1{font-size:44px}
+  .title .concept{font-size:20px}
+  .moods{flex-direction:column}
+  .moods div+div{padding-left:0;border-left:0;border-top:1px solid var(--hair)}
+  .chips{grid-template-columns:repeat(2,1fr)}
+  .ct{display:block;overflow-x:auto}
+  .ct{font-size:13px}
+  .trow{grid-template-columns:1fr;gap:12px}
+  .t-h1{font-size:52px}
+  .t-wm{font-size:32px}
+  .t-h2{font-size:32px}
+  .t-state{font-size:26px}
+  .wmgrid{grid-template-columns:1fr}
+  .wmcell{min-height:120px;padding:32px 24px}
+  .wmcell span{font-size:32px}
+  .cs{grid-template-columns:1fr;gap:48px}
+  .cs .card{width:80%;margin:0 auto}
+  .arts{grid-template-columns:1fr;gap:0;margin-top:48px}
+  .art{grid-template-columns:120px 1fr;gap:16px}
+  .art h4{font-size:20px}
+  .cmp{grid-template-columns:1fr;gap:24px;margin-bottom:56px}
+  .hero-row{grid-template-columns:1fr;padding:40px 24px;gap:40px}
+  .phone{width:100%;max-width:360px}
+  .sc{display:block;overflow-x:auto}
+  .sc td,.sc th{min-width:92px}
+  .sc td:nth-child(3),.sc td:nth-child(6){min-width:200px}
+  .tally{gap:32px}
+}
+</style>
+</head>
+<body>
+<div class="board">
+
+<!-- 1. Title -->
+<header class="title">
+  <div class="top"><span class="lbl">Teasel furniture revamp</span><span class="lbl">Direction board 3 of 3</span></div>
+  <h1>Direction C. Sunstone</h1>
+  <p class="concept">Stone rooms in hard Mediterranean sun. Architectural, crisp and calm, with the arch as the one recurring shape.</p>
+  <div class="moods"><div>Calm</div><div>Crisp</div><div>Architectural</div></div>
+</header>
+
+<!-- 2. Palette -->
+<section class="sec">
+  <div class="sec-head"><span class="lbl">01 Palette</span><h2>Putty stone, slate ink, one quiet accent</h2>
+  <p>Contrast ratios below are computed in the browser from the hex values. Pass and fail are marked against WCAG AA: 4.5 to 1 for body text, 3 to 1 for large text and interface components.</p></div>
+  <div class="chips" id="chips"></div>
+  <table class="ct" id="ct"><thead><tr><th>Sample</th><th>Foreground on background</th><th>Ratio</th><th>AA text, 4.5</th><th>AA large or UI, 3</th><th>Where it is used</th></tr></thead><tbody></tbody></table>
+  <p class="note" id="palnote"></p>
+</section>
+
+<!-- 3. Type -->
+<section class="sec">
+  <div class="sec-head"><span class="lbl">02 Type</span><h2>Grotesk headings, a serif for reading</h2>
+  <p>Two families, three faces: Archivo (variable width and weight), Source Serif 4 roman and italic. The inversion is deliberate: the grotesk carries the brand, the serif carries the reading.</p></div>
+  <div class="specimen">
+    <div class="trow"><span class="lbl">Display H1</span><div class="t-h1">Quiet rooms</div><div class="meta">Archivo, width 112, weight 300, 96 px, line height 1.0</div></div>
+    <div class="trow"><span class="lbl">Wordmark</span><div class="t-wm">Teasel</div><div class="meta">Archivo, width 125, weight 500, caps, tracking +0.02em, 56 px shown</div></div>
+    <div class="trow"><span class="lbl">Section heading</span><div class="t-h2">Furniture made to order</div><div class="meta">Archivo, width 100, weight 300, 48 px, line height 1.1</div></div>
+    <div class="trow"><span class="lbl">Lead</span><p class="t-lead">A small workshop making tables, benches and shelves in solid oak and ash, one piece at a time.</p><div class="meta">Source Serif 4, weight 400, 22 px, line height 1.55</div></div>
+    <div class="trow"><span class="lbl">Body</span><p class="t-body">Every piece is cut, joined and oiled by hand in our workshop, then wrapped and sent to you. We make a few at a time, so each one has our full attention from the first cut to the last coat of oil.</p><div class="meta">Source Serif 4, weight 400, 16 px, line height 1.65</div></div>
+    <div class="trow"><span class="lbl">Label</span><span class="lbl" style="font-size:13px;color:var(--slate)">No. 3 · Arriving</span><div class="meta">Archivo, width 75, weight 400, uppercase, tracking +0.08em, 12 to 13 px</div></div>
+    <div class="trow"><span class="lbl">Small and caption</span><p style="font-size:14px;color:var(--muted)">Fallow Table and Tansy Chairs in morning light.</p><div class="meta">Source Serif 4, weight 400, 14 px, muted ink</div></div>
+    <div class="trow"><span class="lbl">Statement</span><p class="t-state">Fewer things, made to be mended.</p><div class="meta">Source Serif 4 italic, weight 400, 36 px, on the slate band</div></div>
+    <div class="trow"><span class="lbl">Spec figures</span><div class="t-fig">130 cm &nbsp; 38 cm &nbsp; 46 cm &nbsp; 4.5 cm</div><div class="meta">Archivo, width 100, weight 400, tabular figures, 28 px shown (18 px in use)</div></div>
+    <div class="trow"><span class="lbl">Price</span><div class="t-fig">$3,400 &nbsp; $890 &nbsp; $260</div><div class="meta">Archivo, width 100, weight 400, tabular figures, 16 to 28 px</div></div>
+  </div>
+</section>
+
+<!-- 4. Wordmarks -->
+<section class="sec">
+  <div class="sec-head"><span class="lbl">03 Wordmarks</span><h2>Three names, one expanded wordmark</h2>
+  <p>The shortlist set in Archivo Expanded, caps, medium. Teasel is the working name used on every mock below. Each wordmark is shown on the putty ground and on dark slate.</p></div>
+  <div class="wmgrid">
+    <div class="wmcell g"><span>Teasel</span></div><div class="wmcell g"><span>Kestin</span></div><div class="wmcell g"><span>Oskel</span></div>
+    <div class="wmcell d"><span>Teasel</span></div><div class="wmcell d"><span>Kestin</span></div><div class="wmcell d"><span>Oskel</span></div>
+  </div>
+  <div class="wmsmall">
+    <div class="fav"><div class="tile">T</div><div class="tile s">T</div><div class="tile l">T</div><span class="lbl">Favicon tile, first letter</span></div>
+    <div class="fav"><div class="tile">K</div><div class="tile">O</div><span class="lbl">Alternates</span></div>
+    <div class="fav"><span class="stamp">Teasel</span><span class="lbl">Maker's mark, 10 px, for the underside of a seat</span></div>
+  </div>
+</section>
+
+<!-- 5. Cards -->
+<section class="sec">
+  <div class="sec-head"><span class="lbl">04 Card system</span><h2>The arch frames the piece</h2>
+  <p>Product and lookbook images sit in a tall arch. Material and article cards stay rectangular, so the arch reads as the product's own frame. Buttons and chips are square.</p></div>
+  <div class="cs">
+    <div><div id="card-d"></div><p class="lbl cap">Arch card, default</p></div>
+    <div><div id="card-h"></div><p class="lbl cap">Arch card, hover, drawn static: photo up 2%, ochre rule under the name</p></div>
+    <div>
+      <a class="rect"><div class="ph"><img src="web/p2-C-material.jpg" alt="Limestone, oak block, metal pin, flax cord and cork in hard sun" style="--s:1.0"></div>
+      <div class="t"><span class="lbl">Material</span><h4>Honed limestone</h4><p>Cut from one block and honed by hand, so every top has a faint fossil in it.</p></div></a>
+      <p class="lbl cap">Material card, rectangular</p>
+    </div>
+  </div>
+  <div class="arts">
+    <a class="art"><div class="ph"><img src="web/p2-C-product1.jpg" alt="Furrow Bench in white oak with three shallow grooves" style="--s:2;--ox:40%;--oy:48%"></div><div><span class="lbl">Journal · 4 min read</span><h4>Why the Furrow Bench has three grooves</h4><p>A short note on rows in a field, and on giving a hand something to find.</p></div></a>
+    <a class="art"><div class="ph"><img src="web/p2-C-hero.jpg" alt="Oak dining table and chairs in a sunlit room" style="--s:1.5;--ox:45%;--oy:55%"></div><div><span class="lbl">Journal · 3 min read</span><h4>Oiling oak, once a year</h4><p>What to do, how long it takes, and why a little neglect is fine.</p></div></a>
+  </div>
+  <p class="lbl cap" style="margin-top:12px">Article row cards, rectangular</p>
+</section>
+</div>
+
+<!-- 6. Hero mock -->
+<div class="board"><section class="sec">
+  <div class="sec-head"><span class="lbl">05 Home hero</span><h2>A bright room, and the name across the top</h2>
+  <p>The expanded wordmark runs the full width of the image. Copy sits below on the ground in two columns.</p></div></section></div>
+<div class="frame"><div class="tag lbl"><span>Home hero at 1440</span><span>Teasel</span></div>
+<div class="mock m-hero" id="hero-main">
+  <div class="hi"><img src="web/p2-C-hero.jpg" alt="Sunlit dining room with an oak table and four ash chairs">
+    <div class="nav"><span class="lbl m">Menu</span><div><span class="lbl">Shop</span><span class="lbl">Lookbook</span><span class="lbl">About</span><span class="lbl">Journal</span><span class="lbl">Contact</span><span class="lbl">Bag 0</span></div><span class="lbl m">Bag 0</span></div>
+    <div class="wm fit"><span>Teasel</span></div>
+  </div>
+  <div class="copy">
+    <h2>Solid wood furniture, made slowly and made to last.</h2>
+    <div><p class="lead">Teasel is a small workshop making tables, benches and shelves to order. Each piece is cut, joined and oiled by hand, then sent to you within five to seven weeks.</p>
+      <div class="acts"><a class="btn">View the collection</a><a class="lnk">Read our story</a></div></div>
+  </div>
+</div></div>
+<div class="frame" style="border-top:0"><div class="hero-row">
+  <div><h3>Phone, 390 px</h3><ul>
+    <li>The wordmark fits the width of the image at every size, so the name is the first thing seen.</li>
+    <li>The photo crops to 4:5 around the table and chairs; the wall above stays quiet for the wordmark.</li>
+    <li>Copy stacks to one column. One button, one text link, both at least 44 px tall.</li></ul></div>
+  <div class="phone"><div class="sbx" data-w="390" data-src="hero-main"></div></div>
+</div></div>
+
+<!-- 7. Shop -->
+<div class="board"><section class="sec">
+  <div class="sec-head"><span class="lbl">06 Shop grid</span><h2>Arches with wide gutters</h2>
+  <p>Three arches per row at 1440 with 96 px gutters. Two on tablet, one at 80% width on a phone.</p></div></section></div>
+<div class="frame"><div class="tag lbl"><span>Shop snippet at 1440</span><span>Real names and prices</span></div>
+<div class="mock m-shop" id="shop-main"><div class="in2">
+  <div class="hd"><div><h2>The collection</h2><p class="sub">Nine pieces in three groups, each made to order in solid wood.</p></div>
+    <div class="chips2"><span class="chipbtn on">All</span><span class="chipbtn">Dining</span><span class="chipbtn">Living</span><span class="chipbtn">Entryway</span></div></div>
+  <div class="grid" id="shop-grid"></div>
+</div></div></div>
+
+<!-- 8. PDP -->
+<div class="board"><section class="sec">
+  <div class="sec-head"><span class="lbl">07 Product page</span><h2>One tall arch, a calm column of facts</h2>
+  <p>The arch on the left, specifications in a two column grid on the right, and the gallery strip alternating arches and rectangles.</p></div></section></div>
+<div class="frame"><div class="tag lbl"><span>Product page snippet at 1440</span><span>Furrow Bench</span></div>
+<div class="mock m-pdp" id="pdp-main">
+  <div class="top">
+    <div class="ph arch"><img src="web/p2-C-product1.jpg" alt="Furrow Bench in white oak with three grooves along the seat" style="height:100%"></div>
+    <div>
+      <span class="lbl">No. 3 · Arriving</span>
+      <h2>Furrow Bench</h2>
+      <div class="price">$890</div>
+      <div class="desc"><p>Somewhere to sit at the door, and somewhere to put the bag down. The Furrow Bench is long enough for two people to pull on boots side by side, and low enough to tuck beneath a window or a row of coats.</p>
+      <p>Three shallow grooves, cut by hand, run the length of the seat, like rows in a ploughed field. They give the eye lines to follow and your hand something to find.</p></div>
+      <dl>
+        <div><dt>Length</dt><dd>130 cm</dd></div><div><dt>Depth</dt><dd>38 cm</dd></div>
+        <div><dt>Height</dt><dd>46 cm</dd></div><div><dt>Seat thickness</dt><dd>4.5 cm</dd></div>
+        <div><dt>Seats</dt><dd>2 to 3</dd></div><div><dt>Weight</dt><dd>22 kg</dd></div>
+        <div><dt>Material</dt><dd>Solid white oak</dd></div><div><dt>Lead time</dt><dd>5 to 7 weeks</dd></div>
+      </dl>
+      <div class="acts"><a class="btn">Enquire about this piece</a><small>Custom lengths up to 180 cm on request.</small></div>
+    </div>
+  </div>
+  <div class="strip"><span class="lbl">Gallery</span>
+    <div class="row">
+      <div class="it ph arch a"><img src="web/p2-C-product2.jpg" alt="Linnet Rail with a flax tote and a wool coat" style="--s:1.1;--ox:70%;--oy:45%;height:100%"></div>
+      <div class="it ph r" style="width:480px"><img src="web/p2-C-product1.jpg" alt="Close view of the three grooves and the olive branch" style="--s:2.2;--ox:55%;--oy:40%"></div>
+      <div class="it ph arch a"><img src="web/p2-C-hero.jpg" alt="Oak table in morning sun" style="--s:1.7;--ox:44%;--oy:60%;height:100%"></div>
+      <div class="it ph r" style="width:480px"><img src="web/p2-C-material.jpg" alt="Oak block, limestone and cork" style="--s:1.3;--ox:80%;--oy:20%"></div>
+      <div class="it ph arch a"><img src="web/p2-C-product1.jpg" alt="Furrow Bench in the sun" style="--s:1.3;--ox:20%;--oy:65%;height:100%"></div>
+    </div>
+  </div>
+</div></div>
+
+<!-- 9. Lookbook -->
+<div class="board"><section class="sec">
+  <div class="sec-head"><span class="lbl">08 Lookbook</span><h2>A centred column, an arch to open each room</h2>
+  <p>Each room starts on an arch crop, then opens out to a wide image. The filter is a row of square chips.</p></div></section></div>
+<div class="frame"><div class="tag lbl"><span>Lookbook snippet at 1440</span><span>Room filters</span></div>
+<div class="mock m-look" id="look-main">
+  <div class="hd"><h2>Lookbook</h2><div class="fl"><span class="chipbtn on">Dining</span><span class="chipbtn">Living</span><span class="chipbtn">Entryway</span><span class="chipbtn">Workshop</span></div></div>
+  <div class="col">
+    <div class="room"><span class="lbl">Room 1</span><h3>Dining</h3></div>
+    <figure><div class="ph arch"><img src="web/p2-C-hero.jpg" alt="Olive branch, stone bowl and ochre mug on the oak table" style="--s:1.9;--ox:48%;--oy:62%;height:100%"></div>
+      <figcaption><b>Fallow Table</b>, with a stone bowl and the first sun of the day.</figcaption></figure>
+    <figure><div class="ph wide"><img src="web/p2-C-hero.jpg" alt="Fallow Table with four Tansy Chairs in a sunlit room"></div>
+      <figcaption><b>Fallow Table and Tansy Chairs</b>, seating eight.</figcaption></figure>
+    <div class="room"><span class="lbl">Room 2</span><h3>Entryway</h3></div>
+    <figure><div class="ph arch"><img src="web/p2-C-product2.jpg" alt="Linnet Rail with a flax tote and a coat" style="height:100%"></div>
+      <figcaption><b>Linnet Rail</b>, five pegs and a long wall.</figcaption></figure>
+  </div>
+</div></div>
+
+<!-- 10. Materials -->
+<div class="board"><section class="sec">
+  <div class="sec-head"><span class="lbl">09 Materials</span><h2>Chosen for how they age</h2>
+  <p>A material page set on the putty ground, closing on the slate statement band.</p></div></section></div>
+<div class="frame"><div class="tag lbl"><span>Materials section at 1440</span><span>With the slate statement band</span></div>
+<div class="mock m-mat" id="mat-main">
+  <div class="g">
+    <div class="ph"><img src="web/p2-C-material.jpg" alt="Limestone, oak block with a metal pin, flax cord and cork in hard sun"></div>
+    <div><span class="lbl">Materials</span><h2>Wood, stone and a little metal.</h2>
+      <p class="lead">We use a short list of materials and learn them well. Each one is chosen because it looks better after ten years of use than on the day it arrives.</p>
+      <ul>
+        <li><b>White oak</b><span>Straight grain with a fine silver fleck. Oiled, never lacquered.</span></li>
+        <li><b>Ash</b><span>Pale and light, with an open grain that shows up in morning sun.</span></li>
+        <li><b>Honed limestone</b><span>A matt stone that holds a coffee cup and the story of the room.</span></li>
+        <li><b>Patinated bronze</b><span>Pegs and pins that darken gently with every touch.</span></li>
+        <li><b>Raw flax</b><span>Undyed cord and cloth for pads and ties.</span></li>
+        <li><b>Cork</b><span>Under every foot that meets a stone floor.</span></li>
+      </ul></div>
+  </div>
+  <div class="band"><span class="lbl">The workshop</span><p>We make fewer things, and we make them to be mended rather than replaced.</p></div>
+</div></div>
+
+<!-- 11. Side by side -->
+<div class="board"><section class="sec">
+  <div class="sec-head"><span class="lbl">10 Source and Direction C</span><h2>Where we are leaving, and where we land</h2>
+  <p>The current site on the left, scaled down, and the Direction C mock on the right at the same width. On a phone the 390 captures are used.</p></div>
+  <div id="cmps"></div>
+</section></div>
+
+<!-- 12. Score -->
+<div class="board"><section class="sec" style="padding-top:0">
+  <div class="sec-head"><span class="lbl">11 Feeling profile</span><h2>Scorecard against the 15 rows</h2>
+  <p>Rows 1, 2, 7, 8, 11 and 12 are projected from the geometry of these mocks, not measured on a built site. Rows 4, 6 and 9 are checked directly against the board. Rows 3, 5, 13, 14 and 15 are judged against the stated bands. Rerun feeling-profile.mjs once the direction is built.</p></div>
+  <div class="tally" id="tally"></div>
+  <table class="sc" id="sc"><thead><tr><th>#</th><th>Dimension</th><th>Allowed band</th><th>Direction C</th><th>Result</th><th>Why</th></tr></thead><tbody></tbody></table>
+  <p class="note" style="margin-top:56px"><b style="font-weight:500;color:var(--slate)">The ochre alternative.</b> The specified ochre #9C7A33 is L* 53.2 with chroma 43, so it misses row 14 on lightness and chroma, and at 3.2 to 1 against putty it also fails AA for small text, which contradicts the note in the spec that it was darkened for AA. The stone ochre #A59C88 is L* 64.6 with chroma 11.7, inside the band, and carries slate label text at 5.9 to 1. Used as a button and active chip fill only, it passes. If the owner wants the warmer hue back for text, the ochre ink #7A5F1F reaches 4.8 to 1, but it would add accent text and miss row 14's fill only rule.</p>
+</section></div>
+
+<div class="foot"><div class="board"><span class="w">Teasel</span><span class="lbl">Direction C. Sunstone. Board for owner review.</span></div></div>
+
+<script>
+/* ---------- colour maths ---------- */
+const lin=v=>{v/=255;return v<=.04045?v/12.92:Math.pow((v+.055)/1.055,2.4)};
+const rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+const lum=h=>{const[r,g,b]=rgb(h).map(lin);return .2126*r+.7152*g+.0722*b};
+const cr=(a,b)=>{const x=lum(a),y=lum(b);return (Math.max(x,y)+.05)/(Math.min(x,y)+.05)};
+const lab=h=>{const[r,g,b]=rgb(h).map(lin);const X=(.4124*r+.3576*g+.1805*b)/.95047,Y=.2126*r+.7152*g+.0722*b,Z=(.0193*r+.1192*g+.9505*b)/1.08883;const f=t=>t>216/24389?Math.cbrt(t):(24389/27*t+16)/116;const L=116*f(Y)-16,a=500*(f(X)-f(Y)),bb=200*(f(Y)-f(Z));return{L,a,b:bb,C:Math.hypot(a,bb)}};
+const P={putty:'#E9E6DD',raised:'#F3F1EB',slate:'#1C2326',muted:'#58605F',band:'#23292B',ochre:'#9C7A33',stone:'#A59C88',ink:'#7A5F1F'};
+
+const chips=[
+ ['Putty stone',P.putty,'Ground, 60%'],['Raised',P.raised,'Cards, mats, tag bars'],['Slate',P.slate,'Ink and headings'],['Muted ink',P.muted,'Captions, labels'],
+ ['Slate band',P.band,'Footer, statement band'],['Ochre (spec)',P.ochre,'Specified accent'],['Stone ochre',P.stone,'Proposed accent, fills only'],['Ochre ink',P.ink,'Optional label text']];
+document.getElementById('chips').innerHTML=chips.map(([n,h,r])=>{const l=lab(h);return `<div class="chip"><div class="sw" style="background:${h}"></div><b>${n}</b><code>${h}</code><code>L* ${l.L.toFixed(1)}, C ${l.C.toFixed(1)}</code><span class="lbl">${r}</span></div>`}).join('');
+
+const pairs=[
+ [P.slate,P.putty,'Body and headings on the ground'],
+ [P.slate,P.raised,'Text on cards and bars'],
+ [P.muted,P.putty,'Captions and labels on the ground'],
+ [P.muted,P.raised,'Labels on raised surfaces'],
+ [P.putty,P.band,'Footer and statement band text'],
+ [P.slate,P.stone,'Button and active chip label (proposed fill)'],
+ [P.slate,P.ochre,'Label on the specified ochre fill'],
+ [P.ochre,P.putty,'Specified ochre as small label text'],
+ [P.ink,P.putty,'Ochre ink as small label text'],
+ [P.ochre,P.putty,'Hover rule against the ground (non-text, 3 needed)','ui']
+];
+const tb=document.querySelector('#ct tbody');
+pairs.forEach(([fg,bg,use,mode])=>{const r=cr(fg,bg);const t=r>=4.5,u=r>=3;
+ tb.insertAdjacentHTML('beforeend',`<tr><td>${mode==='ui'?`<span class="aa" style="background:${bg}"><span style="display:block;width:40px;height:2px;background:${fg}"></span></span>`:`<span class="aa" style="color:${fg};background:${bg}">Aa</span>`}</td><td>${fg} on ${bg}</td><td class="r">${r.toFixed(2)} to 1</td><td class="res">${mode==='ui'?'Not applicable':(t?'Pass':'Fail')}</td><td class="res">${u?'Pass':'Fail'}</td><td>${use}</td></tr>`)});
+const ol=lab(P.ochre),sl=lab(P.stone),gl=lab(P.putty);
+document.getElementById('palnote').textContent=`Ground putty is L* ${gl.L.toFixed(1)} with b* +${gl.b.toFixed(1)}, inside the warm off-white band. The specified ochre is L* ${ol.L.toFixed(1)} and chroma ${ol.C.toFixed(1)}. The proposed stone ochre is L* ${sl.L.toFixed(1)} and chroma ${sl.C.toFixed(1)}. The slate label on the specified ochre reaches only ${cr(P.slate,P.ochre).toFixed(1)} to 1, so the proposal swaps the fill, not the label colour.`;
+
+/* ---------- cards ---------- */
+const COL={
+ fur:{n:'Furrow Bench',p:'$890',l:'No. 3 · Arriving',img:'web/p2-C-product1.jpg',alt:'Furrow Bench in white oak with three grooves',st:''},
+ lin:{n:'Linnet Rail',p:'$260',l:'No. 3 · Arriving',img:'web/p2-C-product2.jpg',alt:'Linnet Rail with a flax tote and a coat',st:''},
+ fal:{n:'Fallow Table',p:'$3,400',l:'No. 1 · Gathering',img:'web/p2-C-hero.jpg',alt:'Fallow Table with Tansy Chairs in morning sun',st:'--s:1.0;--ox:46%;--oy:55%'}
+};
+const card=(k,hover)=>{const c=COL[k];return `<a class="card ${hover?'is-hover':''}"><div class="ph arch"><img src="${c.img}" alt="${c.alt}" style="${c.st}"></div><div class="meta"><span class="lbl">${c.l}</span><div class="nm">${c.n}</div><span class="rule"></span><div class="pr">${c.p}</div></div></a>`};
+document.getElementById('card-d').innerHTML=card('fur',false);
+document.getElementById('card-h').innerHTML=card('fur',true);
+document.getElementById('shop-grid').innerHTML=card('fal')+card('fur')+card('lin');
+/* the Fallow crop is a slice of a 3:2 photo, so the arch uses object-position */
+document.querySelectorAll('.card img[src$="hero.jpg"]').forEach(i=>{i.style.objectPosition='46% 50%'});
+
+/* ---------- scorecard ---------- */
+const rows=[
+ [1,'Light ground share of page height','45 to 88% per route, mean 60 to 80%','About 70% (putty bands plus bright photo bands)','pass','Projected. Putty carries every text band; the only dark bands are the statement band and footer.'],
+ [2,'Dark share of page height','12 to 40% mean; ends dark; dark bands are full-bleed photo or footer, not flat panels','About 20%, ends on the slate footer; the statement band is a flat slate panel inside content','near','Share is inside the band, but the slate statement band is a flat panel, and no dark photographic break exists because all four photos are sunlit.'],
+ [3,'Light ground lightness',`L* 90 to 98, b* +1 to +8`,`Putty L* ${gl.L.toFixed(1)}, b* +${gl.b.toFixed(1)}; raised L* ${lab(P.raised).L.toFixed(1)}, b* +${lab(P.raised).b.toFixed(1)}`,'pass','Both light grounds sit in band. Putty is close to the lower edge of L*, so do not go any greyer.'],
+ [4,'Dark ground and dark photo bands','Footer L* 5 to 20; dark photo bands L* 10 to 40; no flat mid-tone bands',`Footer L* ${lab(P.band).L.toFixed(1)}; no dark photo bands (photos average L* 55 to 61); no mid-tone flat bands`,'pass','Footer passes. The photos are mid-bright, so none counts as a dark photo band and none breaks the rule.'],
+ [5,'Card shape and radius','Radius 0 to 12 px; no pill or circle containers','Arch frame with a full semicircular top; buttons, chips, material and article cards at 0 px','miss','Deliberate miss. The brief asks for new card shapes and the arch is the direction. Buttons and chips stay square.'],
+ [6,'Box-shadow and card borders','0 shadows; borders only 1 px hairlines','0 shadows; only 1 px hairlines on chips and rules','pass','No shadow, glow or glass anywhere on the board.'],
+ [7,'Card area share of page, 1440','50% or less any route; 30% or less on home, about, contact, blog','Home about 20%, shop about 45%, product about 40%, lookbook about 50 to 56%','near','Projected. The lookbook column of large arch and wide frames sits on the line. Shop with three arches per row is the next closest.'],
+ [8,'Raster photo share of page area, 1440','25 to 70% per route, mean 40 to 62%','About 45 to 60%','pass','Projected from the mocks. All imagery is photographic.'],
+ [9,'Photographic share; graphic content','100% realistic photography; SVG 10% or less','100% photography; the arch is a CSS crop of the photo; no illustration, pattern or SVG art','pass','Only the wordmark is type; there are no icons on the board.'],
+ [10,'Product shots mix','In-room 55 to 75%, studio 5 to 20%, detail 15 to 30%; mains show the named product','4 of 4 images are in-room or detail; 0 studio shots; each product image shows its named piece','near','The mains pass. The mix is not yet in band: the shoot list needs 5 to 20% plain studio shots on stone.'],
+ [11,'First screen density, 1440','Text 20% or less; empty ground 30% or more; image 10 to 65%','Shop: image about 40%, text about 8%, empty about 50%','pass','Projected from the shop mock.'],
+ [12,'First screen density, 390','Text 40% or less; empty 30% or more; image 8 to 55%','Shop: image about 45%, text about 20%, empty about 35%','pass','Projected. The arch at 80% width keeps the image under the cap.'],
+ [13,'Heading weight and display role','H1 to H3 weight 300 to 400; H1 80 to 120 px desktop, 44 to 64 px phone; display to body 6:1; not Inter','H1 Archivo 300 at 96 px and 52 px; body 16 px gives exactly 6:1; the hero wordmark is Archivo 500 at about 250 px','near','The text hierarchy passes. The full-width wordmark is a logo at weight 500 and far above 120 px; if the reviewer counts it as the H1, it misses.'],
+ [14,'Accent','One accent, L* 55 to 75, chroma 12 or less; fill on buttons only; label text at least 4.5:1',`Spec ochre L* ${ol.L.toFixed(1)}, chroma ${ol.C.toFixed(1)}. Proposed stone ochre L* ${sl.L.toFixed(1)}, chroma ${sl.C.toFixed(1)}; slate label ${cr(P.slate,P.stone).toFixed(1)} to 1`,'near','Spec ochre misses on lightness, chroma and AA. The stone ochre fixes all three as a fill. It is scored near because the hover rule is still a 1 px ochre line rather than a fill.'],
+ [15,'Mood in three words','At least 2 of quiet, warm, editorial; none of loud, glossy, playful, techy','Calm, crisp, architectural','near','One match (calm for quiet). Hard sun reads crisp more than warm, and the full-width expanded wordmark is the loudest thing on the board.']
+];
+const tally={pass:0,near:0,miss:0};
+rows.forEach(r=>tally[r[4]]++);
+document.getElementById('tally').innerHTML=['pass','near','miss'].map(k=>`<div>${tally[k]}<span class="lbl">${k==='pass'?'Pass':k==='near'?'Near':'Miss'}</span></div>`).join('');
+document.querySelector('#sc tbody').innerHTML=rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td><span class="vd ${r[4]}">${r[4]}</span></td><td>${r[5]}</td></tr>`).join('');
+
+/* ---------- scale boxes and comparisons ---------- */
+const narrow=()=>innerWidth<=900;
+const cmpDefs=[['Home hero','hero-main','home-hero'],['Shop','shop-main','shop'],['Product page','pdp-main','product'],['Lookbook','look-main','lookbook']];
+document.getElementById('cmps').innerHTML=cmpDefs.map(([t,id,src])=>`<h3>${t}</h3><div class="cmp"><div><div class="cap lbl"><span>Source</span><span>Current site</span></div><div class="box" data-src-box="${src}"><img class="src" alt="Current site, ${t}"></div></div><div><div class="cap lbl"><span>Direction C</span><span>Sunstone</span></div><div class="box"><div class="sb" data-w="${narrow()?390:1440}" data-src="${id}"></div></div></div></div>`).join('');
+
+function build(){
+  document.querySelectorAll('[data-src]').forEach(w=>{
+    const dw=+w.dataset.w, src=document.getElementById(w.dataset.src);
+    w.innerHTML=''; const inn=document.createElement('div'); inn.className='in'; inn.style.width=dw+'px';
+    const cl=src.cloneNode(true); cl.removeAttribute('id'); cl.style.width=dw+'px'; inn.appendChild(cl); w.appendChild(inn);
+    w._inn=inn;
+  });
+  layout();
+}
+function fit(root){
+  root.querySelectorAll('.fit').forEach(el=>{
+    const s=el.querySelector('span'); s.style.fontSize='100px';
+    const avail=el.parentElement.clientWidth-(parseFloat(getComputedStyle(el).left)||0)-(parseFloat(getComputedStyle(el).right)||0);
+    s.style.fontSize=(100*avail/s.offsetWidth)+'px';
+  });
+}
+function layout(){
+  fit(document);
+  document.querySelectorAll('[data-src]').forEach(w=>{
+    const inn=w._inn; if(!inn)return;
+    const dw=+w.dataset.w; fit(inn);
+    const sc=w.clientWidth/dw; inn.style.transform=`scale(${sc})`;
+    w.style.height=(inn.offsetHeight*sc)+'px';
+  });
+  document.querySelectorAll('[data-src-box]').forEach(b=>{
+    const img=b.querySelector('img'); const key=b.dataset.srcBox;
+    const want=`directions/source/${key}@${narrow()?390:1440}.png`.replace('directions/','');
+    if(!img.getAttribute('src')||!img.src.endsWith(want.split('/').pop()))img.src='source/'+key+'@'+(narrow()?390:1440)+'.png';
+    const sibling=b.parentElement.nextElementSibling; /* not used */
+    const mine=b.closest('.cmp').querySelector('.sb');
+    b.style.height=mine.style.height;
+  });
+}
+function dataWidthSync(){document.querySelectorAll('.cmp .sb').forEach(w=>w.dataset.w=narrow()?390:1440)}
+let lastNarrow=narrow();
+async function init(){
+  await Promise.all(['500 100px "Archivo"','300 40px "Archivo"','400 16px "Source Serif 4"','italic 400 16px "Source Serif 4"'].map(f=>document.fonts.load(f).catch(()=>{})));
+  await document.fonts.ready;
+  document.querySelectorAll('.phone .sbx').forEach(w=>{w.style.height='auto'});
+  build();
+  document.body.dataset.ready='1';
+}
+addEventListener('load',()=>{ if(document.body.dataset.ready) {layout();} });
+addEventListener('resize',()=>{ if(narrow()!==lastNarrow){lastNarrow=narrow();dataWidthSync();build();} else layout(); });
+init();
+</script>
+</body>
+</html>

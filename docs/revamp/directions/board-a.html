@@ -1,0 +1,509 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Direction A. Bleached</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&family=Instrument+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ground:#EEEDE8; --raised:#F7F6F2; --ink:#1E1F1C; --muted:#5B5D57;
+  --sage:#6F7A68; --sagefill:#8C9784; --char:#2A2C28; --hair:#CBCAC2;
+  --serif:"Newsreader",Georgia,serif; --sans:"Instrument Sans",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{background:var(--ground);color:var(--ink);font:400 16px/1.6 var(--sans);width:100%;max-width:1440px;margin:0 auto;overflow-x:hidden;font-optical-sizing:auto}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p{text-wrap:pretty}
+h1,h2,h3{text-wrap:balance;font-weight:300}
+.sec{padding:112px 64px 0}
+.sec.tight{padding-top:72px}
+.eyebrow{font:400 13px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.sh{display:flex;gap:24px;align-items:baseline;border-top:1px solid var(--hair);padding-top:20px;margin-bottom:48px}
+.sh .n{font:400 13px var(--mono);color:var(--muted);min-width:32px}
+.sh h2{font:300 40px/1.1 var(--serif);letter-spacing:-.005em}
+.sh p{margin-left:auto;max-width:460px;color:var(--muted);font-size:15px;text-align:left}
+.note{font-size:14px;color:var(--muted);max-width:720px;margin-top:20px}
+
+/* 1 title */
+.title{padding:56px 64px 0}
+.title .bar{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--hair);padding-bottom:20px}
+.title h1{font:300 clamp(56px,8vw,112px)/1 var(--serif);letter-spacing:-.015em;margin-top:96px}
+.title h1 em{font-style:italic}
+.title .concept{font:300 28px/1.35 var(--serif);max-width:760px;margin-top:40px}
+.moods{display:flex;gap:56px;margin-top:64px;padding-bottom:0}
+.moods div{font:italic 300 32px/1 var(--serif)}
+.moods small{display:block;font:400 13px var(--mono);color:var(--muted);margin-bottom:12px;font-style:normal}
+
+/* 2 palette */
+.chips{display:grid;grid-template-columns:repeat(7,1fr);gap:0;border:1px solid var(--hair)}
+.chip{min-height:240px;padding:20px;display:flex;flex-direction:column;justify-content:space-between;border-right:1px solid var(--hair)}
+.chip:last-child{border-right:0}
+.chip b{font:300 24px/1.1 var(--serif)}
+.chip .hx{font:400 13px var(--mono)}
+.chip .rl{font-size:13px;line-height:1.4;margin-top:6px}
+table{border-collapse:collapse;width:100%}
+.ct{margin-top:48px;font-size:14px}
+.ct th,.ct td{text-align:left;padding:12px 16px 12px 0;border-bottom:1px solid var(--hair);vertical-align:middle}
+.ct th{font:400 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.ct td.m{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.sw{display:inline-flex;align-items:center;justify-content:center;width:64px;height:32px;font:400 15px var(--serif);border:1px solid var(--hair)}
+.tag{display:inline-block;font:400 12px/1 var(--mono);padding:6px 8px;border:1px solid currentColor;letter-spacing:.04em}
+.tag.pass{color:#3F5A3A}.tag.fail,.tag.miss{color:#8A3B2C}.tag.near{color:#7A5B18}
+
+/* 3 type */
+.spec{display:grid;grid-template-columns:200px 1fr;column-gap:40px;border-top:1px solid var(--hair);padding:28px 0;align-items:baseline}
+.spec .meta{font:400 12px/1.6 var(--mono);color:var(--muted)}
+.spec .meta b{display:block;font:400 13px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--ink);margin-bottom:4px}
+.t-h1{font:300 96px/1 var(--serif);letter-spacing:-.015em}
+.t-h2{font:300 56px/1.05 var(--serif);letter-spacing:-.01em}
+.t-lead{font:400 22px/1.5 var(--sans);max-width:640px}
+.t-body{font:400 16px/1.65 var(--sans);max-width:600px}
+.t-label{font:400 13px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase}
+.t-small{font:400 14px/1.5 var(--sans);color:var(--muted)}
+.t-state{font:italic 300 44px/1.2 var(--serif);max-width:980px}
+.t-fig{font:400 15px/1.7 var(--mono);font-variant-numeric:tabular-nums}
+.t-price{font:400 24px/1 var(--mono);font-variant-numeric:tabular-nums}
+
+/* 4 wordmarks */
+.wm{font:300 40px/1 var(--serif);text-transform:uppercase;letter-spacing:.14em;padding-left:.14em}
+.wgrid{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--hair)}
+.wcell{padding:56px 40px;display:flex;flex-direction:column;gap:20px;border-bottom:1px solid var(--hair)}
+.wcell.d{background:var(--char);color:var(--ground)}
+.wcell:nth-child(odd){border-right:1px solid var(--hair)}
+.wcell .eyebrow{color:inherit;opacity:.8}
+.wcell.d .eyebrow{color:#C9CAC3;opacity:1}
+.wlast{display:flex;gap:56px;align-items:flex-end;margin-top:48px;flex-wrap:wrap}
+.tile{width:64px;height:64px;background:var(--char);color:var(--ground);display:flex;align-items:center;justify-content:center;font:300 36px/1 var(--serif)}
+.tile.l{background:var(--raised);color:var(--ink);border:1px solid var(--ink)}
+.stamp{display:inline-flex;flex-direction:column;align-items:center;gap:6px;border:1px solid var(--ink);padding:10px 12px}
+.stamp i{font:300 11px/1 var(--serif);font-style:normal;letter-spacing:.14em;text-transform:uppercase;padding-left:.14em}
+.stamp s{text-decoration:none;font:400 9px/1 var(--mono);letter-spacing:.06em;color:var(--muted)}
+
+/* cards */
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;align-items:start}
+.card{display:block}
+.card .im{aspect-ratio:4/5;overflow:hidden;background:var(--raised)}
+.card .im img{width:100%;height:100%;object-fit:cover;transition:transform 900ms ease}
+.card .cap{border-top:1px solid var(--hair);margin-top:14px;padding-top:14px}
+.card .row{display:flex;justify-content:space-between;align-items:baseline;gap:16px}
+.card .nm{font:300 24px/1.2 var(--serif);color:var(--muted);transition:color 900ms ease}
+.card .pr{font:400 15px var(--mono);font-variant-numeric:tabular-nums}
+.card .lb{font:400 12px/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+.card.hover .im img,.card:hover .im img{transform:scale(1.03)}
+.card.hover .nm,.card:hover .nm{color:var(--ink)}
+.card.hover .pr{color:var(--ink)}
+.tagline{font:400 12px var(--mono);color:var(--muted);margin-bottom:16px;display:block}
+.artrow{display:grid;grid-template-columns:200px 1fr;gap:28px;border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);padding:24px 0;margin-top:40px}
+.artrow .im{aspect-ratio:4/5;overflow:hidden}
+.artrow .im img{width:100%;height:100%;object-fit:cover}
+.artrow h3{font:300 32px/1.15 var(--serif);margin:12px 0}
+.artrow p{color:var(--muted);max-width:520px}
+.lnk{border-bottom:1px solid var(--sage);padding-bottom:2px}
+
+/* mocks */
+.fit{width:100%;min-width:0}
+.stage{width:1440px;overflow:hidden;background:var(--ground);position:relative}
+.mock-h{display:flex;justify-content:space-between;align-items:center;height:72px;padding:0 64px;background:var(--ground)}
+.mock-h .wm{font-size:20px}
+.mock-h nav{display:flex;gap:40px;font:400 15px var(--sans)}
+.hero{position:relative}
+.hero img{width:100%;aspect-ratio:3/2;object-fit:cover}
+.hero .c1{position:absolute;left:58%;top:9%;width:34%}
+.hero .c1 h2{font:300 68px/1.04 var(--serif);letter-spacing:-.012em}
+.hero .c2{position:absolute;left:58%;top:42%;width:27%}
+.hero .c2 p{font:400 17px/1.6 var(--sans);color:#3B3D38}
+.hero .c2 .lnk{display:inline-block;margin-top:20px;font:500 16px var(--sans);border-color:var(--sage)}
+.hero .tick{position:absolute;left:58%;bottom:7%;font:400 12px var(--mono);color:#fff;letter-spacing:.06em}
+.phone{width:406px;border:1px solid var(--ink);padding:8px;background:var(--ink);border-radius:36px}
+.phone .scr{width:390px;height:780px;background:var(--ground);position:relative;overflow:hidden;border-radius:28px}
+.phone .ph{display:flex;justify-content:space-between;align-items:center;height:56px;padding:0 20px}
+.phone .ph .wm{font-size:15px}
+.phone .ph span{font:400 14px var(--sans)}
+.phone .hi{position:absolute;left:0;right:0;top:56px;bottom:0}
+.phone .hi img{width:100%;height:100%;object-fit:cover;object-position:88% 50%}
+.phone .t{position:absolute;left:24px;right:24px;top:84px}
+.phone .t h2{font:300 44px/1.05 var(--serif);letter-spacing:-.012em}
+.phone .t p{font:400 15px/1.55 var(--sans);margin-top:18px;color:#3B3D38}
+.phone .t .lnk{display:inline-block;margin-top:14px;font:500 15px var(--sans)}
+.rowhero{display:grid;grid-template-columns:minmax(0,1fr) 406px;gap:32px;align-items:start}
+
+.shop{padding:0 64px 120px}
+.shop .top{display:flex;justify-content:space-between;align-items:flex-end;padding-top:72px;padding-bottom:48px}
+.shop h2.ttl{font:300 72px/1 var(--serif);letter-spacing:-.012em}
+.filters{display:flex;gap:32px;font:400 15px var(--sans);color:var(--muted)}
+.filters .on{color:var(--ink);border-bottom:1px solid var(--sage);padding-bottom:4px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;align-items:start}
+.grid3 > :nth-child(2){margin-top:96px}
+.grid3 .card .im{aspect-ratio:3/4}
+.mat .im{aspect-ratio:3/4;overflow:hidden}
+.mat .im img{width:100%;height:100%;object-fit:cover}
+.mat .cap{border-top:1px solid var(--hair);margin-top:14px;padding-top:14px}
+.mat .nm{font:300 24px/1.2 var(--serif)}
+.mat p{font-size:14px;color:var(--muted);margin-top:6px;max-width:34ch}
+
+.prod{padding:48px 64px 0}
+.prod .crumb{font:400 13px var(--sans);color:var(--muted);letter-spacing:.14em;text-transform:uppercase;margin-bottom:32px}
+.pgrid{display:grid;grid-template-columns:7fr 5fr;gap:64px}
+.pgrid .main{aspect-ratio:7/8;overflow:hidden}
+.pgrid .main img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.pinfo .lbl{font:400 13px var(--mono);color:var(--muted)}
+.pinfo h2{font:300 72px/1 var(--serif);letter-spacing:-.012em;margin:14px 0 18px}
+.pinfo .pr{font:400 26px var(--mono);font-variant-numeric:tabular-nums}
+.pinfo p{margin-top:24px;max-width:46ch}
+.dl{display:grid;grid-template-columns:1fr 1fr;column-gap:32px;margin-top:36px;border-top:1px solid var(--hair)}
+.dl div{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--hair);padding:12px 0}
+.dl dt{font:400 13px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.dl dd{font:400 15px var(--mono);font-variant-numeric:tabular-nums}
+.btn{display:inline-block;margin-top:36px;background:var(--sagefill);color:var(--ink);font:500 16px var(--sans);padding:16px 32px;border-radius:0}
+.pinfo .lead{margin-top:14px;font:400 14px var(--sans);color:var(--muted)}
+.strip{display:flex;gap:24px;margin-top:80px;padding-bottom:96px;margin-right:-64px}
+.strip .fr{flex:0 0 300px}
+.strip .fr .im{aspect-ratio:4/5;overflow:hidden}
+.strip .fr .im img{width:100%;height:100%;object-fit:cover}
+.strip .fr .c{border-top:1px solid var(--hair);margin-top:12px;padding-top:10px;display:flex;gap:12px;font:400 12px var(--mono);color:var(--muted)}
+
+.look{padding:72px 64px 120px}
+.look .top{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:48px}
+.look h2.ttl{font:300 72px/1 var(--serif);letter-spacing:-.012em}
+.look .cap{display:flex;gap:20px;border-top:1px solid var(--hair);margin-top:14px;padding-top:12px;font:400 14px var(--sans)}
+.look .cap span{font:400 12px var(--mono);color:var(--muted);min-width:28px;padding-top:2px}
+.look .full .im{aspect-ratio:21/10;overflow:hidden}
+.look .full img{width:100%;height:100%;object-fit:cover;object-position:50% 62%}
+.look .pair{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:64px}
+.look .pair .im{aspect-ratio:4/3;overflow:hidden}
+.look .pair img{width:100%;height:100%;object-fit:cover}
+
+.band{background:var(--char);color:var(--ground);padding:120px 64px;display:grid;grid-template-columns:1fr 1fr;gap:96px;align-items:center}
+.band .eyebrow{color:#C9CAC3}
+.band h2{font:300 64px/1.05 var(--serif);letter-spacing:-.012em;margin:20px 0 28px}
+.band p{max-width:46ch;color:#DAD9D2}
+.band dl{margin-top:36px;border-top:1px solid #55574F}
+.band dl div{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #55574F}
+.band dt{font:400 13px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:#C9CAC3}
+.band dd{font:400 15px var(--mono)}
+.band .im{aspect-ratio:4/5;overflow:hidden}
+.band .im img{width:100%;height:100%;object-fit:cover}
+
+/* compare */
+.cmp>div{min-width:0}
+.cmp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;margin-bottom:64px}
+.cmp .lab{font:400 13px var(--sans);letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px;display:flex;justify-content:space-between}
+.cmp .lab i{font-style:normal;font-family:var(--mono);color:var(--muted);letter-spacing:0;text-transform:none}
+.cbox{overflow:hidden;border:1px solid var(--hair);background:var(--ground)}
+.cbox img{width:100%}
+.cmp h3{font:300 28px var(--serif);margin-bottom:20px}
+.cmpwrap h3{font:300 28px var(--serif);margin-bottom:20px}
+
+/* score */
+.score{font-size:14px}
+.score th,.score td{padding:14px 16px 14px 0;border-bottom:1px solid var(--hair);text-align:left;vertical-align:top}
+.score th{font:400 12px var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);border-top:1px solid var(--hair)}
+.score td:first-child{font-family:var(--mono);color:var(--muted)}
+.score td.v{font-family:var(--mono);font-size:13px;font-variant-numeric:tabular-nums}
+.sum{display:flex;gap:56px;margin-bottom:40px;flex-wrap:wrap}
+.sum div{font:300 64px/1 var(--serif)}
+.sum small{display:block;font:400 13px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:8px}
+.tint{display:flex;gap:40px;align-items:center;margin-top:48px;padding:32px;background:var(--raised);border:1px solid var(--hair);flex-wrap:wrap}
+.tint .b{padding:16px 32px;font:500 16px var(--sans)}
+footer.f{background:var(--char);color:var(--ground);margin-top:120px;padding:56px 64px;display:flex;justify-content:space-between;align-items:baseline;gap:24px;flex-wrap:wrap}
+footer.f .wm{font-size:20px}
+footer.f span{font:400 13px var(--mono);color:#C9CAC3}
+
+@media (max-width:900px){
+  .sec{padding:72px 24px 0}.title{padding:32px 24px 0}.sec.tight{padding-top:48px}
+  .title h1{margin-top:56px}.moods{gap:28px;flex-wrap:wrap}.moods div{font-size:26px}
+  .sh{flex-wrap:wrap;gap:8px 16px}.sh h2{font-size:32px}.sh p{margin-left:0;flex-basis:100%}
+  .chips{grid-template-columns:repeat(2,1fr)}.chip{min-height:150px;border-bottom:1px solid var(--hair)}
+  .spec{grid-template-columns:1fr;row-gap:12px}
+  .t-h1{font-size:56px}.t-h2{font-size:40px}.t-state{font-size:32px}
+  .wgrid{grid-template-columns:1fr}.wcell:nth-child(odd){border-right:0}.wm{font-size:30px}
+  .cards3{grid-template-columns:1fr}
+  .rowhero{grid-template-columns:minmax(0,1fr)}.phone{zoom:.84}.cmp>div{min-width:0}
+  .cmp{grid-template-columns:1fr;gap:24px}
+  .ct,.score{display:block;overflow-x:auto}
+  .sum{gap:28px}.sum div{font-size:44px}
+  .artrow{grid-template-columns:120px 1fr;gap:16px}.artrow h3{font-size:24px}
+  .tint{gap:20px}
+  footer.f{padding:40px 24px}
+}
+</style>
+</head>
+<body>
+
+<!-- 1 TITLE -->
+<header class="title">
+  <div class="bar"><span class="eyebrow">Zootric for Teasel, direction board</span><span class="mono" style="font-size:13px;color:var(--muted)">A of C</span></div>
+  <h1>Direction A.<br><em>Bleached</em></h1>
+  <p class="concept">A gallery of pale timber in north light. The page feels like a white room with one piece placed in it.</p>
+  <div class="moods"><div><small>01</small>Quiet</div><div><small>02</small>Airy</div><div><small>03</small>Editorial</div></div>
+</header>
+
+<!-- 2 PALETTE -->
+<section class="sec">
+  <div class="sh"><span class="n">01</span><h2>Palette</h2><p>Seven values. The accent stays under two percent of any page. Ratios below are computed live from the hex values.</p></div>
+  <div class="chips" id="chips"></div>
+  <table class="ct" id="ct"><thead><tr><th>Pair</th><th>Use</th><th>Ratio</th><th>Needs</th><th>WCAG AA</th></tr></thead><tbody></tbody></table>
+  <p class="note">Sage as specified is only 3.84 to 1 against the ground, so it cannot carry link text at body size. It passes as a 1 px underline or an active filter mark (3 to 1). The proposed fill tint takes ink labels at 5.42 to 1.</p>
+</section>
+
+<!-- 3 TYPE -->
+<section class="sec">
+  <div class="sh"><span class="n">02</span><h2>Type specimen</h2><p>Three faces: Newsreader for display, Instrument Sans for text, IBM Plex Mono for figures. Nothing heavier than 400 except 500 on 16 px actions.</p></div>
+  <div class="spec"><div class="meta"><b>Display H1</b>Newsreader 300<br>96 / 96 px, tracking -0.015em<br>phone: 48 px</div><div class="t-h1">Pale timber, placed with care</div></div>
+  <div class="spec"><div class="meta"><b>Section heading</b>Newsreader 300<br>56 / 59 px</div><div class="t-h2">Made one at a time</div></div>
+  <div class="spec"><div class="meta"><b>Lead</b>Instrument Sans 400<br>22 / 33 px</div><div class="t-lead">Solid oak, ash and walnut, joined by hand and oiled until the grain is the only decoration.</div></div>
+  <div class="spec"><div class="meta"><b>Body</b>Instrument Sans 400<br>16 / 26 px</div><div class="t-body">Every piece is made to order in the workshop. It arrives with a wall fixing kit, a small tin of hardwax oil and a card showing which board it was cut from, so you know where it began.</div></div>
+  <div class="spec"><div class="meta"><b>Label</b>Instrument Sans 400<br>13 px, caps, +0.14em</div><div class="t-label">No. 2 · Resting</div></div>
+  <div class="spec"><div class="meta"><b>Small</b>Instrument Sans 400<br>14 / 21 px, muted ink</div><div class="t-small">Made to order in 6 to 8 weeks. Two person delivery included.</div></div>
+  <div class="spec"><div class="meta"><b>Statement</b>Newsreader 300 italic<br>44 / 53 px</div><div class="t-state">A room is finished when there is space left in it.</div></div>
+  <div class="spec"><div class="meta"><b>Spec figures</b>IBM Plex Mono 400<br>15 / 26 px, tabular figures</div><div class="t-fig">Height 150 cm<br>Width 100 cm<br>Load per shelf 25 kg</div></div>
+  <div class="spec" style="border-bottom:1px solid var(--hair)"><div class="meta"><b>Price</b>IBM Plex Mono 400<br>24 px, tabular figures</div><div class="t-price">$1,480<span style="color:var(--muted);margin-left:32px">$620</span></div></div>
+</section>
+
+<!-- 4 WORDMARKS -->
+<section class="sec">
+  <div class="sh"><span class="n">03</span><h2>Wordmark strip</h2><p>Newsreader 300, capitals, +0.14em. The three shortlisted names, on ground and on charcoal.</p></div>
+  <div class="wgrid">
+    <div class="wcell"><span class="eyebrow">Teasel, on ground</span><span class="wm">Teasel</span></div>
+    <div class="wcell d"><span class="eyebrow">Teasel, on charcoal</span><span class="wm">Teasel</span></div>
+    <div class="wcell"><span class="eyebrow">Kestin, on ground</span><span class="wm">Kestin</span></div>
+    <div class="wcell d"><span class="eyebrow">Kestin, on charcoal</span><span class="wm">Kestin</span></div>
+    <div class="wcell"><span class="eyebrow">Oskel, on ground</span><span class="wm">Oskel</span></div>
+    <div class="wcell d"><span class="eyebrow">Oskel, on charcoal</span><span class="wm">Oskel</span></div>
+  </div>
+  <div class="wlast">
+    <div><span class="eyebrow" style="display:block;margin-bottom:14px">Favicon tile</span><div style="display:flex;gap:12px"><div class="tile">T</div><div class="tile l">T</div></div></div>
+    <div><span class="eyebrow" style="display:block;margin-bottom:14px">Small size, 11 px</span><span class="wm" style="font-size:11px">Teasel</span></div>
+    <div><span class="eyebrow" style="display:block;margin-bottom:14px">Maker's mark, burned or stamped</span><div class="stamp"><i>Teasel</i><s>No. 2 · 2026</s></div></div>
+  </div>
+</section>
+
+<!-- 5 CARDS -->
+<section class="sec">
+  <div class="sh"><span class="n">04</span><h2>Card system</h2><p>Museum label. Square corners, no shadow. Image, one hairline, then name left and price right in mono. On touch the caption is always shown.</p></div>
+  <div class="cards3">
+    <div>
+      <span class="tagline">Product card, default</span>
+      <a class="card"><div class="im"><img src="web/p2-A-product1.jpg" alt="Hollin Shelf in pale ash with walnut wedges"></div><div class="cap"><div class="row"><span class="nm">Hollin Shelf</span><span class="pr">$1,480</span></div><div class="lb">No. 2 · Resting</div></div></a>
+    </div>
+    <div>
+      <span class="tagline">Product card, hover (image 1.03 over 900 ms, caption ink deepens)</span>
+      <a class="card hover"><div class="im"><img src="web/p2-A-product2.jpg" alt="Bramble Table with a limestone top"></div><div class="cap"><div class="row"><span class="nm">Bramble Table</span><span class="pr">$620</span></div><div class="lb">No. 2 · Resting</div></div></a>
+    </div>
+    <div>
+      <span class="tagline">Material card</span>
+      <div class="mat"><div class="im" style="aspect-ratio:4/5"><img src="web/p2-A-material.jpg" alt="Dovetailed corner of a bleached white oak box on travertine"></div><div class="cap"><div class="nm">White oak</div><p>Quarter sawn, hand cut joints, matte hardwax oil at about five percent sheen.</p></div></div>
+    </div>
+  </div>
+  <div class="artrow">
+    <div class="im"><img src="web/p2-A-hero.jpg" alt="A vase with bare branches on a travertine table" style="object-position:34% 60%"></div>
+    <div>
+      <span class="eyebrow">Journal</span> <span class="mono" style="font-size:13px;color:var(--muted);margin-left:12px">6 min read</span>
+      <h3>Why we leave the wedge showing</h3>
+      <p>The walnut wedge is the one part of a Hollin Shelf that could be hidden, and the one part we never hide. Here is how it works, and why it lets the shelf come apart.</p>
+      <p style="margin-top:16px"><a class="lnk">Read the entry</a></p>
+    </div>
+  </div>
+  <p class="note">Article row card shown above the cards' own grid rhythm, since journal entries sit in a list, not a grid.</p>
+</section>
+
+<!-- 6 HERO -->
+<section class="sec">
+  <div class="sh"><span class="n">05</span><h2>Mock: home hero</h2><p>Light, not dark. The wordmark sits small, top left. Two copy blocks sit in the empty wall. The blur-in plays on the headline only.</p></div>
+  <div class="rowhero">
+    <div class="fit" data-fit>
+      <div class="stage" data-mock="hero">
+        <div class="mock-h"><span class="wm">Teasel</span><nav><span>Shop</span><span>Lookbook</span><span>About</span><span>Contact</span></nav></div>
+        <div class="hero">
+          <img src="web/p2-A-hero.jpg" alt="A living room with a bleached oak sofa base, a travertine table and bare branches in a bone vase">
+          <div class="c1"><h2>Quiet furniture, made one piece at a time.</h2></div>
+          <div class="c2"><p>Solid oak, ash and walnut, joined by hand and finished with oil. Each piece leaves our workshop six to eight weeks after you order it.</p><a class="lnk">See the collection</a></div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="phone"><div class="scr">
+        <div class="ph"><span class="wm">Teasel</span><span>Menu</span></div>
+        <div class="hi"><img src="web/p2-A-hero.jpg" alt="Living room hero cropped for a phone"></div>
+        <div class="t"><h2>Quiet furniture, made one piece at a time.</h2><p>Solid oak, ash and walnut, joined by hand and finished with oil.</p><a class="lnk">See the collection</a></div>
+      </div></div>
+      <p class="note" style="margin-top:16px;max-width:406px">Phone at 390 px. The crop moves to the right of the room so the empty wall stays behind the copy.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 7 SHOP -->
+<section class="sec tight">
+  <div class="sh"><span class="n">06</span><h2>Mock: shop grid</h2><p>Three columns at 1440. The middle column sits 96 px lower. Two columns on tablet, one on phone.</p></div>
+  <div class="fit" data-fit style="border:1px solid var(--hair)">
+    <div class="stage" data-mock="shop">
+      <div class="mock-h"><span class="wm">Teasel</span><nav><span>Shop</span><span>Lookbook</span><span>About</span><span>Contact</span></nav></div>
+      <div class="shop">
+        <div class="top"><h2 class="ttl">The collection</h2><div class="filters"><span class="on">All</span><span>Gathering</span><span>Resting</span><span>Arriving</span></div></div>
+        <div class="grid3">
+          <a class="card"><div class="im"><img src="web/p2-A-product1.jpg" alt="Hollin Shelf"></div><div class="cap"><div class="row"><span class="nm">Hollin Shelf</span><span class="pr">$1,480</span></div><div class="lb">No. 2 · Resting</div></div></a>
+          <a class="card"><div class="im"><img src="web/p2-A-product2.jpg" alt="Bramble Table"></div><div class="cap"><div class="row"><span class="nm">Bramble Table</span><span class="pr">$620</span></div><div class="lb">No. 2 · Resting</div></div></a>
+          <div class="mat"><div class="im"><img src="web/p2-A-material.jpg" alt="Bleached white oak dovetail"></div><div class="cap"><div class="nm">White oak</div><p>The pale timber behind every piece in the collection.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 8 PRODUCT -->
+<section class="sec tight">
+  <div class="sh"><span class="n">07</span><h2>Mock: product page</h2><p>Image at 7 of 12, specs in a two column list with mono figures. The gallery below loops slowly as museum label frames.</p></div>
+  <div class="fit" data-fit style="border:1px solid var(--hair)">
+    <div class="stage" data-mock="product">
+      <div class="mock-h"><span class="wm">Teasel</span><nav><span>Shop</span><span>Lookbook</span><span>About</span><span>Contact</span></nav></div>
+      <div class="prod">
+        <div class="crumb">Shop / Resting</div>
+        <div class="pgrid">
+          <div class="main"><img src="web/p2-A-product1.jpg" alt="Hollin Shelf"></div>
+          <div class="pinfo">
+            <div class="lbl">No. 2 · Resting</div>
+            <h2>Hollin Shelf</h2>
+            <div class="pr">$1,480</div>
+            <p>Shelving you can take apart and carry to the next home. The Hollin Shelf is built with no screws or glue in its joints, only tenons and walnut wedges, so it comes down flat and goes back up in minutes.</p>
+            <p style="margin-top:16px">It stands open on every side, so light passes through and the room stays calm and easy to cross.</p>
+            <dl class="dl">
+              <div><dt>Height</dt><dd>150 cm</dd></div><div><dt>Width</dt><dd>100 cm</dd></div>
+              <div><dt>Depth</dt><dd>32 cm</dd></div><div><dt>Spacing</dt><dd>40 cm</dd></div>
+              <div><dt>Weight</dt><dd>38 kg</dd></div><div><dt>Per shelf</dt><dd>25 kg</dd></div>
+            </dl>
+            <a class="btn">Enquire about this piece</a>
+            <div class="lead">Made to order in 6 to 8 weeks.</div>
+          </div>
+        </div>
+        <div class="strip">
+          <div class="fr"><div class="im"><img src="web/p2-A-product1.jpg" alt="Hollin Shelf, front"></div><div class="c"><span>01</span><span>Front</span></div></div>
+          <div class="fr"><div class="im"><img src="web/p2-A-product1.jpg" alt="Walnut wedges on the end board" style="transform:scale(2.6);transform-origin:88% 40%"></div><div class="c"><span>02</span><span>Wedge joint</span></div></div>
+          <div class="fr"><div class="im"><img src="web/p2-A-product1.jpg" alt="Upper shelf with a jug and branches" style="transform:scale(1.9);transform-origin:36% 30%"></div><div class="c"><span>03</span><span>Upper shelf</span></div></div>
+          <div class="fr"><div class="im"><img src="web/p2-A-product2.jpg" alt="Bramble Table beside the sofa"></div><div class="c"><span>04</span><span>In the room</span></div></div>
+          <div class="fr"><div class="im"><img src="web/p2-A-material.jpg" alt="Oak joinery detail"></div><div class="c"><span>05</span><span>Oak detail</span></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 LOOKBOOK -->
+<section class="sec tight">
+  <div class="sh"><span class="n">08</span><h2>Mock: lookbook</h2><p>One full width image, then a pair, each labelled like a gallery caption. The room filter is a text list with the sage underline.</p></div>
+  <div class="fit" data-fit style="border:1px solid var(--hair)">
+    <div class="stage" data-mock="look">
+      <div class="mock-h"><span class="wm">Teasel</span><nav><span>Shop</span><span>Lookbook</span><span>About</span><span>Contact</span></nav></div>
+      <div class="look">
+        <div class="top"><h2 class="ttl">Lookbook</h2><div class="filters"><span>Dining</span><span class="on">Living</span><span>Entryway</span><span>Workshop</span></div></div>
+        <div class="full"><div class="im"><img src="web/p2-A-hero.jpg" alt="Living room in north light"></div><div class="cap"><span>01</span>Living room, north light, mid morning.</div></div>
+        <div class="pair">
+          <div><div class="im"><img src="web/p2-A-product1.jpg" alt="Hollin Shelf against a plaster wall" style="object-position:50% 30%"></div><div class="cap"><span>02</span>Hollin Shelf against limewash plaster.</div></div>
+          <div><div class="im"><img src="web/p2-A-product2.jpg" alt="Bramble Table next to the sofa" style="object-position:50% 40%"></div><div class="cap"><span>03</span>Bramble Table beside the sofa.</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 MATERIALS -->
+<section class="sec tight">
+  <div class="sh"><span class="n">09</span><h2>Mock: materials</h2><p>The one full-bleed charcoal band, as the spec describes it.</p></div>
+</section>
+<div class="fit" data-fit>
+  <div class="stage" data-mock="mat" style="background:transparent">
+    <div class="band">
+      <div>
+        <span class="eyebrow">Materials</span>
+        <h2>Pale timber, left honest.</h2>
+        <p>We work in white oak, ash and walnut, with honed limestone for the tops that need weight. Nothing is stained. A matte hardwax oil protects the wood and leaves the grain and pores open to the touch.</p>
+        <dl><div><dt>White oak</dt><dd>Tables, benches</dd></div><div><dt>Ash</dt><dd>Shelves, chairs</dd></div><div><dt>Walnut</dt><dd>Wedges, plugs</dd></div><div><dt>Limestone</dt><dd>Side table tops</dd></div></dl>
+      </div>
+      <div class="im"><img src="web/p2-A-material.jpg" alt="Dovetailed bleached white oak box with boucle and linen on travertine"></div>
+    </div>
+  </div>
+</div>
+
+<!-- 11 COMPARE -->
+<section class="sec">
+  <div class="sh"><span class="n">10</span><h2>Side by side</h2><p>The source site on the left, direction A on the right, same crop and scale.</p></div>
+  <div class="cmpwrap" id="cmps">
+    <div class="cmp" data-k="hero" data-src="source/home-hero@1440.png" data-h="900"><div><div class="lab">Source <i>home</i></div><div class="cbox"></div></div><div><div class="lab">Direction A <i>home</i></div><div class="cbox"></div></div></div>
+    <div class="cmp" data-k="shop" data-src="source/shop@1440.png" data-h="1100"><div><div class="lab">Source <i>shop</i></div><div class="cbox"></div></div><div><div class="lab">Direction A <i>shop</i></div><div class="cbox"></div></div></div>
+    <div class="cmp" data-k="product" data-src="source/product@1440.png" data-h="1100"><div><div class="lab">Source <i>product</i></div><div class="cbox"></div></div><div><div class="lab">Direction A <i>product</i></div><div class="cbox"></div></div></div>
+    <div class="cmp" data-k="look" data-src="source/lookbook@1440.png" data-h="1100"><div><div class="lab">Source <i>lookbook</i></div><div class="cbox"></div></div><div><div class="lab">Direction A <i>lookbook</i></div><div class="cbox"></div></div></div>
+  </div>
+</section>
+
+<!-- 12 SCORE -->
+<section class="sec tight">
+  <div class="sh"><span class="n">11</span><h2>Feeling profile score</h2><p>Rows 1 to 12 and 14 are estimated from the mocks on this board and must be re-measured on the built site. Computed values are marked as such.</p></div>
+  <div class="sum"><div>11<small>Pass</small></div><div>3<small>Near</small></div><div>1<small>Miss</small></div></div>
+  <table class="score" id="score"><thead><tr><th style="width:36px">#</th><th style="width:210px">Dimension</th><th style="width:300px">Allowed band</th><th>Direction A value</th><th style="width:80px">Result</th></tr></thead><tbody></tbody></table>
+
+  <div class="tint">
+    <div><span class="eyebrow">Accent as specified</span><div style="display:flex;gap:12px;margin-top:12px;align-items:center"><span class="b" style="background:#6F7A68;color:var(--ground);padding:16px 32px;font:500 16px var(--sans)">Enquire</span><span class="mono" style="font-size:13px">#6F7A68, L* 49.9, C 11.5<br>label 3.84 to 1</span></div></div>
+    <div><span class="eyebrow">Proposed fill tint</span><div style="display:flex;gap:12px;margin-top:12px;align-items:center"><span class="b" style="background:#8C9784;color:var(--ink);padding:16px 32px;font:500 16px var(--sans)">Enquire</span><span class="mono" style="font-size:13px">#8C9784, L* 61.1, C 11.5<br>ink label 5.42 to 1</span></div></div>
+  </div>
+</section>
+
+<footer class="f"><span class="wm">Teasel</span><span>Direction A. Bleached. Working name, pending trademark check.</span></footer>
+
+<script>
+const H={ground:'#EEEDE8',raised:'#F7F6F2',ink:'#1E1F1C',muted:'#5B5D57',sage:'#6F7A68',tint:'#8C9784',char:'#2A2C28'};
+const lin=v=>{v/=255;return v<=.04045?v/12.92:Math.pow((v+.055)/1.055,2.4)};
+const rgb=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+const lum=h=>{const[r,g,b]=rgb(h).map(lin);return .2126*r+.7152*g+.0722*b};
+const cr=(a,b)=>{const x=lum(a),y=lum(b);return (Math.max(x,y)+.05)/(Math.min(x,y)+.05)};
+const chips=[['Limewash',H.ground,'Ground, 60%',H.ink],['Raised',H.raised,'Raised surface',H.ink],['Ink',H.ink,'Text and marks',H.ground],['Muted ink',H.muted,'Secondary text ',H.raised],['Sage grey',H.sage,'Underline and active filter',H.raised],['Sage fill tint',H.tint,'Proposed button fill',H.ink],['Charcoal',H.char,'Footer and one band',H.ground]];
+document.getElementById('chips').innerHTML=chips.map(c=>`<div class="chip" style="background:${c[1]};color:${c[3]}"><div><b>${c[0]}</b><div class="rl">${c[2]}</div></div><div class="hx">${c[1]}</div></div>`).join('');
+const pairs=[['Ink on limewash',H.ink,H.ground,'Body text',4.5],['Ink on raised',H.ink,H.raised,'Body text on cards',4.5],['Muted on limewash',H.muted,H.ground,'Secondary text',4.5],['Muted on raised',H.muted,H.raised,'Captions',4.5],['Sage on limewash',H.sage,H.ground,'Link text at body size',4.5],['Sage on raised',H.sage,H.raised,'Link text on cards',4.5],['Sage on limewash',H.sage,H.ground,'1 px underline, active filter',3],['Limewash on charcoal',H.ground,H.char,'Footer and band text',4.5],['Ink on sage fill tint',H.ink,H.tint,'Proposed button label',4.5],['Limewash on sage',H.ground,H.sage,'Button label, as specified',4.5],['Ink on sage',H.ink,H.sage,'Button label, alternative',4.5],['Sage fill tint on limewash',H.tint,H.ground,'Button shape (label names it)',3]];
+document.querySelector('#ct tbody').innerHTML=pairs.map(p=>{const r=cr(p[1],p[2]);const ok=r>=p[4];return `<tr><td><span class="sw" style="background:${p[2]};color:${p[1]}">Aa</span> &nbsp;${p[0]}</td><td>${p[3]}</td><td class="m">${r.toFixed(2)} to 1</td><td class="m">${p[4]} to 1</td><td><span class="tag ${ok?'pass':'fail'}">${ok?'AA pass':'AA fail'}</span></td></tr>`}).join('');
+
+const rows=[
+[1,'Light ground share of page height','45 to 88% per route, mean 60 to 80%','Estimated at 1440: home 71, shop 74, product 70, lookbook 72, mean about 72. Hero photo is a bright band and counts as light.','pass'],
+[2,'Dark share of page height','12 to 40% mean; ends on dark; dark bands full-bleed photo or footer, not flat panels','Estimated mean 20 to 24% (footer plus one band). The spec makes the band flat charcoal, which is a flat panel inside content. Fix: make the band a full-bleed dark photograph, or drop it.','near'],
+[3,'Light ground lightness','L* 90 to 98, b* +1 to +8','Computed: limewash L* 93.7, b* +2.5. Raised L* 96.9, b* +2.0.','pass'],
+[4,'Dark ground and dark photo bands','Footer L* 5 to 20; no mid tone flat bands','Computed: charcoal L* 17.7. No mid tone flat bands. No dark photo bands in A, the hero is bright.','pass'],
+[5,'Card shape and radius','0 to 12 px, no pills or circles','Radius 0 on cards, buttons and chips.','pass'],
+[6,'Box-shadow and card borders','0 shadows, borders 1px hairline only','0 shadows. 1 px hairlines only.','pass'],
+[7,'Card area share (1440)','50% or less; 30% or less on home, about, contact, blog','Estimated: home 22%, shop 44%, product 41%, lookbook 52 to 56%. Full width lookbook images push it over 50%. Fix: cap the full width image at 80% of the column.','near'],
+[8,'Raster photo share of page area','25 to 70% per route, mean 40 to 62%','Estimated 45 to 62% at 1440, mean about 54%.','pass'],
+[9,'Photographic share; graphic content','100% photography; SVG 10% or less','100% photography. No SVG beyond text wordmark.','pass'],
+[10,'Product shots mix','In-room 55 to 75%, studio 5 to 20%, detail 15 to 30%; mains show the named product','Both product mains show the named piece. The mix cannot be measured until all nine are shot.','near'],
+[11,'First screen density, 1440 x 900','Text 20% or less; empty 30% or more; image 10 to 65%','Estimated product page: image 47%, text 13%, empty 40%.','pass'],
+[12,'First screen density, 390 x 844','Text 40% or less; empty 30% or more; image 8 to 55%','Estimated product page: image 44%, text 24%, empty 32%.','pass'],
+[13,'Heading weight and display role','H1 to H3 at 300 to 400; H1 80 to 120 px desktop, 44 to 64 px phone; display to body 6:1; not Inter','H1 Newsreader 300 at 96 px (phone 48 px), body 16 px gives exactly 6.0:1. 500 only on 16 px actions.','pass'],
+[14,'Accent','L* 55 to 75, chroma 12 or less; fill on buttons only; area under 1% at 1440; label at least 4.5:1','Computed: sage #6F7A68 L* 49.9, chroma 11.5. Fails the L* floor, is used as text and underline (not fill only), and its label contrast is 3.84:1. With the tint #8C9784 (L* 61.1, chroma 11.5, ink label 5.42:1) used as button fill only, this row passes.','miss'],
+[15,'Mood in three words','At least 2 of quiet, warm, editorial; none of loud, glossy, playful, techy','Quiet, airy, editorial. Two of three. Warm is the weakest word because the ground is greyer than the source.','pass']];
+document.querySelector('#score tbody').innerHTML=rows.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td class="v">${r[3]}</td><td><span class="tag ${r[4]}">${r[4]}</span></td></tr>`).join('');
+
+/* compare: clone mocks */
+document.querySelectorAll('.cmp').forEach(c=>{
+  const k=c.dataset.k;const boxes=c.querySelectorAll('.cbox');
+  const im=new Image();im.src=c.dataset.src;im.alt='Source capture';boxes[0].appendChild(im);
+  const src=document.querySelector('.stage[data-mock="'+k+'"]');
+  const cl=src.cloneNode(true);cl.removeAttribute('data-mock');cl.style.background='var(--ground)';
+  boxes[1].appendChild(cl);
+});
+function fit(){
+  document.querySelectorAll('[data-fit]').forEach(f=>{const s=f.querySelector('.stage');const z=Math.min(1,f.clientWidth/1440);s.style.zoom=z;});
+  document.querySelectorAll('.cmp').forEach(c=>{
+    const boxes=c.querySelectorAll('.cbox');const w=boxes[0].clientWidth-2;const z=w/1440;const h=+c.dataset.h*z;
+    boxes.forEach(b=>{b.style.height=h+2+'px'});
+    boxes[0].firstChild.style.width='100%';boxes[0].firstChild.style.display='block';
+    const cl=boxes[1].firstChild;cl.style.zoom=z;
+  });
+}
+window.addEventListener('resize',fit);
+document.fonts.ready.then(()=>{fit();setTimeout(fit,300)});
+window.addEventListener('load',()=>{fit();setTimeout(fit,300)});
+fit();
+</script>
+</body>
+</html>
