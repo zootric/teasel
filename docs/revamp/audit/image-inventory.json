@@ -1,0 +1,2003 @@
+{
+  "/": [
+    {
+      "src": "/images/home/hero.jpg",
+      "alt": "A slatted wooden armchair on a steel frame in a dim concrete room",
+      "w": 1440,
+      "h": 900,
+      "y": 0
+    },
+    {
+      "src": "/images/products/vale-bench/main.png",
+      "alt": "Vale Bench",
+      "w": 453,
+      "h": 547,
+      "y": 1199
+    },
+    {
+      "src": "/images/products/soren-dining-table/main.png",
+      "alt": "Soren Dining Table",
+      "w": 453,
+      "h": 547,
+      "y": 1199
+    },
+    {
+      "src": "/images/products/alder-chair/main.png",
+      "alt": "Alder Chair",
+      "w": 453,
+      "h": 547,
+      "y": 1199
+    },
+    {
+      "src": "/images/home/statement.png",
+      "alt": "A sculptural black stool with organic, branching legs",
+      "w": 705,
+      "h": 940,
+      "y": 1787
+    },
+    {
+      "src": "/images/materials/oak.png",
+      "alt": "Oak — material study",
+      "w": 453,
+      "h": 547,
+      "y": 3034
+    },
+    {
+      "src": "/images/materials/steel.png",
+      "alt": "Steel — material study",
+      "w": 453,
+      "h": 547,
+      "y": 3034
+    },
+    {
+      "src": "/images/materials/linen.png",
+      "alt": "Linen — material study",
+      "w": 453,
+      "h": 547,
+      "y": 3034
+    },
+    {
+      "src": "/images/home/styled-spaces.jpg",
+      "alt": "A rust velvet armchair and ottoman in a softly lit room",
+      "w": 1440,
+      "h": 900,
+      "y": 3614
+    },
+    {
+      "src": "/images/footer/newsletter.jpg",
+      "alt": "A person seated on a tan leather sofa beneath a single pendant light",
+      "w": 570,
+      "h": 350,
+      "y": 4661
+    },
+    {
+      "src": "/images/brand/wordmark.svg",
+      "alt": "ARLOW®",
+      "w": 1400,
+      "h": 255,
+      "y": 5067
+    }
+  ],
+  "/shop": [
+    {
+      "src": "/images/products/oren-mirror/main.jpg",
+      "alt": "Oren Mirror",
+      "w": 335,
+      "h": 460,
+      "y": 370
+    },
+    {
+      "src": "/images/products/brant-pedestal/main.jpg",
+      "alt": "Brant Pedestal",
+      "w": 335,
+      "h": 460,
+      "y": 370
+    },
+    {
+      "src": "/images/products/noma-tray/main.jpg",
+      "alt": "Noma Tray",
+      "w": 335,
+      "h": 460,
+      "y": 370
+    },
+    {
+      "src": "/images/products/lune-side-table/main.jpg",
+      "alt": "Lune Side Table",
+      "w": 335,
+      "h": 460,
+      "y": 370
+    },
+    {
+      "src": "/images/products/hald-open-shelf/main.jpg",
+      "alt": "Hald Open Shelf",
+      "w": 335,
+      "h": 460,
+      "y": 863
+    },
+    {
+      "src": "/images/products/mira-console/main.jpg",
+      "alt": "Mira Console",
+      "w": 335,
+      "h": 460,
+      "y": 863
+    },
+    {
+      "src": "/images/products/vale-bench/main.png",
+      "alt": "Vale Bench",
+      "w": 335,
+      "h": 460,
+      "y": 863
+    },
+    {
+      "src": "/images/products/soren-dining-table/main.png",
+      "alt": "Soren Dining Table",
+      "w": 335,
+      "h": 460,
+      "y": 863
+    },
+    {
+      "src": "/images/products/alder-chair/main.png",
+      "alt": "Alder Chair",
+      "w": 335,
+      "h": 460,
+      "y": 1348
+    },
+    {
+      "src": "/images/footer/newsletter.jpg",
+      "alt": "A person seated on a tan leather sofa beneath a single pendant light",
+      "w": 570,
+      "h": 350,
+      "y": 2018
+    },
+    {
+      "src": "/images/brand/wordmark.svg",
+      "alt": "ARLOW®",
+      "w": 1400,
+      "h": 255,
+      "y": 2424
+    }
+  ],
+  "/about": [
+    {
+      "src": "/images/about/workshop.webp",
+      "alt": "Two makers sanding and marking timber at a workbench in the Arlow workshop",
+      "w": 1400,
+      "h": 845,
+      "y": 338
+    },
+    {
+      "src": "/images/about/bench.webp",
+      "alt": "A workbench beneath shelves of stacked timber and hand tools",
+      "w": 1400,
+      "h": 724,
+      "y": 1397
+    },
+    {
+      "src": "/images/about/not-fast.webp",
+      "alt": "A slatted wooden lounge chair on a dark steel base",
+      "w": 1440,
+      "h": 900,
+      "y": 2161
+    },
+    {
+      "src": "/images/footer/newsletter.jpg",
+      "alt": "A person seated on a tan leather sofa beneath a single pendant light",
+      "w": 570,
+      "h": 350,
+      "y": 3209
+    },
+    {
+      "src": "/images/brand/wordmark.svg",
+      "alt": "ARLOW®",
+      "w": 1400,
+      "h": 255,
+      "y": 3615
+    }
+  ],
+  "/lookbook": [
+    {
+      "src": "/images/lookbook/the-sunday-table.jpg",
+      "alt": "The Sunday Table",
+      "w": 335,
+      "h": 460,
+      "y": 427
+    },
+    {
+      "src": "/images/lookbook/long-table-low-light.jpg",
+      "alt": "Long Table, Low Light",
+      "w": 335,
+      "h": 460,
+      "y": 427
+    },
+    {
+      "src": "/images/lookbook/morning-in-the-dining-room.jpg",
+      "alt": "Morning in the Dining Room",
+      "w": 335,
+      "h": 460,
+      "y": 427
+    },
+    {
+      "src": "/images/lookbook/wood-and-afternoon-light.jpg",
+      "alt": "Wood and Afternoon Light",
+      "w": 335,
+      "h": 460,
+      "y": 427
+    },
+    {
+      "src": "/images/lookbook/the-reading-corner.jpg",
+      "alt": "The Reading Corner",
+      "w": 335,
+      "h": 460,
+      "y": 919
+    },
+    {
+      "src": "/images/lookbook/a-quiet-living-room.jpg",
+      "alt": "A Quiet Living Room",
+      "w": 335,
+      "h": 460,
+      "y": 919
+    },
+    {
+      "src": "/images/lookbook/hallway-mirror-and-console.jpg",
+      "alt": "Hallway, Mirror and Console",
+      "w": 335,
+      "h": 460,
+      "y": 919
+    },
+    {
+      "src": "/images/lookbook/reflected-light.jpg",
+      "alt": "Reflected Light",
+      "w": 335,
+      "h": 460,
+      "y": 919
+    },
+    {
+      "src": "/images/lookbook/marking-out.jpg",
+      "alt": "Marking Out",
+      "w": 335,
+      "h": 460,
+      "y": 1405
+    },
+    {
+      "src": "/images/lookbook/by-hand.jpg",
+      "alt": "By Hand",
+      "w": 335,
+      "h": 460,
+      "y": 1405
+    },
+    {
+      "src": "/images/footer/newsletter.jpg",
+      "alt": "A person seated on a tan leather sofa beneath a single pendant light",
+      "w": 570,
+      "h": 350,
+      "y": 2074
+    },
+    {
+      "src": "/images/brand/wordmark.svg",
+      "alt": "ARLOW®",
+      "w": 1400,
+      "h": 255,
+      "y": 2480
+    }
+  ],
+  "/blog": [
+    {
+      "src": "/images/blog/on-quiet-forms.jpg",
+      "alt": "",
+      "w": 510,
+      "h": 340,
+      "y": 330
+    },
+    {
+      "src": "/images/blog/soft-structure.jpg",
+      "alt": "",
+      "w": 510,
+      "h": 340,
+      "y": 750
+    },
+    {
+      "src": "/images/blog/still-objects.jpg",
+      "alt": "",
+      "w": 510,
+      "h": 340,
+      "y": 1170
+    },
+    {
+      "src": "/images/blog/why-we-make-slowly.jpg",
+      "alt": "",
+      "w": 510,
+      "h": 340,
+      "y": 1591
+    },
+    {
+      "src": "/images/blog/caring-for-solid-wood.jpg",
+      "alt": "",
+      "w": 510,
+      "h": 340,
+      "y": 2013
+    },
+    {
+      "src": "/images/blog/living-with-fewer-things.jpg",
+      "alt": "",
+      "w": 510,
+      "h": 340,
+      "y": 2438
+    },
+    {
+      "src": "/images/blog/making-the-alder-chair.jpg",
+      "alt": "",
+      "w": 510,
+      "h": 340,
+      "y": 2862
+    },
+    {
+      "src": "/images/blog/styling-an-entryway.jpg",
+      "alt": "",
+      "w": 510,
+      "h": 340,
+      "y": 3288
+    },
+    {
+      "src": "/images/footer/newsletter.jpg",
+      "alt": "A person seated on a tan leather sofa beneath a single pendant light",
+      "w": 570,
+      "h": 350,
+      "y": 3879
+    },
+    {
+      "src": "/images/brand/wordmark.svg",
+      "alt": "ARLOW®",
+      "w": 1400,
+      "h": 255,
+      "y": 4285
+    }
+  ],
+  "/contact": [
+    {
+      "src": "/images/contact/hero.png",
+      "alt": "A man in a dark suit holding a corded telephone receiver",
+      "w": 1440,
+      "h": 900,
+      "y": 0
+    },
+    {
+      "src": "/images/footer/newsletter.jpg",
+      "alt": "A person seated on a tan leather sofa beneath a single pendant light",
+      "w": 570,
+      "h": 350,
+      "y": 1048
+    },
+    {
+      "src": "/images/brand/wordmark.svg",
+      "alt": "ARLOW®",
+      "w": 1400,
+      "h": 255,
+      "y": 1454
+    }
+  ],
+  "/does-not-exist": [
+    {
+      "src": "/images/not-found/hero.png",
+      "alt": "",
+      "w": 1440,
+      "h": 900,
+      "y": 0
+    }
+  ],
+  "/shop/oren-mirror": [
+    {
+      "src": "/images/products/oren-mirror/main.jpg",
+      "alt": "Oren Mirror",
+      "w": 570,
+      "h": 600,
+      "y": 120
+    },
+    {
+      "src": "/images/products/oren-mirror/gallery-1.jpg",
+      "alt": "Oren Mirror, view 2",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/oren-mirror/gallery-2.jpg",
+      "alt": "Oren Mirror, view 3",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/oren-mirror/gallery-3.jpg",
+      "alt": "Oren Mirror, view 4",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/oren-mirror/gallery-4.jpg",
+      "alt": "Oren Mirror, view 5",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/oren-mirror/gallery-5.jpg",
+      "alt": "Oren Mirror, view 6",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/oren-mirror/gallery-6.jpg",
+      "alt": "Oren Mirror, view 7",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/oren-mirror/gallery-1.jpg",
+      "alt": "Oren Mirror, view 2",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/oren-mirror/gallery-2.jpg",
+      "alt": "Oren Mirror, view 3",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/oren-mirror/gallery-3.jpg",
+      "alt": "Oren Mirror, view 4",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/oren-mirror/gallery-4.jpg",
+      "alt": "Oren Mirror, view 5",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/oren-mirror/gallery-5.jpg",
+      "alt": "Oren Mirror, view 6",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/oren-mirror/gallery-6.jpg",
+      "alt": "Oren Mirror, view 7",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/oren-mirror/main.jpg",
+      "alt": "Oren Mirror",
+      "w": 453,
+      "h": 450,
+      "y": 1713
+    },
+    {
+      "src": "/images/products/brant-pedestal/main.jpg",
+      "alt": "Brant Pedestal",
+      "w": 453,
+      "h": 450,
+      "y": 1713
+    },
+    {
+      "src": "/images/products/noma-tray/main.jpg",
+      "alt": "Noma Tray",
+      "w": 453,
+      "h": 450,
+      "y": 1713
+    },
+    {
+      "src": "/images/footer/newsletter.jpg",
+      "alt": "A person seated on a tan leather sofa beneath a single pendant light",
+      "w": 570,
+      "h": 350,
+      "y": 2391
+    },
+    {
+      "src": "/images/brand/wordmark.svg",
+      "alt": "ARLOW®",
+      "w": 1400,
+      "h": 255,
+      "y": 2797
+    }
+  ],
+  "/shop/brant-pedestal": [
+    {
+      "src": "/images/products/brant-pedestal/main.jpg",
+      "alt": "Brant Pedestal",
+      "w": 570,
+      "h": 600,
+      "y": 120
+    },
+    {
+      "src": "/images/products/brant-pedestal/gallery-1.jpg",
+      "alt": "Brant Pedestal, view 2",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/brant-pedestal/gallery-2.jpg",
+      "alt": "Brant Pedestal, view 3",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/brant-pedestal/gallery-3.jpg",
+      "alt": "Brant Pedestal, view 4",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/brant-pedestal/gallery-4.jpg",
+      "alt": "Brant Pedestal, view 5",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/brant-pedestal/gallery-5.jpg",
+      "alt": "Brant Pedestal, view 6",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/brant-pedestal/gallery-6.jpg",
+      "alt": "Brant Pedestal, view 7",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/brant-pedestal/gallery-1.jpg",
+      "alt": "Brant Pedestal, view 2",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/brant-pedestal/gallery-2.jpg",
+      "alt": "Brant Pedestal, view 3",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/brant-pedestal/gallery-3.jpg",
+      "alt": "Brant Pedestal, view 4",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/brant-pedestal/gallery-4.jpg",
+      "alt": "Brant Pedestal, view 5",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/brant-pedestal/gallery-5.jpg",
+      "alt": "Brant Pedestal, view 6",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/brant-pedestal/gallery-6.jpg",
+      "alt": "Brant Pedestal, view 7",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/oren-mirror/main.jpg",
+      "alt": "Oren Mirror",
+      "w": 453,
+      "h": 450,
+      "y": 1680
+    },
+    {
+      "src": "/images/products/brant-pedestal/main.jpg",
+      "alt": "Brant Pedestal",
+      "w": 453,
+      "h": 450,
+      "y": 1680
+    },
+    {
+      "src": "/images/products/noma-tray/main.jpg",
+      "alt": "Noma Tray",
+      "w": 453,
+      "h": 450,
+      "y": 1680
+    },
+    {
+      "src": "/images/footer/newsletter.jpg",
+      "alt": "A person seated on a tan leather sofa beneath a single pendant light",
+      "w": 570,
+      "h": 350,
+      "y": 2358
+    },
+    {
+      "src": "/images/brand/wordmark.svg",
+      "alt": "ARLOW®",
+      "w": 1400,
+      "h": 255,
+      "y": 2764
+    }
+  ],
+  "/shop/noma-tray": [
+    {
+      "src": "/images/products/noma-tray/main.jpg",
+      "alt": "Noma Tray",
+      "w": 570,
+      "h": 600,
+      "y": 120
+    },
+    {
+      "src": "/images/products/noma-tray/gallery-1.jpg",
+      "alt": "Noma Tray, view 2",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/noma-tray/gallery-2.jpg",
+      "alt": "Noma Tray, view 3",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/noma-tray/gallery-3.jpg",
+      "alt": "Noma Tray, view 4",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/noma-tray/gallery-4.jpg",
+      "alt": "Noma Tray, view 5",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/noma-tray/gallery-5.jpg",
+      "alt": "Noma Tray, view 6",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/noma-tray/gallery-6.jpg",
+      "alt": "Noma Tray, view 7",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/noma-tray/gallery-1.jpg",
+      "alt": "Noma Tray, view 2",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/noma-tray/gallery-2.jpg",
+      "alt": "Noma Tray, view 3",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/noma-tray/gallery-3.jpg",
+      "alt": "Noma Tray, view 4",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/noma-tray/gallery-4.jpg",
+      "alt": "Noma Tray, view 5",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/noma-tray/gallery-5.jpg",
+      "alt": "Noma Tray, view 6",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/noma-tray/gallery-6.jpg",
+      "alt": "Noma Tray, view 7",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/oren-mirror/main.jpg",
+      "alt": "Oren Mirror",
+      "w": 453,
+      "h": 450,
+      "y": 1680
+    },
+    {
+      "src": "/images/products/brant-pedestal/main.jpg",
+      "alt": "Brant Pedestal",
+      "w": 453,
+      "h": 450,
+      "y": 1680
+    },
+    {
+      "src": "/images/products/noma-tray/main.jpg",
+      "alt": "Noma Tray",
+      "w": 453,
+      "h": 450,
+      "y": 1680
+    },
+    {
+      "src": "/images/footer/newsletter.jpg",
+      "alt": "A person seated on a tan leather sofa beneath a single pendant light",
+      "w": 570,
+      "h": 350,
+      "y": 2358
+    },
+    {
+      "src": "/images/brand/wordmark.svg",
+      "alt": "ARLOW®",
+      "w": 1400,
+      "h": 255,
+      "y": 2764
+    }
+  ],
+  "/shop/lune-side-table": [
+    {
+      "src": "/images/products/lune-side-table/main.jpg",
+      "alt": "Lune Side Table",
+      "w": 570,
+      "h": 600,
+      "y": 120
+    },
+    {
+      "src": "/images/products/lune-side-table/gallery-1.jpg",
+      "alt": "Lune Side Table, view 2",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/lune-side-table/gallery-2.jpg",
+      "alt": "Lune Side Table, view 3",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/lune-side-table/gallery-3.jpg",
+      "alt": "Lune Side Table, view 4",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/lune-side-table/gallery-4.jpg",
+      "alt": "Lune Side Table, view 5",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/lune-side-table/gallery-5.jpg",
+      "alt": "Lune Side Table, view 6",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/lune-side-table/gallery-6.jpg",
+      "alt": "Lune Side Table, view 7",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/lune-side-table/gallery-1.jpg",
+      "alt": "Lune Side Table, view 2",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/lune-side-table/gallery-2.jpg",
+      "alt": "Lune Side Table, view 3",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/lune-side-table/gallery-3.jpg",
+      "alt": "Lune Side Table, view 4",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/lune-side-table/gallery-4.jpg",
+      "alt": "Lune Side Table, view 5",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/lune-side-table/gallery-5.jpg",
+      "alt": "Lune Side Table, view 6",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/lune-side-table/gallery-6.jpg",
+      "alt": "Lune Side Table, view 7",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/oren-mirror/main.jpg",
+      "alt": "Oren Mirror",
+      "w": 453,
+      "h": 450,
+      "y": 1680
+    },
+    {
+      "src": "/images/products/brant-pedestal/main.jpg",
+      "alt": "Brant Pedestal",
+      "w": 453,
+      "h": 450,
+      "y": 1680
+    },
+    {
+      "src": "/images/products/noma-tray/main.jpg",
+      "alt": "Noma Tray",
+      "w": 453,
+      "h": 450,
+      "y": 1680
+    },
+    {
+      "src": "/images/footer/newsletter.jpg",
+      "alt": "A person seated on a tan leather sofa beneath a single pendant light",
+      "w": 570,
+      "h": 350,
+      "y": 2358
+    },
+    {
+      "src": "/images/brand/wordmark.svg",
+      "alt": "ARLOW®",
+      "w": 1400,
+      "h": 255,
+      "y": 2764
+    }
+  ],
+  "/shop/hald-open-shelf": [
+    {
+      "src": "/images/products/hald-open-shelf/main.jpg",
+      "alt": "Hald Open Shelf",
+      "w": 570,
+      "h": 600,
+      "y": 120
+    },
+    {
+      "src": "/images/products/hald-open-shelf/gallery-1.jpg",
+      "alt": "Hald Open Shelf, view 2",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/hald-open-shelf/gallery-2.jpg",
+      "alt": "Hald Open Shelf, view 3",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/hald-open-shelf/gallery-3.jpg",
+      "alt": "Hald Open Shelf, view 4",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/hald-open-shelf/gallery-4.jpg",
+      "alt": "Hald Open Shelf, view 5",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/hald-open-shelf/gallery-5.jpg",
+      "alt": "Hald Open Shelf, view 6",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/hald-open-shelf/gallery-6.jpg",
+      "alt": "Hald Open Shelf, view 7",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/hald-open-shelf/gallery-1.jpg",
+      "alt": "Hald Open Shelf, view 2",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/hald-open-shelf/gallery-2.jpg",
+      "alt": "Hald Open Shelf, view 3",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/hald-open-shelf/gallery-3.jpg",
+      "alt": "Hald Open Shelf, view 4",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/hald-open-shelf/gallery-4.jpg",
+      "alt": "Hald Open Shelf, view 5",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/hald-open-shelf/gallery-5.jpg",
+      "alt": "Hald Open Shelf, view 6",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/hald-open-shelf/gallery-6.jpg",
+      "alt": "Hald Open Shelf, view 7",
+      "w": 373,
+      "h": 450,
+      "y": 914
+    },
+    {
+      "src": "/images/products/oren-mirror/main.jpg",
+      "alt": "Oren Mirror",
+      "w": 453,
+      "h": 450,
+      "y": 1680
+    },
+    {
+      "src": "/images/products/brant-pedestal/main.jpg",
+      "alt": "Brant Pedestal",
+      "w": 453,
+      "h": 450,
+      "y": 1680
+    },
+    {
+      "src": "/images/products/noma-tray/main.jpg",
+      "alt": "Noma Tray",
+      "w": 453,
+      "h": 450,
+      "y": 1680
+    },
+    {
+      "src": "/images/footer/newsletter.jpg",
+      "alt": "A person seated on a tan leather sofa beneath a single pendant light",
+      "w": 570,
+      "h": 350,
+      "y": 2358
+    },
+    {
+      "src": "/images/brand/wordmark.svg",
+      "alt": "ARLOW®",
+      "w": 1400,
+      "h": 255,
+      "y": 2764
+    }
+  ],
+  "/shop/mira-console": [
+    {
+      "src": "/images/products/mira-console/main.jpg",
+      "alt": "Mira Console",
+      "w": 570,
+      "h": 600,
+      "y": 120
+    },
+    {
+      "src": "/images/products/mira-console/gallery-1.jpg",
+      "alt": "Mira Console, view 2",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/mira-console/gallery-2.jpg",
+      "alt": "Mira Console, view 3",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/mira-console/gallery-3.jpg",
+      "alt": "Mira Console, view 4",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/mira-console/gallery-4.jpg",
+      "alt": "Mira Console, view 5",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/mira-console/gallery-5.jpg",
+      "alt": "Mira Console, view 6",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/mira-console/gallery-6.jpg",
+      "alt": "Mira Console, view 7",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/mira-console/gallery-1.jpg",
+      "alt": "Mira Console, view 2",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/mira-console/gallery-2.jpg",
+      "alt": "Mira Console, view 3",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/mira-console/gallery-3.jpg",
+      "alt": "Mira Console, view 4",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/mira-console/gallery-4.jpg",
+      "alt": "Mira Console, view 5",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/mira-console/gallery-5.jpg",
+      "alt": "Mira Console, view 6",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/mira-console/gallery-6.jpg",
+      "alt": "Mira Console, view 7",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/oren-mirror/main.jpg",
+      "alt": "Oren Mirror",
+      "w": 453,
+      "h": 450,
+      "y": 1713
+    },
+    {
+      "src": "/images/products/brant-pedestal/main.jpg",
+      "alt": "Brant Pedestal",
+      "w": 453,
+      "h": 450,
+      "y": 1713
+    },
+    {
+      "src": "/images/products/noma-tray/main.jpg",
+      "alt": "Noma Tray",
+      "w": 453,
+      "h": 450,
+      "y": 1713
+    },
+    {
+      "src": "/images/footer/newsletter.jpg",
+      "alt": "A person seated on a tan leather sofa beneath a single pendant light",
+      "w": 570,
+      "h": 350,
+      "y": 2391
+    },
+    {
+      "src": "/images/brand/wordmark.svg",
+      "alt": "ARLOW®",
+      "w": 1400,
+      "h": 255,
+      "y": 2797
+    }
+  ],
+  "/shop/vale-bench": [
+    {
+      "src": "/images/products/vale-bench/main.png",
+      "alt": "Vale Bench",
+      "w": 570,
+      "h": 600,
+      "y": 120
+    },
+    {
+      "src": "/images/products/vale-bench/gallery-1.jpg",
+      "alt": "Vale Bench, view 2",
+      "w": 373,
+      "h": 450,
+      "y": 930
+    },
+    {
+      "src": "/images/products/vale-bench/gallery-2.jpg",
+      "alt": "Vale Bench, view 3",
+      "w": 373,
+      "h": 450,
+      "y": 930
+    },
+    {
+      "src": "/images/products/vale-bench/gallery-3.jpg",
+      "alt": "Vale Bench, view 4",
+      "w": 373,
+      "h": 450,
+      "y": 930
+    },
+    {
+      "src": "/images/products/vale-bench/gallery-4.jpg",
+      "alt": "Vale Bench, view 5",
+      "w": 373,
+      "h": 450,
+      "y": 930
+    },
+    {
+      "src": "/images/products/vale-bench/gallery-5.jpg",
+      "alt": "Vale Bench, view 6",
+      "w": 373,
+      "h": 450,
+      "y": 930
+    },
+    {
+      "src": "/images/products/vale-bench/gallery-6.jpg",
+      "alt": "Vale Bench, view 7",
+      "w": 373,
+      "h": 450,
+      "y": 930
+    },
+    {
+      "src": "/images/products/vale-bench/gallery-1.jpg",
+      "alt": "Vale Bench, view 2",
+      "w": 373,
+      "h": 450,
+      "y": 930
+    },
+    {
+      "src": "/images/products/vale-bench/gallery-2.jpg",
+      "alt": "Vale Bench, view 3",
+      "w": 373,
+      "h": 450,
+      "y": 930
+    },
+    {
+      "src": "/images/products/vale-bench/gallery-3.jpg",
+      "alt": "Vale Bench, view 4",
+      "w": 373,
+      "h": 450,
+      "y": 930
+    },
+    {
+      "src": "/images/products/vale-bench/gallery-4.jpg",
+      "alt": "Vale Bench, view 5",
+      "w": 373,
+      "h": 450,
+      "y": 930
+    },
+    {
+      "src": "/images/products/vale-bench/gallery-5.jpg",
+      "alt": "Vale Bench, view 6",
+      "w": 373,
+      "h": 450,
+      "y": 930
+    },
+    {
+      "src": "/images/products/vale-bench/gallery-6.jpg",
+      "alt": "Vale Bench, view 7",
+      "w": 373,
+      "h": 450,
+      "y": 930
+    },
+    {
+      "src": "/images/products/oren-mirror/main.jpg",
+      "alt": "Oren Mirror",
+      "w": 453,
+      "h": 450,
+      "y": 1697
+    },
+    {
+      "src": "/images/products/brant-pedestal/main.jpg",
+      "alt": "Brant Pedestal",
+      "w": 453,
+      "h": 450,
+      "y": 1697
+    },
+    {
+      "src": "/images/products/noma-tray/main.jpg",
+      "alt": "Noma Tray",
+      "w": 453,
+      "h": 450,
+      "y": 1697
+    },
+    {
+      "src": "/images/footer/newsletter.jpg",
+      "alt": "A person seated on a tan leather sofa beneath a single pendant light",
+      "w": 570,
+      "h": 350,
+      "y": 2374
+    },
+    {
+      "src": "/images/brand/wordmark.svg",
+      "alt": "ARLOW®",
+      "w": 1400,
+      "h": 255,
+      "y": 2780
+    }
+  ],
+  "/shop/soren-dining-table": [
+    {
+      "src": "/images/products/soren-dining-table/main.png",
+      "alt": "Soren Dining Table",
+      "w": 570,
+      "h": 600,
+      "y": 120
+    },
+    {
+      "src": "/images/products/soren-dining-table/gallery-1.jpg",
+      "alt": "Soren Dining Table, view 2",
+      "w": 373,
+      "h": 450,
+      "y": 964
+    },
+    {
+      "src": "/images/products/soren-dining-table/gallery-2.jpg",
+      "alt": "Soren Dining Table, view 3",
+      "w": 373,
+      "h": 450,
+      "y": 964
+    },
+    {
+      "src": "/images/products/soren-dining-table/gallery-3.jpg",
+      "alt": "Soren Dining Table, view 4",
+      "w": 373,
+      "h": 450,
+      "y": 964
+    },
+    {
+      "src": "/images/products/soren-dining-table/gallery-4.jpg",
+      "alt": "Soren Dining Table, view 5",
+      "w": 373,
+      "h": 450,
+      "y": 964
+    },
+    {
+      "src": "/images/products/soren-dining-table/gallery-5.jpg",
+      "alt": "Soren Dining Table, view 6",
+      "w": 373,
+      "h": 450,
+      "y": 964
+    },
+    {
+      "src": "/images/products/soren-dining-table/gallery-6.jpg",
+      "alt": "Soren Dining Table, view 7",
+      "w": 373,
+      "h": 450,
+      "y": 964
+    },
+    {
+      "src": "/images/products/soren-dining-table/gallery-1.jpg",
+      "alt": "Soren Dining Table, view 2",
+      "w": 373,
+      "h": 450,
+      "y": 964
+    },
+    {
+      "src": "/images/products/soren-dining-table/gallery-2.jpg",
+      "alt": "Soren Dining Table, view 3",
+      "w": 373,
+      "h": 450,
+      "y": 964
+    },
+    {
+      "src": "/images/products/soren-dining-table/gallery-3.jpg",
+      "alt": "Soren Dining Table, view 4",
+      "w": 373,
+      "h": 450,
+      "y": 964
+    },
+    {
+      "src": "/images/products/soren-dining-table/gallery-4.jpg",
+      "alt": "Soren Dining Table, view 5",
+      "w": 373,
+      "h": 450,
+      "y": 964
+    },
+    {
+      "src": "/images/products/soren-dining-table/gallery-5.jpg",
+      "alt": "Soren Dining Table, view 6",
+      "w": 373,
+      "h": 450,
+      "y": 964
+    },
+    {
+      "src": "/images/products/soren-dining-table/gallery-6.jpg",
+      "alt": "Soren Dining Table, view 7",
+      "w": 373,
+      "h": 450,
+      "y": 964
+    },
+    {
+      "src": "/images/products/oren-mirror/main.jpg",
+      "alt": "Oren Mirror",
+      "w": 453,
+      "h": 450,
+      "y": 1730
+    },
+    {
+      "src": "/images/products/brant-pedestal/main.jpg",
+      "alt": "Brant Pedestal",
+      "w": 453,
+      "h": 450,
+      "y": 1730
+    },
+    {
+      "src": "/images/products/noma-tray/main.jpg",
+      "alt": "Noma Tray",
+      "w": 453,
+      "h": 450,
+      "y": 1730
+    },
+    {
+      "src": "/images/footer/newsletter.jpg",
+      "alt": "A person seated on a tan leather sofa beneath a single pendant light",
+      "w": 570,
+      "h": 350,
+      "y": 2408
+    },
+    {
+      "src": "/images/brand/wordmark.svg",
+      "alt": "ARLOW®",
+      "w": 1400,
+      "h": 255,
+      "y": 2814
+    }
+  ],
+  "/shop/alder-chair": [
+    {
+      "src": "/images/products/alder-chair/main.png",
+      "alt": "Alder Chair",
+      "w": 570,
+      "h": 600,
+      "y": 120
+    },
+    {
+      "src": "/images/products/alder-chair/gallery-1.jpg",
+      "alt": "Alder Chair, view 2",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/alder-chair/gallery-2.jpg",
+      "alt": "Alder Chair, view 3",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/alder-chair/gallery-3.jpg",
+      "alt": "Alder Chair, view 4",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/alder-chair/gallery-4.jpg",
+      "alt": "Alder Chair, view 5",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/alder-chair/gallery-5.jpg",
+      "alt": "Alder Chair, view 6",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/alder-chair/gallery-6.jpg",
+      "alt": "Alder Chair, view 7",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/alder-chair/gallery-1.jpg",
+      "alt": "Alder Chair, view 2",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/alder-chair/gallery-2.jpg",
+      "alt": "Alder Chair, view 3",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/alder-chair/gallery-3.jpg",
+      "alt": "Alder Chair, view 4",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/alder-chair/gallery-4.jpg",
+      "alt": "Alder Chair, view 5",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/alder-chair/gallery-5.jpg",
+      "alt": "Alder Chair, view 6",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/alder-chair/gallery-6.jpg",
+      "alt": "Alder Chair, view 7",
+      "w": 373,
+      "h": 450,
+      "y": 947
+    },
+    {
+      "src": "/images/products/oren-mirror/main.jpg",
+      "alt": "Oren Mirror",
+      "w": 453,
+      "h": 450,
+      "y": 1713
+    },
+    {
+      "src": "/images/products/brant-pedestal/main.jpg",
+      "alt": "Brant Pedestal",
+      "w": 453,
+      "h": 450,
+      "y": 1713
+    },
+    {
+      "src": "/images/products/noma-tray/main.jpg",
+      "alt": "Noma Tray",
+      "w": 453,
+      "h": 450,
+      "y": 1713
+    },
+    {
+      "src": "/images/footer/newsletter.jpg",
+      "alt": "A person seated on a tan leather sofa beneath a single pendant light",
+      "w": 570,
+      "h": 350,
+      "y": 2391
+    },
+    {
+      "src": "/images/brand/wordmark.svg",
+      "alt": "ARLOW®",
+      "w": 1400,
+      "h": 255,
+      "y": 2797
+    }
+  ],
+  "/blog/on-quiet-forms": [
+    {
+      "src": "/images/authors/elin-marsh.jpg",
+      "alt": "",
+      "w": 100,
+      "h": 100,
+      "y": 459
+    },
+    {
+      "src": "/images/blog/on-quiet-forms/inline-1.jpg",
+      "alt": "A wooden chair on a soft rug in natural light",
+      "w": 800,
+      "h": 450,
+      "y": 742
+    },
+    {
+      "src": "/images/blog/on-quiet-forms/inline-2.jpg",
+      "alt": "A calm dining room with a wooden table and chairs",
+      "w": 800,
+      "h": 1200,
+      "y": 1696
+    },
+    {
+      "src": "/images/blog/on-quiet-forms.jpg",
+      "alt": "",
+      "w": 453,
+      "h": 450,
+      "y": 3653
+    },
+    {
+      "src": "/images/blog/soft-structure.jpg",
+      "alt": "",
+      "w": 453,
+      "h": 450,
+      "y": 3653
+    },
+    {
+      "src": "/images/blog/still-objects.jpg",
+      "alt": "",
+      "w": 453,
+      "h": 450,
+      "y": 3653
+    },
+    {
+      "src": "/images/footer/newsletter.jpg",
+      "alt": "A person seated on a tan leather sofa beneath a single pendant light",
+      "w": 570,
+      "h": 350,
+      "y": 4313
+    },
+    {
+      "src": "/images/brand/wordmark.svg",
+      "alt": "ARLOW®",
+      "w": 1400,
+      "h": 255,
+      "y": 4719
+    }
+  ],
+  "/blog/soft-structure": [
+    {
+      "src": "/images/authors/elin-marsh.jpg",
+      "alt": "",
+      "w": 100,
+      "h": 100,
+      "y": 459
+    },
+    {
+      "src": "/images/blog/soft-structure/inline-1.jpg",
+      "alt": "A living room with a sofa and a low table in soft daylight",
+      "w": 800,
+      "h": 444,
+      "y": 742
+    },
+    {
+      "src": "/images/blog/soft-structure/inline-2.jpg",
+      "alt": "A white sofa beside a wooden chair in a bright room",
+      "w": 800,
+      "h": 1200,
+      "y": 1561
+    },
+    {
+      "src": "/images/blog/on-quiet-forms.jpg",
+      "alt": "",
+      "w": 453,
+      "h": 450,
+      "y": 3519
+    },
+    {
+      "src": "/images/blog/soft-structure.jpg",
+      "alt": "",
+      "w": 453,
+      "h": 450,
+      "y": 3519
+    },
+    {
+      "src": "/images/blog/still-objects.jpg",
+      "alt": "",
+      "w": 453,
+      "h": 450,
+      "y": 3519
+    },
+    {
+      "src": "/images/footer/newsletter.jpg",
+      "alt": "A person seated on a tan leather sofa beneath a single pendant light",
+      "w": 570,
+      "h": 350,
+      "y": 4179
+    },
+    {
+      "src": "/images/brand/wordmark.svg",
+      "alt": "ARLOW®",
+      "w": 1400,
+      "h": 255,
+      "y": 4585
+    }
+  ],
+  "/blog/still-objects": [
+    {
+      "src": "/images/authors/elin-marsh.jpg",
+      "alt": "",
+      "w": 100,
+      "h": 100,
+      "y": 459
+    },
+    {
+      "src": "/images/blog/still-objects/inline-1.jpg",
+      "alt": "A round mirror reflecting soft window light",
+      "w": 800,
+      "h": 1202,
+      "y": 891
+    },
+    {
+      "src": "/images/blog/still-objects/inline-2.jpg",
+      "alt": "A ceramic vase resting on a wooden table",
+      "w": 800,
+      "h": 1200,
+      "y": 2432
+    },
+    {
+      "src": "/images/blog/on-quiet-forms.jpg",
+      "alt": "",
+      "w": 453,
+      "h": 450,
+      "y": 4254
+    },
+    {
+      "src": "/images/blog/soft-structure.jpg",
+      "alt": "",
+      "w": 453,
+      "h": 450,
+      "y": 4254
+    },
+    {
+      "src": "/images/blog/still-objects.jpg",
+      "alt": "",
+      "w": 453,
+      "h": 450,
+      "y": 4254
+    },
+    {
+      "src": "/images/footer/newsletter.jpg",
+      "alt": "A person seated on a tan leather sofa beneath a single pendant light",
+      "w": 570,
+      "h": 350,
+      "y": 4920
+    },
+    {
+      "src": "/images/brand/wordmark.svg",
+      "alt": "ARLOW®",
+      "w": 1400,
+      "h": 255,
+      "y": 5326
+    }
+  ],
+  "/blog/why-we-make-slowly": [
+    {
+      "src": "/images/authors/tomas-reyes.jpg",
+      "alt": "",
+      "w": 100,
+      "h": 100,
+      "y": 363
+    },
+    {
+      "src": "/images/blog/why-we-make-slowly/inline-1.jpg",
+      "alt": "Hands marking a line on a wooden board with a pencil",
+      "w": 800,
+      "h": 533,
+      "y": 816
+    },
+    {
+      "src": "/images/blog/why-we-make-slowly/inline-2.jpg",
+      "alt": "A chisel shaping a piece of wood",
+      "w": 800,
+      "h": 404,
+      "y": 1751
+    },
+    {
+      "src": "/images/blog/on-quiet-forms.jpg",
+      "alt": "",
+      "w": 453,
+      "h": 450,
+      "y": 2823
+    },
+    {
+      "src": "/images/blog/soft-structure.jpg",
+      "alt": "",
+      "w": 453,
+      "h": 450,
+      "y": 2823
+    },
+    {
+      "src": "/images/blog/still-objects.jpg",
+      "alt": "",
+      "w": 453,
+      "h": 450,
+      "y": 2823
+    },
+    {
+      "src": "/images/footer/newsletter.jpg",
+      "alt": "A person seated on a tan leather sofa beneath a single pendant light",
+      "w": 570,
+      "h": 350,
+      "y": 3484
+    },
+    {
+      "src": "/images/brand/wordmark.svg",
+      "alt": "ARLOW®",
+      "w": 1400,
+      "h": 255,
+      "y": 3890
+    }
+  ],
+  "/blog/caring-for-solid-wood": [
+    {
+      "src": "/images/authors/ada-okafor.jpg",
+      "alt": "",
+      "w": 100,
+      "h": 100,
+      "y": 459
+    },
+    {
+      "src": "/images/blog/caring-for-solid-wood/inline-1.jpg",
+      "alt": "A dining table set with a vase of flowers",
+      "w": 800,
+      "h": 1000,
+      "y": 934
+    },
+    {
+      "src": "/images/blog/caring-for-solid-wood/inline-2.jpg",
+      "alt": "Hand tools laid out on a wooden workbench",
+      "w": 800,
+      "h": 416,
+      "y": 2419
+    },
+    {
+      "src": "/images/blog/on-quiet-forms.jpg",
+      "alt": "",
+      "w": 453,
+      "h": 450,
+      "y": 3423
+    },
+    {
+      "src": "/images/blog/soft-structure.jpg",
+      "alt": "",
+      "w": 453,
+      "h": 450,
+      "y": 3423
+    },
+    {
+      "src": "/images/blog/still-objects.jpg",
+      "alt": "",
+      "w": 453,
+      "h": 450,
+      "y": 3423
+    },
+    {
+      "src": "/images/footer/newsletter.jpg",
+      "alt": "A person seated on a tan leather sofa beneath a single pendant light",
+      "w": 570,
+      "h": 350,
+      "y": 4082
+    },
+    {
+      "src": "/images/brand/wordmark.svg",
+      "alt": "ARLOW®",
+      "w": 1400,
+      "h": 255,
+      "y": 4488
+    }
+  ],
+  "/blog/living-with-fewer-things": [
+    {
+      "src": "/images/authors/ada-okafor.jpg",
+      "alt": "",
+      "w": 100,
+      "h": 100,
+      "y": 363
+    },
+    {
+      "src": "/images/blog/living-with-fewer-things/inline-1.jpg",
+      "alt": "A calm open-plan living room with a dining table and sofa",
+      "w": 800,
+      "h": 533,
+      "y": 836
+    },
+    {
+      "src": "/images/blog/living-with-fewer-things/inline-2.jpg",
+      "alt": "A wooden chair beside a window in a quiet room",
+      "w": 800,
+      "h": 524,
+      "y": 1941
+    },
+    {
+      "src": "/images/blog/on-quiet-forms.jpg",
+      "alt": "",
+      "w": 453,
+      "h": 450,
+      "y": 2990
+    },
+    {
+      "src": "/images/blog/soft-structure.jpg",
+      "alt": "",
+      "w": 453,
+      "h": 450,
+      "y": 2990
+    },
+    {
+      "src": "/images/blog/still-objects.jpg",
+      "alt": "",
+      "w": 453,
+      "h": 450,
+      "y": 2990
+    },
+    {
+      "src": "/images/footer/newsletter.jpg",
+      "alt": "A person seated on a tan leather sofa beneath a single pendant light",
+      "w": 570,
+      "h": 350,
+      "y": 3650
+    },
+    {
+      "src": "/images/brand/wordmark.svg",
+      "alt": "ARLOW®",
+      "w": 1400,
+      "h": 255,
+      "y": 4056
+    }
+  ],
+  "/blog/making-the-alder-chair": [
+    {
+      "src": "/images/authors/tomas-reyes.jpg",
+      "alt": "",
+      "w": 100,
+      "h": 100,
+      "y": 459
+    },
+    {
+      "src": "/images/blog/making-the-alder-chair/inline-1.jpg",
+      "alt": "Woodworking hand tools arranged on a shelf",
+      "w": 800,
+      "h": 534,
+      "y": 891
+    },
+    {
+      "src": "/images/blog/making-the-alder-chair/inline-2.jpg",
+      "alt": "A craftsperson carefully cutting a wooden slab",
+      "w": 800,
+      "h": 533,
+      "y": 1956
+    },
+    {
+      "src": "/images/blog/on-quiet-forms.jpg",
+      "alt": "",
+      "w": 453,
+      "h": 450,
+      "y": 3121
+    },
+    {
+      "src": "/images/blog/soft-structure.jpg",
+      "alt": "",
+      "w": 453,
+      "h": 450,
+      "y": 3121
+    },
+    {
+      "src": "/images/blog/still-objects.jpg",
+      "alt": "",
+      "w": 453,
+      "h": 450,
+      "y": 3121
+    },
+    {
+      "src": "/images/footer/newsletter.jpg",
+      "alt": "A person seated on a tan leather sofa beneath a single pendant light",
+      "w": 570,
+      "h": 350,
+      "y": 3783
+    },
+    {
+      "src": "/images/brand/wordmark.svg",
+      "alt": "ARLOW®",
+      "w": 1400,
+      "h": 255,
+      "y": 4189
+    }
+  ],
+  "/blog/styling-an-entryway": [
+    {
+      "src": "/images/authors/ada-okafor.jpg",
+      "alt": "",
+      "w": 100,
+      "h": 100,
+      "y": 459
+    },
+    {
+      "src": "/images/blog/styling-an-entryway/inline-1.jpg",
+      "alt": "A hallway with a round mirror above a low cabinet",
+      "w": 800,
+      "h": 1067,
+      "y": 891
+    },
+    {
+      "src": "/images/blog/styling-an-entryway/inline-2.jpg",
+      "alt": "Pendant lights reflected in a round mirror",
+      "w": 800,
+      "h": 800,
+      "y": 2529
+    },
+    {
+      "src": "/images/blog/on-quiet-forms.jpg",
+      "alt": "",
+      "w": 453,
+      "h": 450,
+      "y": 3898
+    },
+    {
+      "src": "/images/blog/soft-structure.jpg",
+      "alt": "",
+      "w": 453,
+      "h": 450,
+      "y": 3898
+    },
+    {
+      "src": "/images/blog/still-objects.jpg",
+      "alt": "",
+      "w": 453,
+      "h": 450,
+      "y": 3898
+    },
+    {
+      "src": "/images/footer/newsletter.jpg",
+      "alt": "A person seated on a tan leather sofa beneath a single pendant light",
+      "w": 570,
+      "h": 350,
+      "y": 4556
+    },
+    {
+      "src": "/images/brand/wordmark.svg",
+      "alt": "ARLOW®",
+      "w": 1400,
+      "h": 255,
+      "y": 4962
+    }
+  ]
+}
