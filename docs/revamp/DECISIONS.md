@@ -56,3 +56,27 @@ When Stage A started, the remote had a single branch, `claude/blissful-gauss-8ua
 2. Point Vercel's production branch at `main`.
 
 Stage A also pushed its commits to `claude/blissful-gauss-8ua28l`, so both branches match. The live site is unchanged except for the Next.js patch; Stage A adds documents and scripts only. Until the owner switches it, Vercel production follows `claude/blissful-gauss-8ua28l`.
+
+## D-009 The Feeling Lock overrides "futuristic" (2026-12-14)
+
+PLAN.md described the goal as a "futuristic" site. The owner's brief locks the genre: calm light ground, photo-led, quiet, warm and editorial, and rejects techy directions. All three Phase 2 directions stay inside the measured feeling profile (AUDIT.md section 11). PLAN.md's goal line is corrected.
+
+## D-010 Baseline tag and default branch done (2026-12-14)
+
+On the owner's machine: `source-baseline` is now an annotated tag at `52d7778`, the temporary branch of the same name is deleted on the remote, and `main` is the GitHub default branch. `claude/blissful-gauss-8ua28l` is untouched; Vercel production still follows it until the owner moves it.
+
+## D-011 Running the baseline locally (2026-12-14)
+
+The baseline pins Next 16.4.2, which now refuses to run because of the security advisory (D-003). The worktree at `../arlow-source-baseline` gets next 16.4.6 installed with `npm i --no-save`, so only its `node_modules` change; its code and the tag are untouched. It runs with `npx next dev -p 3001`.
+
+## D-012 One material set for the collection, restyled per direction (2026-12-14)
+
+The nine pieces of "Common Ground" share one material set (white oak, ash, walnut, honed limestone, patinated bronze, oatmeal linen, moss wool). Each direction changes the rooms, light, props and grade around them, never the pieces. This keeps products consistent whichever direction is picked.
+
+## D-013 Phase 2 images: JPEG copies in git, PNG masters local (2026-12-14)
+
+The 12 direction images are committed as 1800 px JPEGs in `docs/revamp/directions/web/`. The 2 to 3 MB PNG masters stay in `docs/revamp/directions/img/` on the owner's machine and are git-ignored, so history does not carry 30 MB of samples that Phase 5 replaces anyway.
+
+## D-014 Working name in mocks (2026-12-14)
+
+Direction boards use Teasel, the top-scoring name, as the working name in page mocks, and show all three shortlisted names as wordmarks in every direction. The name pick and the direction pick stay independent.

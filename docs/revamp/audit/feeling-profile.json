@@ -1,0 +1,3735 @@
+{
+ "base": "http://localhost:3001",
+ "date": "2026-12-14T08:15:03.401Z",
+ "accent": "#a89f94",
+ "pages": [
+  {
+   "route": "/",
+   "width": 390,
+   "status": 200,
+   "pageW": 390,
+   "pageH": 6922,
+   "bands": [
+    {
+     "name": "header",
+     "tag": "header",
+     "text": "Skip to content ARLOW Cart",
+     "y": 0,
+     "h": 49,
+     "heightShare": 0,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 23.6,
+     "renderedMedian": 20.3,
+     "renderedTone": "dark",
+     "tone": "dark",
+     "overlay": true
+    },
+    {
+     "name": "section1",
+     "tag": "section",
+     "text": "Objects shaped for lived spaces, Furnitu",
+     "y": 0,
+     "h": 844,
+     "heightShare": 0.1219,
+     "kind": "photo",
+     "cssBg": "rgb(42,42,41)",
+     "cssL": 17,
+     "renderedL": 17.5,
+     "renderedMedian": 16,
+     "renderedTone": "dark",
+     "tone": "dark"
+    },
+    {
+     "name": "section2",
+     "tag": "section",
+     "text": "Collection 01 — Quiet Forms A study in ",
+     "y": 844,
+     "h": 1760,
+     "heightShare": 0.2543,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 71.9,
+     "renderedMedian": 79.7,
+     "renderedTone": "light",
+     "tone": "light"
+    },
+    {
+     "name": "section3",
+     "tag": "section",
+     "text": "WE DESIGN FURNITURE THAT FEELS SETTLED I",
+     "y": 2644,
+     "h": 901,
+     "heightShare": 0.1302,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 77.2,
+     "renderedMedian": 87.1,
+     "renderedTone": "light",
+     "tone": "light"
+    },
+    {
+     "name": "section4",
+     "tag": "section",
+     "text": "Materials We build with solid oak, powd",
+     "y": 3545,
+     "h": 1697,
+     "heightShare": 0.2452,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 59,
+     "renderedMedian": 72.6,
+     "renderedTone": "light",
+     "tone": "light"
+    },
+    {
+     "name": "section5",
+     "tag": "section",
+     "text": "Styled in Real Spaces No staged showroo",
+     "y": 5282,
+     "h": 844,
+     "heightShare": 0.1219,
+     "kind": "photo",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 28.3,
+     "renderedMedian": 36.5,
+     "renderedTone": "dark",
+     "tone": "dark"
+    },
+    {
+     "name": "footer",
+     "tag": "footer",
+     "text": "Home Shop About Contact Blog Lookbook Su",
+     "y": 6126,
+     "h": 795,
+     "heightShare": 0.1149,
+     "kind": "flat",
+     "cssBg": "rgb(26,26,26)",
+     "cssL": 9.3,
+     "renderedL": 35.2,
+     "renderedMedian": 9.3,
+     "renderedTone": "dark",
+     "tone": "dark"
+    }
+   ],
+   "rhythm": {
+    "lightBandShare": 0.63,
+    "darkBandShare": 0.359,
+    "renderedLightShare": 0.63,
+    "pixelRowLightShare": 0.554,
+    "meanL": 53.5
+   },
+   "cards": {
+    "count": 7,
+    "roundedCount": 7,
+    "areaShare": 0.405,
+    "radii": [
+     "8px",
+     "4px"
+    ],
+    "withShadow": 0,
+    "withBorder": 0,
+    "withLabel": 6
+   },
+   "radiiAllElements": {
+    "8px": 8,
+    "4px": 7
+   },
+   "shadowElements": 0,
+   "shadowSamples": [],
+   "media": {
+    "rasterAreaShare": 0.726,
+    "svgAreaShare": 0.01,
+    "rasterCount": 10,
+    "svgCount": 4,
+    "imgs": [
+     {
+      "src": "/_next/image?url=%2Fimages%2Fhome%2Fhero.jpg&w=640&q=75",
+      "w": 390,
+      "h": 844
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Fvale-bench%2Fmain.png&w=640&q=75",
+      "w": 370,
+      "h": 447
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Fsoren-dining-table%2Fmain.png&w=640&q=75",
+      "w": 370,
+      "h": 447
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Falder-chair%2Fmain.png&w=640&q=75",
+      "w": 370,
+      "h": 447
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fhome%2Fstatement.png&w=640&q=75",
+      "w": 390,
+      "h": 520
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fmaterials%2Foak.png&w=640&q=75",
+      "w": 370,
+      "h": 447
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fmaterials%2Fsteel.png&w=640&q=75",
+      "w": 370,
+      "h": 447
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fmaterials%2Flinen.png&w=640&q=75",
+      "w": 370,
+      "h": 447
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fhome%2Fstyled-spaces.jpg&w=640&q=75",
+      "w": 390,
+      "h": 844
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Ffooter%2Fnewsletter.jpg&w=640&q=75",
+      "w": 370,
+      "h": 227
+     }
+    ]
+   },
+   "firstScreen": {
+    "imageShare": 1,
+    "textShare": 0.163,
+    "textOnGroundShare": 0,
+    "svgShare": 0,
+    "emptyGroundShare": 0
+   },
+   "headings": [
+    {
+     "tag": "h1",
+     "text": "ARLOW®",
+     "family": "Inter",
+     "size": 56,
+     "weight": "400",
+     "tracking": "-2.24px",
+     "upper": "none",
+     "lh": "56px"
+    },
+    {
+     "tag": "h2",
+     "text": "Collection 01 — Quiet Forms",
+     "family": "Inter",
+     "size": 36,
+     "weight": "300",
+     "tracking": "-1.44px",
+     "upper": "none",
+     "lh": "43.2px"
+    },
+    {
+     "tag": "h2",
+     "text": "Materials",
+     "family": "Inter",
+     "size": 36,
+     "weight": "300",
+     "tracking": "-1.44px",
+     "upper": "none",
+     "lh": "43.2px"
+    },
+    {
+     "tag": "h2",
+     "text": "Styled in Real Spaces",
+     "family": "Inter",
+     "size": 36,
+     "weight": "300",
+     "tracking": "-1.44px",
+     "upper": "none",
+     "lh": "43.2px"
+    },
+    {
+     "tag": "h2",
+     "text": "Subscribe to Our Newsletter",
+     "family": "Inter",
+     "size": 32,
+     "weight": "300",
+     "tracking": "normal",
+     "upper": "none",
+     "lh": "38.4px"
+    }
+   ],
+   "typeCensus": {
+    "Bebas Neue|400|24": 5,
+    "Inter|400|14": 36,
+    "Inter|400|16": 849,
+    "Inter Tight|500|16": 102,
+    "Inter|400|56": 6,
+    "Inter|300|36": 50,
+    "Inter Tight|400|12": 196,
+    "Helvetica Neue|600|32": 128,
+    "Inter|300|32": 27
+   },
+   "accent": {
+    "elements": 2,
+    "bgAreaShare": 0.0099,
+    "where": {
+     "bg <a> Explore Collection": 1,
+     "bg <button> Join": 1
+    }
+   }
+  },
+  {
+   "route": "/",
+   "width": 1440,
+   "status": 200,
+   "pageW": 1440,
+   "pageH": 5342,
+   "bands": [
+    {
+     "name": "header",
+     "tag": "header",
+     "text": "Skip to content Shop Shop About About AR",
+     "y": 0,
+     "h": 58,
+     "heightShare": 0,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 24.9,
+     "renderedMedian": 20.8,
+     "renderedTone": "dark",
+     "tone": "dark",
+     "overlay": true
+    },
+    {
+     "name": "section1",
+     "tag": "section",
+     "text": "Each piece is produced in small batches,",
+     "y": 0,
+     "h": 900,
+     "heightShare": 0.1685,
+     "kind": "photo",
+     "cssBg": "rgb(42,42,41)",
+     "cssL": 17,
+     "renderedL": 16.4,
+     "renderedMedian": 15.7,
+     "renderedTone": "dark",
+     "tone": "dark"
+    },
+    {
+     "name": "section2",
+     "tag": "section",
+     "text": "Collection 01 — Quiet Forms A study in ",
+     "y": 900,
+     "h": 847,
+     "heightShare": 0.1585,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 74.5,
+     "renderedMedian": 83.4,
+     "renderedTone": "light",
+     "tone": "light"
+    },
+    {
+     "name": "section3",
+     "tag": "section",
+     "text": "WE DESIGN FURNITURE THAT FEELS SETTLED I",
+     "y": 1787,
+     "h": 940,
+     "heightShare": 0.176,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 80.1,
+     "renderedMedian": 90.6,
+     "renderedTone": "light",
+     "tone": "light"
+    },
+    {
+     "name": "section4",
+     "tag": "section",
+     "text": "Materials We build with solid oak, powd",
+     "y": 2727,
+     "h": 847,
+     "heightShare": 0.1585,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 65.2,
+     "renderedMedian": 82.1,
+     "renderedTone": "light",
+     "tone": "light"
+    },
+    {
+     "name": "section5",
+     "tag": "section",
+     "text": "Styled in Real Spaces No staged showroo",
+     "y": 3614,
+     "h": 900,
+     "heightShare": 0.1685,
+     "kind": "photo",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 33.4,
+     "renderedMedian": 36.5,
+     "renderedTone": "dark",
+     "tone": "dark"
+    },
+    {
+     "name": "footer",
+     "tag": "footer",
+     "text": "Home Shop About Contact Blog Lookbook Su",
+     "y": 4514,
+     "h": 829,
+     "heightShare": 0.1551,
+     "kind": "flat",
+     "cssBg": "rgb(26,26,26)",
+     "cssL": 9.3,
+     "renderedL": 31.7,
+     "renderedMedian": 9.3,
+     "renderedTone": "dark",
+     "tone": "dark"
+    }
+   ],
+   "rhythm": {
+    "lightBandShare": 0.493,
+    "darkBandShare": 0.492,
+    "renderedLightShare": 0.493,
+    "pixelRowLightShare": 0.43,
+    "meanL": 51
+   },
+   "cards": {
+    "count": 7,
+    "roundedCount": 7,
+    "areaShare": 0.223,
+    "radii": [
+     "8px"
+    ],
+    "withShadow": 0,
+    "withBorder": 0,
+    "withLabel": 6
+   },
+   "radiiAllElements": {
+    "8px": 9,
+    "4px": 6
+   },
+   "shadowElements": 0,
+   "shadowSamples": [],
+   "media": {
+    "rasterAreaShare": 0.647,
+    "svgAreaShare": 0.047,
+    "rasterCount": 10,
+    "svgCount": 4,
+    "imgs": [
+     {
+      "src": "/_next/image?url=%2Fimages%2Fhome%2Fhero.jpg&w=1920&q=75",
+      "w": 1440,
+      "h": 900
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Fvale-bench%2Fmain.png&w=640&q=75",
+      "w": 453,
+      "h": 547
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Fsoren-dining-table%2Fmain.png&w=640&q=75",
+      "w": 453,
+      "h": 547
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Falder-chair%2Fmain.png&w=640&q=75",
+      "w": 453,
+      "h": 547
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fhome%2Fstatement.png&w=750&q=75",
+      "w": 705,
+      "h": 940
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fmaterials%2Foak.png&w=640&q=75",
+      "w": 453,
+      "h": 547
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fmaterials%2Fsteel.png&w=640&q=75",
+      "w": 453,
+      "h": 547
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fmaterials%2Flinen.png&w=640&q=75",
+      "w": 453,
+      "h": 547
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fhome%2Fstyled-spaces.jpg&w=1920&q=75",
+      "w": 1440,
+      "h": 900
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Ffooter%2Fnewsletter.jpg&w=640&q=75",
+      "w": 570,
+      "h": 350
+     }
+    ]
+   },
+   "firstScreen": {
+    "imageShare": 1,
+    "textShare": 0.07,
+    "textOnGroundShare": 0,
+    "svgShare": 0,
+    "emptyGroundShare": 0
+   },
+   "headings": [
+    {
+     "tag": "h1",
+     "text": "ARLOW®",
+     "family": "Inter",
+     "size": 96,
+     "weight": "400",
+     "tracking": "-3.84px",
+     "upper": "none",
+     "lh": "96px"
+    },
+    {
+     "tag": "h2",
+     "text": "Collection 01 — Quiet Forms",
+     "family": "Inter",
+     "size": 56,
+     "weight": "300",
+     "tracking": "-2.24px",
+     "upper": "none",
+     "lh": "67.2px"
+    },
+    {
+     "tag": "h2",
+     "text": "Materials",
+     "family": "Inter",
+     "size": 56,
+     "weight": "300",
+     "tracking": "-2.24px",
+     "upper": "none",
+     "lh": "67.2px"
+    },
+    {
+     "tag": "h2",
+     "text": "Styled in Real Spaces",
+     "family": "Inter",
+     "size": 56,
+     "weight": "300",
+     "tracking": "-2.24px",
+     "upper": "none",
+     "lh": "67.2px"
+    },
+    {
+     "tag": "h2",
+     "text": "Subscribe to Our Newsletter",
+     "family": "Inter",
+     "size": 32,
+     "weight": "300",
+     "tracking": "normal",
+     "upper": "none",
+     "lh": "38.4px"
+    }
+   ],
+   "typeCensus": {
+    "Inter|400|14": 72,
+    "Bebas Neue|400|24": 5,
+    "Inter|400|16": 849,
+    "Inter Tight|500|16": 102,
+    "Inter|400|96": 6,
+    "Inter|300|56": 50,
+    "Inter Tight|400|12": 196,
+    "Helvetica Neue|600|56": 128,
+    "Inter|300|32": 27
+   },
+   "accent": {
+    "elements": 2,
+    "bgAreaShare": 0.0035,
+    "where": {
+     "bg <a> Explore Collection": 1,
+     "bg <button> Join": 1
+    }
+   }
+  },
+  {
+   "route": "/shop",
+   "width": 390,
+   "status": 200,
+   "pageW": 390,
+   "pageH": 5521,
+   "bands": [
+    {
+     "name": "header",
+     "tag": "header",
+     "text": "Skip to content ARLOW Cart",
+     "y": 0,
+     "h": 49,
+     "heightShare": 0,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 92.2,
+     "renderedMedian": 95.9,
+     "renderedTone": "light",
+     "tone": "light",
+     "overlay": true
+    },
+    {
+     "name": "section1",
+     "tag": "div",
+     "text": "Furniture & Objects Designed in-house. ",
+     "y": 0,
+     "h": 286,
+     "heightShare": 0.0518,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 90.1,
+     "renderedMedian": 95.9,
+     "renderedTone": "light",
+     "tone": "light"
+    },
+    {
+     "name": "section2",
+     "tag": "section",
+     "text": "OREN MIRROR View BRANT PEDESTAL View NOM",
+     "y": 286,
+     "h": 4440,
+     "heightShare": 0.8042,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 66.1,
+     "renderedMedian": 68.7,
+     "renderedTone": "light",
+     "tone": "light"
+    },
+    {
+     "name": "footer",
+     "tag": "footer",
+     "text": "Home Shop About Contact Blog Lookbook Su",
+     "y": 4726,
+     "h": 795,
+     "heightShare": 0.144,
+     "kind": "flat",
+     "cssBg": "rgb(26,26,26)",
+     "cssL": 9.3,
+     "renderedL": 35.2,
+     "renderedMedian": 9.3,
+     "renderedTone": "dark",
+     "tone": "dark"
+    }
+   ],
+   "rhythm": {
+    "lightBandShare": 0.856,
+    "darkBandShare": 0.144,
+    "renderedLightShare": 0.856,
+    "pixelRowLightShare": 0.782,
+    "meanL": 62.9
+   },
+   "cards": {
+    "count": 10,
+    "roundedCount": 10,
+    "areaShare": 0.723,
+    "radii": [
+     "8px",
+     "4px"
+    ],
+    "withShadow": 0,
+    "withBorder": 0,
+    "withLabel": 9
+   },
+   "radiiAllElements": {
+    "8px": 10,
+    "4px": 10
+   },
+   "shadowElements": 0,
+   "shadowSamples": [],
+   "media": {
+    "rasterAreaShare": 0.723,
+    "svgAreaShare": 0.012,
+    "rasterCount": 10,
+    "svgCount": 1,
+    "imgs": [
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Foren-mirror%2Fmain.jpg&w=640&q=75",
+      "w": 350,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Fbrant-pedestal%2Fmain.jpg&w=640&q=75",
+      "w": 350,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Fnoma-tray%2Fmain.jpg&w=640&q=75",
+      "w": 350,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Flune-side-table%2Fmain.jpg&w=640&q=75",
+      "w": 350,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Fhald-open-shelf%2Fmain.jpg&w=640&q=75",
+      "w": 350,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Fmira-console%2Fmain.jpg&w=640&q=75",
+      "w": 350,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Fvale-bench%2Fmain.png&w=640&q=75",
+      "w": 350,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Fsoren-dining-table%2Fmain.png&w=640&q=75",
+      "w": 350,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Falder-chair%2Fmain.png&w=640&q=75",
+      "w": 350,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Ffooter%2Fnewsletter.jpg&w=640&q=75",
+      "w": 370,
+      "h": 227
+     }
+    ]
+   },
+   "firstScreen": {
+    "imageShare": 0.491,
+    "textShare": 0.12,
+    "textOnGroundShare": 0.112,
+    "svgShare": 0,
+    "emptyGroundShare": 0.397
+   },
+   "headings": [
+    {
+     "tag": "h1",
+     "text": "Furniture & Objects",
+     "family": "Inter",
+     "size": 56,
+     "weight": "400",
+     "tracking": "-2.24px",
+     "upper": "none",
+     "lh": "56px"
+    },
+    {
+     "tag": "h2",
+     "text": "Subscribe to Our Newsletter",
+     "family": "Inter",
+     "size": 32,
+     "weight": "300",
+     "tracking": "normal",
+     "upper": "none",
+     "lh": "38.4px"
+    }
+   ],
+   "typeCensus": {
+    "Bebas Neue|400|24": 5,
+    "Inter|400|14": 36,
+    "Inter|400|56": 17,
+    "Inter|400|16": 139,
+    "Inter Tight|500|16": 119,
+    "Inter Tight|400|12": 47,
+    "Inter|300|32": 27
+   },
+   "accent": {
+    "elements": 1,
+    "bgAreaShare": 0.0076,
+    "where": {
+     "bg <button> Join": 1
+    }
+   }
+  },
+  {
+   "route": "/shop",
+   "width": 1440,
+   "status": 200,
+   "pageW": 1440,
+   "pageH": 2699,
+   "bands": [
+    {
+     "name": "header",
+     "tag": "header",
+     "text": "Skip to content Shop Shop About About AR",
+     "y": 0,
+     "h": 58,
+     "heightShare": 0,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 94.2,
+     "renderedMedian": 95.9,
+     "renderedTone": "light",
+     "tone": "light",
+     "overlay": true
+    },
+    {
+     "name": "section1",
+     "tag": "div",
+     "text": "Furniture & Objects Designed in-house. ",
+     "y": 0,
+     "h": 290,
+     "heightShare": 0.1074,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 91.8,
+     "renderedMedian": 95.9,
+     "renderedTone": "light",
+     "tone": "light"
+    },
+    {
+     "name": "section2",
+     "tag": "section",
+     "text": "OREN MIRROR View BRANT PEDESTAL View NOM",
+     "y": 290,
+     "h": 1580,
+     "heightShare": 0.5854,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 72,
+     "renderedMedian": 81.3,
+     "renderedTone": "light",
+     "tone": "light"
+    },
+    {
+     "name": "footer",
+     "tag": "footer",
+     "text": "Home Shop About Contact Blog Lookbook Su",
+     "y": 1870,
+     "h": 829,
+     "heightShare": 0.3071,
+     "kind": "flat",
+     "cssBg": "rgb(26,26,26)",
+     "cssL": 9.3,
+     "renderedL": 31.7,
+     "renderedMedian": 9.3,
+     "renderedTone": "dark",
+     "tone": "dark"
+    }
+   ],
+   "rhythm": {
+    "lightBandShare": 0.693,
+    "darkBandShare": 0.307,
+    "renderedLightShare": 0.693,
+    "pixelRowLightShare": 0.664,
+    "meanL": 61.8
+   },
+   "cards": {
+    "count": 10,
+    "roundedCount": 10,
+    "areaShare": 0.415,
+    "radii": [
+     "8px"
+    ],
+    "withShadow": 0,
+    "withBorder": 0,
+    "withLabel": 9
+   },
+   "radiiAllElements": {
+    "8px": 11,
+    "4px": 9
+   },
+   "shadowElements": 0,
+   "shadowSamples": [],
+   "media": {
+    "rasterAreaShare": 0.415,
+    "svgAreaShare": 0.094,
+    "rasterCount": 10,
+    "svgCount": 1,
+    "imgs": [
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Foren-mirror%2Fmain.jpg&w=384&q=75",
+      "w": 335,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Fbrant-pedestal%2Fmain.jpg&w=384&q=75",
+      "w": 335,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Fnoma-tray%2Fmain.jpg&w=384&q=75",
+      "w": 335,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Flune-side-table%2Fmain.jpg&w=384&q=75",
+      "w": 335,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Fhald-open-shelf%2Fmain.jpg&w=384&q=75",
+      "w": 335,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Fmira-console%2Fmain.jpg&w=384&q=75",
+      "w": 335,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Fvale-bench%2Fmain.png&w=384&q=75",
+      "w": 335,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Fsoren-dining-table%2Fmain.png&w=384&q=75",
+      "w": 335,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Falder-chair%2Fmain.png&w=384&q=75",
+      "w": 335,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Ffooter%2Fnewsletter.jpg&w=640&q=75",
+      "w": 570,
+      "h": 350
+     }
+    ]
+   },
+   "firstScreen": {
+    "imageShare": 0.502,
+    "textShare": 0.088,
+    "textOnGroundShare": 0.085,
+    "svgShare": 0,
+    "emptyGroundShare": 0.413
+   },
+   "headings": [
+    {
+     "tag": "h1",
+     "text": "Furniture & Objects",
+     "family": "Inter",
+     "size": 96,
+     "weight": "400",
+     "tracking": "-3.84px",
+     "upper": "none",
+     "lh": "96px"
+    },
+    {
+     "tag": "h2",
+     "text": "Subscribe to Our Newsletter",
+     "family": "Inter",
+     "size": 32,
+     "weight": "300",
+     "tracking": "normal",
+     "upper": "none",
+     "lh": "38.4px"
+    }
+   ],
+   "typeCensus": {
+    "Inter|400|14": 72,
+    "Bebas Neue|400|24": 5,
+    "Inter|400|96": 17,
+    "Inter|400|16": 139,
+    "Inter Tight|500|16": 119,
+    "Inter Tight|400|12": 47,
+    "Inter|300|32": 27
+   },
+   "accent": {
+    "elements": 1,
+    "bgAreaShare": 0.0043,
+    "where": {
+     "bg <button> Join": 1
+    }
+   }
+  },
+  {
+   "route": "/shop/oren-mirror",
+   "width": 390,
+   "status": 200,
+   "pageW": 390,
+   "pageH": 4379,
+   "bands": [
+    {
+     "name": "header",
+     "tag": "header",
+     "text": "Skip to content ARLOW Cart",
+     "y": 0,
+     "h": 49,
+     "heightShare": 0,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 92.2,
+     "renderedMedian": 95.9,
+     "renderedTone": "light",
+     "tone": "light",
+     "overlay": true
+    },
+    {
+     "name": "section1",
+     "tag": "article",
+     "text": "Collection 03 — Still Objects $420 Ore",
+     "y": 0,
+     "h": 1371,
+     "heightShare": 0.313,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 89.7,
+     "renderedMedian": 95.9,
+     "renderedTone": "light",
+     "tone": "light"
+    },
+    {
+     "name": "section2",
+     "tag": "div",
+     "text": "OREN MIRROR View OREN MIRROR View OREN M",
+     "y": 1508,
+     "h": 450,
+     "heightShare": 0.1028,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 48.6,
+     "renderedMedian": 59,
+     "renderedTone": "dark",
+     "tone": "light"
+    },
+    {
+     "name": "section3",
+     "tag": "div",
+     "text": "You might also like OREN MIRROR View BRA",
+     "y": 2038,
+     "h": 1546,
+     "heightShare": 0.3531,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 67.6,
+     "renderedMedian": 73.3,
+     "renderedTone": "light",
+     "tone": "light"
+    },
+    {
+     "name": "footer",
+     "tag": "footer",
+     "text": "Home Shop About Contact Blog Lookbook Su",
+     "y": 3584,
+     "h": 795,
+     "heightShare": 0.1816,
+     "kind": "flat",
+     "cssBg": "rgb(26,26,26)",
+     "cssL": 9.3,
+     "renderedL": 35.2,
+     "renderedMedian": 9.3,
+     "renderedTone": "dark",
+     "tone": "dark"
+    }
+   ],
+   "rhythm": {
+    "lightBandShare": 0.769,
+    "darkBandShare": 0.182,
+    "renderedLightShare": 0.666,
+    "pixelRowLightShare": 0.73,
+    "meanL": 68
+   },
+   "cards": {
+    "count": 7,
+    "roundedCount": 7,
+    "areaShare": 0.508,
+    "radii": [
+     "16px",
+     "8px",
+     "4px"
+    ],
+    "withShadow": 0,
+    "withBorder": 0,
+    "withLabel": 5
+   },
+   "radiiAllElements": {
+    "16px": 1,
+    "8px": 17,
+    "4px": 16
+   },
+   "shadowElements": 0,
+   "shadowSamples": [],
+   "media": {
+    "rasterAreaShare": 0.508,
+    "svgAreaShare": 0.016,
+    "rasterCount": 7,
+    "svgCount": 2,
+    "imgs": [
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Foren-mirror%2Fmain.jpg&w=640&q=75",
+      "w": 350,
+      "h": 368
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Foren-mirror%2Fgallery-1.jpg&w=384&q=75",
+      "w": 220,
+      "h": 450
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Foren-mirror%2Fgallery-2.jpg&w=384&q=75",
+      "w": 150,
+      "h": 450
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Foren-mirror%2Fmain.jpg&w=640&q=75",
+      "w": 350,
+      "h": 450
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Fbrant-pedestal%2Fmain.jpg&w=640&q=75",
+      "w": 350,
+      "h": 450
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Fnoma-tray%2Fmain.jpg&w=640&q=75",
+      "w": 350,
+      "h": 450
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Ffooter%2Fnewsletter.jpg&w=640&q=75",
+      "w": 370,
+      "h": 227
+     }
+    ]
+   },
+   "firstScreen": {
+    "imageShare": 0.393,
+    "textShare": 0.185,
+    "textOnGroundShare": 0.185,
+    "svgShare": 0,
+    "emptyGroundShare": 0.422
+   },
+   "headings": [
+    {
+     "tag": "h1",
+     "text": "Oren Mirror",
+     "family": "Inter",
+     "size": 36,
+     "weight": "300",
+     "tracking": "-1.44px",
+     "upper": "none",
+     "lh": "43.2px"
+    },
+    {
+     "tag": "h2",
+     "text": "Description:",
+     "family": "Inter",
+     "size": 16,
+     "weight": "500",
+     "tracking": "normal",
+     "upper": "uppercase",
+     "lh": "19.2px"
+    },
+    {
+     "tag": "h2",
+     "text": "Dimensions:",
+     "family": "Inter",
+     "size": 16,
+     "weight": "500",
+     "tracking": "normal",
+     "upper": "uppercase",
+     "lh": "19.2px"
+    },
+    {
+     "tag": "h2",
+     "text": "Materials:",
+     "family": "Inter",
+     "size": 16,
+     "weight": "500",
+     "tracking": "normal",
+     "upper": "uppercase",
+     "lh": "19.2px"
+    },
+    {
+     "tag": "h2",
+     "text": "Lead Time",
+     "family": "Inter",
+     "size": 16,
+     "weight": "500",
+     "tracking": "normal",
+     "upper": "uppercase",
+     "lh": "19.2px"
+    },
+    {
+     "tag": "h2",
+     "text": "Care:",
+     "family": "Inter",
+     "size": 16,
+     "weight": "500",
+     "tracking": "-0.64px",
+     "upper": "none",
+     "lh": "19.2px"
+    },
+    {
+     "tag": "h2",
+     "text": "You might also like",
+     "family": "Inter",
+     "size": 36,
+     "weight": "300",
+     "tracking": "-1.44px",
+     "upper": "none",
+     "lh": "43.2px"
+    },
+    {
+     "tag": "h2",
+     "text": "Subscribe to Our Newsletter",
+     "family": "Inter",
+     "size": 32,
+     "weight": "300",
+     "tracking": "normal",
+     "upper": "none",
+     "lh": "38.4px"
+    }
+   ],
+   "typeCensus": {
+    "Bebas Neue|400|24": 5,
+    "Inter|400|14": 864,
+    "Inter|300|32": 31,
+    "Inter|300|36": 30,
+    "Inter|500|16": 47,
+    "Inter|700|14": 49,
+    "Inter Tight|500|16": 194,
+    "Inter Tight|400|12": 71,
+    "Inter|400|16": 92
+   },
+   "accent": {
+    "elements": 2,
+    "bgAreaShare": 0.0168,
+    "where": {
+     "bg <a> Contact for Availability": 1,
+     "bg <button> Join": 1
+    }
+   }
+  },
+  {
+   "route": "/shop/oren-mirror",
+   "width": 1440,
+   "status": 200,
+   "pageW": 1440,
+   "pageH": 3072,
+   "bands": [
+    {
+     "name": "header",
+     "tag": "header",
+     "text": "Skip to content Shop Shop About About AR",
+     "y": 0,
+     "h": 58,
+     "heightShare": 0,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 94.2,
+     "renderedMedian": 95.9,
+     "renderedTone": "light",
+     "tone": "light",
+     "overlay": true
+    },
+    {
+     "name": "section1",
+     "tag": "article",
+     "text": "Collection 03 — Still Objects $420 Ore",
+     "y": 0,
+     "h": 770,
+     "heightShare": 0.2507,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 90.4,
+     "renderedMedian": 95.9,
+     "renderedTone": "light",
+     "tone": "light"
+    },
+    {
+     "name": "section2",
+     "tag": "div",
+     "text": "OREN MIRROR View OREN MIRROR View OREN M",
+     "y": 947,
+     "h": 450,
+     "heightShare": 0.1465,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 34.4,
+     "renderedMedian": 29.8,
+     "renderedTone": "dark",
+     "tone": "light"
+    },
+    {
+     "name": "section3",
+     "tag": "div",
+     "text": "You might also like OREN MIRROR View BRA",
+     "y": 1557,
+     "h": 686,
+     "heightShare": 0.2234,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 71.7,
+     "renderedMedian": 86,
+     "renderedTone": "light",
+     "tone": "light"
+    },
+    {
+     "name": "footer",
+     "tag": "footer",
+     "text": "Home Shop About Contact Blog Lookbook Su",
+     "y": 2243,
+     "h": 829,
+     "heightShare": 0.2698,
+     "kind": "flat",
+     "cssBg": "rgb(26,26,26)",
+     "cssL": 9.3,
+     "renderedL": 31.7,
+     "renderedMedian": 9.3,
+     "renderedTone": "dark",
+     "tone": "dark"
+    }
+   ],
+   "rhythm": {
+    "lightBandShare": 0.621,
+    "darkBandShare": 0.27,
+    "renderedLightShare": 0.474,
+    "pixelRowLightShare": 0.574,
+    "meanL": 62.8
+   },
+   "cards": {
+    "count": 10,
+    "roundedCount": 10,
+    "areaShare": 0.405,
+    "radii": [
+     "16px",
+     "8px"
+    ],
+    "withShadow": 0,
+    "withBorder": 0,
+    "withLabel": 8
+   },
+   "radiiAllElements": {
+    "16px": 1,
+    "8px": 18,
+    "4px": 15
+   },
+   "shadowElements": 0,
+   "shadowSamples": [],
+   "media": {
+    "rasterAreaShare": 0.405,
+    "svgAreaShare": 0.082,
+    "rasterCount": 10,
+    "svgCount": 2,
+    "imgs": [
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Foren-mirror%2Fmain.jpg&w=640&q=75",
+      "w": 570,
+      "h": 600
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Foren-mirror%2Fgallery-1.jpg&w=384&q=75",
+      "w": 239,
+      "h": 450
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Foren-mirror%2Fgallery-2.jpg&w=384&q=75",
+      "w": 373,
+      "h": 450
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Foren-mirror%2Fgallery-3.jpg&w=384&q=75",
+      "w": 373,
+      "h": 450
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Foren-mirror%2Fgallery-4.jpg&w=384&q=75",
+      "w": 373,
+      "h": 450
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Foren-mirror%2Fgallery-5.jpg&w=384&q=75",
+      "w": 2,
+      "h": 450
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Foren-mirror%2Fmain.jpg&w=640&q=75",
+      "w": 453,
+      "h": 450
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Fbrant-pedestal%2Fmain.jpg&w=640&q=75",
+      "w": 453,
+      "h": 450
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fproducts%2Fnoma-tray%2Fmain.jpg&w=640&q=75",
+      "w": 453,
+      "h": 450
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Ffooter%2Fnewsletter.jpg&w=640&q=75",
+      "w": 570,
+      "h": 350
+     }
+    ]
+   },
+   "firstScreen": {
+    "imageShare": 0.264,
+    "textShare": 0.113,
+    "textOnGroundShare": 0.113,
+    "svgShare": 0,
+    "emptyGroundShare": 0.623
+   },
+   "headings": [
+    {
+     "tag": "h1",
+     "text": "Oren Mirror",
+     "family": "Inter",
+     "size": 56,
+     "weight": "300",
+     "tracking": "-2.24px",
+     "upper": "none",
+     "lh": "67.2px"
+    },
+    {
+     "tag": "h2",
+     "text": "Description:",
+     "family": "Inter",
+     "size": 16,
+     "weight": "500",
+     "tracking": "normal",
+     "upper": "uppercase",
+     "lh": "19.2px"
+    },
+    {
+     "tag": "h2",
+     "text": "Dimensions:",
+     "family": "Inter",
+     "size": 16,
+     "weight": "500",
+     "tracking": "normal",
+     "upper": "uppercase",
+     "lh": "19.2px"
+    },
+    {
+     "tag": "h2",
+     "text": "Materials:",
+     "family": "Inter",
+     "size": 16,
+     "weight": "500",
+     "tracking": "normal",
+     "upper": "uppercase",
+     "lh": "19.2px"
+    },
+    {
+     "tag": "h2",
+     "text": "Lead Time",
+     "family": "Inter",
+     "size": 16,
+     "weight": "500",
+     "tracking": "normal",
+     "upper": "uppercase",
+     "lh": "19.2px"
+    },
+    {
+     "tag": "h2",
+     "text": "Care:",
+     "family": "Inter",
+     "size": 16,
+     "weight": "500",
+     "tracking": "-0.64px",
+     "upper": "none",
+     "lh": "19.2px"
+    },
+    {
+     "tag": "h2",
+     "text": "You might also like",
+     "family": "Inter",
+     "size": 56,
+     "weight": "300",
+     "tracking": "-2.24px",
+     "upper": "none",
+     "lh": "67.2px"
+    },
+    {
+     "tag": "h2",
+     "text": "Subscribe to Our Newsletter",
+     "family": "Inter",
+     "size": 32,
+     "weight": "300",
+     "tracking": "normal",
+     "upper": "none",
+     "lh": "38.4px"
+    }
+   ],
+   "typeCensus": {
+    "Inter|400|14": 900,
+    "Bebas Neue|400|24": 5,
+    "Inter|300|32": 31,
+    "Inter|300|56": 30,
+    "Inter|500|16": 47,
+    "Inter|700|14": 49,
+    "Inter Tight|500|16": 194,
+    "Inter Tight|400|12": 71,
+    "Inter|400|16": 92
+   },
+   "accent": {
+    "elements": 2,
+    "bgAreaShare": 0.0065,
+    "where": {
+     "bg <a> Contact for Availability": 1,
+     "bg <button> Join": 1
+    }
+   }
+  },
+  {
+   "route": "/about",
+   "width": 390,
+   "status": 200,
+   "pageW": 390,
+   "pageH": 3020,
+   "bands": [
+    {
+     "name": "header",
+     "tag": "header",
+     "text": "Skip to content ARLOW Cart",
+     "y": 0,
+     "h": 49,
+     "heightShare": 0,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 92.2,
+     "renderedMedian": 95.9,
+     "renderedTone": "light",
+     "tone": "light",
+     "overlay": true
+    },
+    {
+     "name": "section1",
+     "tag": "div",
+     "text": "About Arlow Arlow began as a small work",
+     "y": 0,
+     "h": 269,
+     "heightShare": 0.0889,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 90.7,
+     "renderedMedian": 95.9,
+     "renderedTone": "light",
+     "tone": "light"
+    },
+    {
+     "name": "section2",
+     "tag": "div",
+     "text": "We were not interested in trends. We wer",
+     "y": 269,
+     "h": 1072,
+     "heightShare": 0.355,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 58.1,
+     "renderedMedian": 62.2,
+     "renderedTone": "light",
+     "tone": "light"
+    },
+    {
+     "name": "section3",
+     "tag": "section",
+     "text": "Arlow is not fast furniture. It is furn",
+     "y": 1381,
+     "h": 844,
+     "heightShare": 0.2795,
+     "kind": "photo",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 19.6,
+     "renderedMedian": 20.8,
+     "renderedTone": "dark",
+     "tone": "dark"
+    },
+    {
+     "name": "footer",
+     "tag": "footer",
+     "text": "Home Shop About Contact Blog Lookbook Su",
+     "y": 2225,
+     "h": 795,
+     "heightShare": 0.2633,
+     "kind": "flat",
+     "cssBg": "rgb(26,26,26)",
+     "cssL": 9.3,
+     "renderedL": 35.3,
+     "renderedMedian": 9.3,
+     "renderedTone": "dark",
+     "tone": "dark"
+    }
+   ],
+   "rhythm": {
+    "lightBandShare": 0.444,
+    "darkBandShare": 0.543,
+    "renderedLightShare": 0.444,
+    "pixelRowLightShare": 0.391,
+    "meanL": 44.8
+   },
+   "cards": {
+    "count": 1,
+    "roundedCount": 1,
+    "areaShare": 0.073,
+    "radii": [
+     "4px"
+    ],
+    "withShadow": 0,
+    "withBorder": 0,
+    "withLabel": 0
+   },
+   "radiiAllElements": {
+    "4px": 1,
+    "8px": 1
+   },
+   "shadowElements": 0,
+   "shadowSamples": [],
+   "media": {
+    "rasterAreaShare": 0.579,
+    "svgAreaShare": 0.021,
+    "rasterCount": 4,
+    "svgCount": 1,
+    "imgs": [
+     {
+      "src": "/_next/image?url=%2Fimages%2Fabout%2Fworkshop.webp&w=640&q=75",
+      "w": 370,
+      "h": 350
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fabout%2Fbench.webp&w=640&q=75",
+      "w": 370,
+      "h": 350
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fabout%2Fnot-fast.webp&w=640&q=75",
+      "w": 390,
+      "h": 844
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Ffooter%2Fnewsletter.jpg&w=640&q=75",
+      "w": 370,
+      "h": 227
+     }
+    ]
+   },
+   "firstScreen": {
+    "imageShare": 0.396,
+    "textShare": 0.239,
+    "textOnGroundShare": 0.239,
+    "svgShare": 0,
+    "emptyGroundShare": 0.365
+   },
+   "headings": [
+    {
+     "tag": "h1",
+     "text": "About Arlow",
+     "family": "Inter",
+     "size": 56,
+     "weight": "400",
+     "tracking": "-2.24px",
+     "upper": "none",
+     "lh": "56px"
+    },
+    {
+     "tag": "h2",
+     "text": "Arlow is not fast furniture.",
+     "family": "Inter",
+     "size": 36,
+     "weight": "300",
+     "tracking": "-1.44px",
+     "upper": "none",
+     "lh": "43.2px"
+    },
+    {
+     "tag": "h2",
+     "text": "Subscribe to Our Newsletter",
+     "family": "Inter",
+     "size": 32,
+     "weight": "300",
+     "tracking": "normal",
+     "upper": "none",
+     "lh": "38.4px"
+    }
+   ],
+   "typeCensus": {
+    "Bebas Neue|400|24": 5,
+    "Inter|400|14": 36,
+    "Inter|400|56": 10,
+    "Inter|400|16": 190,
+    "Inter|400|20": 308,
+    "Inter|300|36": 24,
+    "Inter|300|32": 27,
+    "Inter Tight|500|16": 4,
+    "Inter Tight|400|12": 11
+   },
+   "accent": {
+    "elements": 1,
+    "bgAreaShare": 0.0139,
+    "where": {
+     "bg <button> Join": 1
+    }
+   }
+  },
+  {
+   "route": "/about",
+   "width": 1440,
+   "status": 200,
+   "pageW": 1440,
+   "pageH": 3890,
+   "bands": [
+    {
+     "name": "header",
+     "tag": "header",
+     "text": "Skip to content Shop Shop About About AR",
+     "y": 0,
+     "h": 58,
+     "heightShare": 0,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 94.2,
+     "renderedMedian": 95.9,
+     "renderedTone": "light",
+     "tone": "light",
+     "overlay": true
+    },
+    {
+     "name": "section1",
+     "tag": "div",
+     "text": "About Arlow Arlow began as a small work",
+     "y": 0,
+     "h": 298,
+     "heightShare": 0.0766,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 92.9,
+     "renderedMedian": 95.9,
+     "renderedTone": "light",
+     "tone": "light"
+    },
+    {
+     "name": "section2",
+     "tag": "div",
+     "text": "We were not interested in trends. We wer",
+     "y": 298,
+     "h": 1823,
+     "heightShare": 0.4687,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 45.6,
+     "renderedMedian": 39.4,
+     "renderedTone": "dark",
+     "tone": "light"
+    },
+    {
+     "name": "section3",
+     "tag": "section",
+     "text": "Arlow is not fast furniture. It is furn",
+     "y": 2161,
+     "h": 900,
+     "heightShare": 0.2314,
+     "kind": "photo",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 18.4,
+     "renderedMedian": 19.5,
+     "renderedTone": "dark",
+     "tone": "dark"
+    },
+    {
+     "name": "footer",
+     "tag": "footer",
+     "text": "Home Shop About Contact Blog Lookbook Su",
+     "y": 3061,
+     "h": 829,
+     "heightShare": 0.2131,
+     "kind": "flat",
+     "cssBg": "rgb(26,26,26)",
+     "cssL": 9.3,
+     "renderedL": 31.7,
+     "renderedMedian": 9.3,
+     "renderedTone": "dark",
+     "tone": "dark"
+    }
+   ],
+   "rhythm": {
+    "lightBandShare": 0.545,
+    "darkBandShare": 0.445,
+    "renderedLightShare": 0.077,
+    "pixelRowLightShare": 0.265,
+    "meanL": 40.5
+   },
+   "cards": {
+    "count": 1,
+    "roundedCount": 1,
+    "areaShare": 0.036,
+    "radii": [
+     "8px"
+    ],
+    "withShadow": 0,
+    "withBorder": 0,
+    "withLabel": 0
+   },
+   "radiiAllElements": {
+    "8px": 2
+   },
+   "shadowElements": 0,
+   "shadowSamples": [],
+   "media": {
+    "rasterAreaShare": 0.662,
+    "svgAreaShare": 0.065,
+    "rasterCount": 4,
+    "svgCount": 1,
+    "imgs": [
+     {
+      "src": "/_next/image?url=%2Fimages%2Fabout%2Fworkshop.webp&w=1920&q=75",
+      "w": 1400,
+      "h": 845
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fabout%2Fbench.webp&w=1920&q=75",
+      "w": 1400,
+      "h": 724
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fabout%2Fnot-fast.webp&w=1920&q=75",
+      "w": 1440,
+      "h": 900
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Ffooter%2Fnewsletter.jpg&w=640&q=75",
+      "w": 570,
+      "h": 350
+     }
+    ]
+   },
+   "firstScreen": {
+    "imageShare": 0.609,
+    "textShare": 0.058,
+    "textOnGroundShare": 0.058,
+    "svgShare": 0,
+    "emptyGroundShare": 0.333
+   },
+   "headings": [
+    {
+     "tag": "h1",
+     "text": "About Arlow",
+     "family": "Inter",
+     "size": 96,
+     "weight": "400",
+     "tracking": "-3.84px",
+     "upper": "none",
+     "lh": "96px"
+    },
+    {
+     "tag": "h2",
+     "text": "Arlow is not fast furniture.",
+     "family": "Inter",
+     "size": 56,
+     "weight": "300",
+     "tracking": "-2.24px",
+     "upper": "none",
+     "lh": "67.2px"
+    },
+    {
+     "tag": "h2",
+     "text": "Subscribe to Our Newsletter",
+     "family": "Inter",
+     "size": 32,
+     "weight": "300",
+     "tracking": "normal",
+     "upper": "none",
+     "lh": "38.4px"
+    }
+   ],
+   "typeCensus": {
+    "Inter|400|14": 72,
+    "Bebas Neue|400|24": 5,
+    "Inter|400|96": 10,
+    "Inter|400|16": 190,
+    "Inter|400|24": 308,
+    "Inter|300|56": 24,
+    "Inter|300|32": 27,
+    "Inter Tight|500|16": 4,
+    "Inter Tight|400|12": 11
+   },
+   "accent": {
+    "elements": 1,
+    "bgAreaShare": 0.003,
+    "where": {
+     "bg <button> Join": 1
+    }
+   }
+  },
+  {
+   "route": "/lookbook",
+   "width": 390,
+   "status": 200,
+   "pageW": 390,
+   "pageH": 6061,
+   "bands": [
+    {
+     "name": "header",
+     "tag": "header",
+     "text": "Skip to content ARLOW Cart",
+     "y": 0,
+     "h": 49,
+     "heightShare": 0,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 92.2,
+     "renderedMedian": 95.9,
+     "renderedTone": "light",
+     "tone": "light",
+     "overlay": true
+    },
+    {
+     "name": "section1",
+     "tag": "div",
+     "text": "Gallery",
+     "y": 0,
+     "h": 197,
+     "heightShare": 0.0325,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 92.2,
+     "renderedMedian": 95.9,
+     "renderedTone": "light",
+     "tone": "light"
+    },
+    {
+     "name": "section2",
+     "tag": "section",
+     "text": "All Dining Living Entryway Workshop THE ",
+     "y": 197,
+     "h": 5069,
+     "heightShare": 0.8364,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 66.6,
+     "renderedMedian": 72.2,
+     "renderedTone": "light",
+     "tone": "light"
+    },
+    {
+     "name": "footer",
+     "tag": "footer",
+     "text": "Home Shop About Contact Blog Lookbook Su",
+     "y": 5266,
+     "h": 795,
+     "heightShare": 0.1312,
+     "kind": "flat",
+     "cssBg": "rgb(26,26,26)",
+     "cssL": 9.3,
+     "renderedL": 35.2,
+     "renderedMedian": 9.3,
+     "renderedTone": "dark",
+     "tone": "dark"
+    }
+   ],
+   "rhythm": {
+    "lightBandShare": 0.869,
+    "darkBandShare": 0.131,
+    "renderedLightShare": 0.869,
+    "pixelRowLightShare": 0.735,
+    "meanL": 63.3
+   },
+   "cards": {
+    "count": 11,
+    "roundedCount": 11,
+    "areaShare": 0.727,
+    "radii": [
+     "8px",
+     "4px"
+    ],
+    "withShadow": 0,
+    "withBorder": 0,
+    "withLabel": 10
+   },
+   "radiiAllElements": {
+    "4px": 16,
+    "8px": 11
+   },
+   "shadowElements": 0,
+   "shadowSamples": [],
+   "media": {
+    "rasterAreaShare": 0.727,
+    "svgAreaShare": 0.011,
+    "rasterCount": 11,
+    "svgCount": 1,
+    "imgs": [
+     {
+      "src": "/_next/image?url=%2Fimages%2Flookbook%2Fthe-sunday-table.jpg&w=640&q=75",
+      "w": 350,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Flookbook%2Flong-table-low-light.jpg&w=640&q=75",
+      "w": 350,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Flookbook%2Fmorning-in-the-dining-room.jpg&w=640&q=75",
+      "w": 350,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Flookbook%2Fwood-and-afternoon-light.jpg&w=640&q=75",
+      "w": 350,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Flookbook%2Fthe-reading-corner.jpg&w=640&q=75",
+      "w": 350,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Flookbook%2Fa-quiet-living-room.jpg&w=640&q=75",
+      "w": 350,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Flookbook%2Fhallway-mirror-and-console.jpg&w=640&q=75",
+      "w": 350,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Flookbook%2Freflected-light.jpg&w=640&q=75",
+      "w": 350,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Flookbook%2Fmarking-out.jpg&w=640&q=75",
+      "w": 350,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Flookbook%2Fby-hand.jpg&w=640&q=75",
+      "w": 350,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Ffooter%2Fnewsletter.jpg&w=640&q=75",
+      "w": 370,
+      "h": 227
+     }
+    ]
+   },
+   "firstScreen": {
+    "imageShare": 0.466,
+    "textShare": 0.069,
+    "textOnGroundShare": 0.059,
+    "svgShare": 0,
+    "emptyGroundShare": 0.476
+   },
+   "headings": [
+    {
+     "tag": "h1",
+     "text": "Gallery",
+     "family": "Inter",
+     "size": 56,
+     "weight": "400",
+     "tracking": "-2.24px",
+     "upper": "none",
+     "lh": "56px"
+    },
+    {
+     "tag": "h2",
+     "text": "Subscribe to Our Newsletter",
+     "family": "Inter",
+     "size": 32,
+     "weight": "300",
+     "tracking": "normal",
+     "upper": "none",
+     "lh": "38.4px"
+    }
+   ],
+   "typeCensus": {
+    "Bebas Neue|400|24": 5,
+    "Inter|400|14": 36,
+    "Inter|400|56": 7,
+    "Inter|400|16": 123,
+    "Inter Tight|500|16": 188,
+    "Inter Tight|400|12": 51,
+    "Inter|300|32": 27
+   },
+   "accent": {
+    "elements": 1,
+    "bgAreaShare": 0.0069,
+    "where": {
+     "bg <button> Join": 1
+    }
+   }
+  },
+  {
+   "route": "/lookbook",
+   "width": 1440,
+   "status": 200,
+   "pageW": 1440,
+   "pageH": 2755,
+   "bands": [
+    {
+     "name": "header",
+     "tag": "header",
+     "text": "Skip to content Shop Shop About About AR",
+     "y": 0,
+     "h": 58,
+     "heightShare": 0,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 94.2,
+     "renderedMedian": 95.9,
+     "renderedTone": "light",
+     "tone": "light",
+     "overlay": true
+    },
+    {
+     "name": "section1",
+     "tag": "div",
+     "text": "Gallery",
+     "y": 0,
+     "h": 257,
+     "heightShare": 0.0933,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 93.8,
+     "renderedMedian": 95.9,
+     "renderedTone": "light",
+     "tone": "light"
+    },
+    {
+     "name": "section2",
+     "tag": "section",
+     "text": "All Dining Living Entryway Workshop THE ",
+     "y": 257,
+     "h": 1670,
+     "heightShare": 0.606,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 71,
+     "renderedMedian": 79,
+     "renderedTone": "light",
+     "tone": "light"
+    },
+    {
+     "name": "footer",
+     "tag": "footer",
+     "text": "Home Shop About Contact Blog Lookbook Su",
+     "y": 1927,
+     "h": 829,
+     "heightShare": 0.3008,
+     "kind": "flat",
+     "cssBg": "rgb(26,26,26)",
+     "cssL": 9.3,
+     "renderedL": 31.7,
+     "renderedMedian": 9.3,
+     "renderedTone": "dark",
+     "tone": "dark"
+    }
+   ],
+   "rhythm": {
+    "lightBandShare": 0.699,
+    "darkBandShare": 0.301,
+    "renderedLightShare": 0.699,
+    "pixelRowLightShare": 0.65,
+    "meanL": 61.3
+   },
+   "cards": {
+    "count": 11,
+    "roundedCount": 11,
+    "areaShare": 0.447,
+    "radii": [
+     "8px"
+    ],
+    "withShadow": 0,
+    "withBorder": 0,
+    "withLabel": 10
+   },
+   "radiiAllElements": {
+    "4px": 15,
+    "8px": 12
+   },
+   "shadowElements": 0,
+   "shadowSamples": [],
+   "media": {
+    "rasterAreaShare": 0.447,
+    "svgAreaShare": 0.09,
+    "rasterCount": 11,
+    "svgCount": 1,
+    "imgs": [
+     {
+      "src": "/_next/image?url=%2Fimages%2Flookbook%2Fthe-sunday-table.jpg&w=384&q=75",
+      "w": 335,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Flookbook%2Flong-table-low-light.jpg&w=384&q=75",
+      "w": 335,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Flookbook%2Fmorning-in-the-dining-room.jpg&w=384&q=75",
+      "w": 335,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Flookbook%2Fwood-and-afternoon-light.jpg&w=384&q=75",
+      "w": 335,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Flookbook%2Fthe-reading-corner.jpg&w=384&q=75",
+      "w": 335,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Flookbook%2Fa-quiet-living-room.jpg&w=384&q=75",
+      "w": 335,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Flookbook%2Fhallway-mirror-and-console.jpg&w=384&q=75",
+      "w": 335,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Flookbook%2Freflected-light.jpg&w=384&q=75",
+      "w": 335,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Flookbook%2Fmarking-out.jpg&w=384&q=75",
+      "w": 335,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Flookbook%2Fby-hand.jpg&w=384&q=75",
+      "w": 335,
+      "h": 460
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Ffooter%2Fnewsletter.jpg&w=640&q=75",
+      "w": 570,
+      "h": 350
+     }
+    ]
+   },
+   "firstScreen": {
+    "imageShare": 0.479,
+    "textShare": 0.036,
+    "textOnGroundShare": 0.036,
+    "svgShare": 0,
+    "emptyGroundShare": 0.485
+   },
+   "headings": [
+    {
+     "tag": "h1",
+     "text": "Gallery",
+     "family": "Inter",
+     "size": 96,
+     "weight": "400",
+     "tracking": "-3.84px",
+     "upper": "none",
+     "lh": "96px"
+    },
+    {
+     "tag": "h2",
+     "text": "Subscribe to Our Newsletter",
+     "family": "Inter",
+     "size": 32,
+     "weight": "300",
+     "tracking": "normal",
+     "upper": "none",
+     "lh": "38.4px"
+    }
+   ],
+   "typeCensus": {
+    "Inter|400|14": 72,
+    "Bebas Neue|400|24": 5,
+    "Inter|400|96": 7,
+    "Inter|400|16": 123,
+    "Inter Tight|500|16": 188,
+    "Inter Tight|400|12": 51,
+    "Inter|300|32": 27
+   },
+   "accent": {
+    "elements": 1,
+    "bgAreaShare": 0.0042,
+    "where": {
+     "bg <button> Join": 1
+    }
+   }
+  },
+  {
+   "route": "/blog",
+   "width": 390,
+   "status": 200,
+   "pageW": 390,
+   "pageH": 5432,
+   "bands": [
+    {
+     "name": "header",
+     "tag": "header",
+     "text": "Skip to content ARLOW Cart",
+     "y": 0,
+     "h": 49,
+     "heightShare": 0,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 92.2,
+     "renderedMedian": 95.9,
+     "renderedTone": "light",
+     "tone": "light",
+     "overlay": true
+    },
+    {
+     "name": "section1",
+     "tag": "div",
+     "text": "Journal Material studies, process insig",
+     "y": 0,
+     "h": 230,
+     "heightShare": 0.0423,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 92.1,
+     "renderedMedian": 95.9,
+     "renderedTone": "light",
+     "tone": "light"
+    },
+    {
+     "name": "section2",
+     "tag": "div",
+     "text": "On Quiet Forms: Where Arlow Began How o",
+     "y": 230,
+     "h": 4407,
+     "heightShare": 0.8112,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 76,
+     "renderedMedian": 95.9,
+     "renderedTone": "light",
+     "tone": "light"
+    },
+    {
+     "name": "footer",
+     "tag": "footer",
+     "text": "Home Shop About Contact Blog Lookbook Su",
+     "y": 4636,
+     "h": 795,
+     "heightShare": 0.1464,
+     "kind": "flat",
+     "cssBg": "rgb(26,26,26)",
+     "cssL": 9.3,
+     "renderedL": 35.2,
+     "renderedMedian": 9.3,
+     "renderedTone": "dark",
+     "tone": "dark"
+    }
+   ],
+   "rhythm": {
+    "lightBandShare": 0.854,
+    "darkBandShare": 0.146,
+    "renderedLightShare": 0.854,
+    "pixelRowLightShare": 0.767,
+    "meanL": 70.8
+   },
+   "cards": {
+    "count": 9,
+    "roundedCount": 9,
+    "areaShare": 0.356,
+    "radii": [
+     "8px",
+     "4px"
+    ],
+    "withShadow": 0,
+    "withBorder": 0,
+    "withLabel": 0
+   },
+   "radiiAllElements": {
+    "8px": 9,
+    "4px": 1
+   },
+   "shadowElements": 0,
+   "shadowSamples": [],
+   "media": {
+    "rasterAreaShare": 0.356,
+    "svgAreaShare": 0.012,
+    "rasterCount": 9,
+    "svgCount": 1,
+    "imgs": [
+     {
+      "src": "/_next/image?url=%2Fimages%2Fblog%2Fon-quiet-forms.jpg&w=640&q=75",
+      "w": 350,
+      "h": 233
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fblog%2Fsoft-structure.jpg&w=640&q=75",
+      "w": 350,
+      "h": 233
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fblog%2Fstill-objects.jpg&w=640&q=75",
+      "w": 350,
+      "h": 233
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fblog%2Fwhy-we-make-slowly.jpg&w=640&q=75",
+      "w": 350,
+      "h": 233
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fblog%2Fcaring-for-solid-wood.jpg&w=640&q=75",
+      "w": 350,
+      "h": 233
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fblog%2Fliving-with-fewer-things.jpg&w=640&q=75",
+      "w": 350,
+      "h": 233
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fblog%2Fmaking-the-alder-chair.jpg&w=640&q=75",
+      "w": 350,
+      "h": 233
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fblog%2Fstyling-an-entryway.jpg&w=640&q=75",
+      "w": 350,
+      "h": 233
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Ffooter%2Fnewsletter.jpg&w=640&q=75",
+      "w": 370,
+      "h": 227
+     }
+    ]
+   },
+   "firstScreen": {
+    "imageShare": 0.257,
+    "textShare": 0.161,
+    "textOnGroundShare": 0.161,
+    "svgShare": 0,
+    "emptyGroundShare": 0.581
+   },
+   "headings": [
+    {
+     "tag": "h1",
+     "text": "Journal",
+     "family": "Inter",
+     "size": 56,
+     "weight": "400",
+     "tracking": "-2.24px",
+     "upper": "none",
+     "lh": "56px"
+    },
+    {
+     "tag": "h2",
+     "text": "On Quiet Forms: Where Arlow Began",
+     "family": "Inter",
+     "size": 24,
+     "weight": "400",
+     "tracking": "-0.48px",
+     "upper": "none",
+     "lh": "33.6px"
+    },
+    {
+     "tag": "h2",
+     "text": "Soft Structure: Designing for the Edges ",
+     "family": "Inter",
+     "size": 24,
+     "weight": "400",
+     "tracking": "-0.48px",
+     "upper": "none",
+     "lh": "33.6px"
+    },
+    {
+     "tag": "h2",
+     "text": "Still Objects: Small Things That Hold a ",
+     "family": "Inter",
+     "size": 24,
+     "weight": "400",
+     "tracking": "-0.48px",
+     "upper": "none",
+     "lh": "33.6px"
+    },
+    {
+     "tag": "h2",
+     "text": "Why We Make Slowly",
+     "family": "Inter",
+     "size": 24,
+     "weight": "400",
+     "tracking": "-0.48px",
+     "upper": "none",
+     "lh": "33.6px"
+    },
+    {
+     "tag": "h2",
+     "text": "Caring for Solid Wood: A Simple Guide",
+     "family": "Inter",
+     "size": 24,
+     "weight": "400",
+     "tracking": "-0.48px",
+     "upper": "none",
+     "lh": "33.6px"
+    },
+    {
+     "tag": "h2",
+     "text": "Living With Fewer, Better Things",
+     "family": "Inter",
+     "size": 24,
+     "weight": "400",
+     "tracking": "-0.48px",
+     "upper": "none",
+     "lh": "33.6px"
+    },
+    {
+     "tag": "h2",
+     "text": "Inside the Workshop: Making the Alder Ch",
+     "family": "Inter",
+     "size": 24,
+     "weight": "400",
+     "tracking": "-0.48px",
+     "upper": "none",
+     "lh": "33.6px"
+    },
+    {
+     "tag": "h2",
+     "text": "How to Style an Entryway That Welcomes Y",
+     "family": "Inter",
+     "size": 24,
+     "weight": "400",
+     "tracking": "-0.48px",
+     "upper": "none",
+     "lh": "33.6px"
+    },
+    {
+     "tag": "h2",
+     "text": "Subscribe to Our Newsletter",
+     "family": "Inter",
+     "size": 32,
+     "weight": "300",
+     "tracking": "normal",
+     "upper": "none",
+     "lh": "38.4px"
+    }
+   ],
+   "typeCensus": {
+    "Bebas Neue|400|24": 5,
+    "Inter|400|14": 196,
+    "Inter|400|56": 7,
+    "Inter|400|16": 957,
+    "Inter|400|24": 312,
+    "Inter|300|32": 27,
+    "Inter Tight|500|16": 4,
+    "Inter Tight|400|12": 11
+   },
+   "accent": {
+    "elements": 1,
+    "bgAreaShare": 0.0077,
+    "where": {
+     "bg <button> Join": 1
+    }
+   }
+  },
+  {
+   "route": "/blog",
+   "width": 1440,
+   "status": 200,
+   "pageW": 1440,
+   "pageH": 4560,
+   "bands": [
+    {
+     "name": "header",
+     "tag": "header",
+     "text": "Skip to content Shop Shop About About AR",
+     "y": 0,
+     "h": 58,
+     "heightShare": 0,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 94.2,
+     "renderedMedian": 95.9,
+     "renderedTone": "light",
+     "tone": "light",
+     "overlay": true
+    },
+    {
+     "name": "section1",
+     "tag": "div",
+     "text": "Journal Material studies, process insig",
+     "y": 0,
+     "h": 290,
+     "heightShare": 0.0636,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 94,
+     "renderedMedian": 95.9,
+     "renderedTone": "light",
+     "tone": "light"
+    },
+    {
+     "name": "section2",
+     "tag": "div",
+     "text": "On Quiet Forms: Where Arlow Began Read m",
+     "y": 290,
+     "h": 3441,
+     "heightShare": 0.7546,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 81.9,
+     "renderedMedian": 95.9,
+     "renderedTone": "light",
+     "tone": "light"
+    },
+    {
+     "name": "footer",
+     "tag": "footer",
+     "text": "Home Shop About Contact Blog Lookbook Su",
+     "y": 3731,
+     "h": 829,
+     "heightShare": 0.1818,
+     "kind": "flat",
+     "cssBg": "rgb(26,26,26)",
+     "cssL": 9.3,
+     "renderedL": 31.7,
+     "renderedMedian": 9.3,
+     "renderedTone": "dark",
+     "tone": "dark"
+    }
+   ],
+   "rhythm": {
+    "lightBandShare": 0.818,
+    "darkBandShare": 0.182,
+    "renderedLightShare": 0.818,
+    "pixelRowLightShare": 0.826,
+    "meanL": 73.6
+   },
+   "cards": {
+    "count": 9,
+    "roundedCount": 9,
+    "areaShare": 0.246,
+    "radii": [
+     "8px"
+    ],
+    "withShadow": 0,
+    "withBorder": 0,
+    "withLabel": 0
+   },
+   "radiiAllElements": {
+    "8px": 10
+   },
+   "shadowElements": 0,
+   "shadowSamples": [],
+   "media": {
+    "rasterAreaShare": 0.246,
+    "svgAreaShare": 0.055,
+    "rasterCount": 9,
+    "svgCount": 1,
+    "imgs": [
+     {
+      "src": "/_next/image?url=%2Fimages%2Fblog%2Fon-quiet-forms.jpg&w=640&q=75",
+      "w": 510,
+      "h": 340
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fblog%2Fsoft-structure.jpg&w=640&q=75",
+      "w": 510,
+      "h": 340
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fblog%2Fstill-objects.jpg&w=640&q=75",
+      "w": 510,
+      "h": 340
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fblog%2Fwhy-we-make-slowly.jpg&w=640&q=75",
+      "w": 510,
+      "h": 340
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fblog%2Fcaring-for-solid-wood.jpg&w=640&q=75",
+      "w": 510,
+      "h": 340
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fblog%2Fliving-with-fewer-things.jpg&w=640&q=75",
+      "w": 510,
+      "h": 340
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fblog%2Fmaking-the-alder-chair.jpg&w=640&q=75",
+      "w": 510,
+      "h": 340
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fblog%2Fstyling-an-entryway.jpg&w=640&q=75",
+      "w": 510,
+      "h": 340
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Ffooter%2Fnewsletter.jpg&w=640&q=75",
+      "w": 570,
+      "h": 350
+     }
+    ]
+   },
+   "firstScreen": {
+    "imageShare": 0.183,
+    "textShare": 0.088,
+    "textOnGroundShare": 0.088,
+    "svgShare": 0,
+    "emptyGroundShare": 0.73
+   },
+   "headings": [
+    {
+     "tag": "h1",
+     "text": "Journal",
+     "family": "Inter",
+     "size": 96,
+     "weight": "400",
+     "tracking": "-3.84px",
+     "upper": "none",
+     "lh": "96px"
+    },
+    {
+     "tag": "h2",
+     "text": "On Quiet Forms: Where Arlow Began",
+     "family": "Inter",
+     "size": 24,
+     "weight": "400",
+     "tracking": "-0.48px",
+     "upper": "none",
+     "lh": "33.6px"
+    },
+    {
+     "tag": "h2",
+     "text": "Soft Structure: Designing for the Edges ",
+     "family": "Inter",
+     "size": 24,
+     "weight": "400",
+     "tracking": "-0.48px",
+     "upper": "none",
+     "lh": "33.6px"
+    },
+    {
+     "tag": "h2",
+     "text": "Still Objects: Small Things That Hold a ",
+     "family": "Inter",
+     "size": 24,
+     "weight": "400",
+     "tracking": "-0.48px",
+     "upper": "none",
+     "lh": "33.6px"
+    },
+    {
+     "tag": "h2",
+     "text": "Why We Make Slowly",
+     "family": "Inter",
+     "size": 24,
+     "weight": "400",
+     "tracking": "-0.48px",
+     "upper": "none",
+     "lh": "33.6px"
+    },
+    {
+     "tag": "h2",
+     "text": "Caring for Solid Wood: A Simple Guide",
+     "family": "Inter",
+     "size": 24,
+     "weight": "400",
+     "tracking": "-0.48px",
+     "upper": "none",
+     "lh": "33.6px"
+    },
+    {
+     "tag": "h2",
+     "text": "Living With Fewer, Better Things",
+     "family": "Inter",
+     "size": 24,
+     "weight": "400",
+     "tracking": "-0.48px",
+     "upper": "none",
+     "lh": "33.6px"
+    },
+    {
+     "tag": "h2",
+     "text": "Inside the Workshop: Making the Alder Ch",
+     "family": "Inter",
+     "size": 24,
+     "weight": "400",
+     "tracking": "-0.48px",
+     "upper": "none",
+     "lh": "33.6px"
+    },
+    {
+     "tag": "h2",
+     "text": "How to Style an Entryway That Welcomes Y",
+     "family": "Inter",
+     "size": 24,
+     "weight": "400",
+     "tracking": "-0.48px",
+     "upper": "none",
+     "lh": "33.6px"
+    },
+    {
+     "tag": "h2",
+     "text": "Subscribe to Our Newsletter",
+     "family": "Inter",
+     "size": 32,
+     "weight": "300",
+     "tracking": "normal",
+     "upper": "none",
+     "lh": "38.4px"
+    }
+   ],
+   "typeCensus": {
+    "Inter|400|14": 232,
+    "Bebas Neue|400|24": 5,
+    "Inter|400|96": 7,
+    "Inter|400|16": 957,
+    "Inter|400|24": 312,
+    "Inter|300|32": 27,
+    "Inter Tight|500|16": 4,
+    "Inter Tight|400|12": 11
+   },
+   "accent": {
+    "elements": 1,
+    "bgAreaShare": 0.0025,
+    "where": {
+     "bg <button> Join": 1
+    }
+   }
+  },
+  {
+   "route": "/blog/on-quiet-forms",
+   "width": 390,
+   "status": 200,
+   "pageW": 390,
+   "pageH": 5181,
+   "bands": [
+    {
+     "name": "header",
+     "tag": "header",
+     "text": "Skip to content ARLOW Cart",
+     "y": 0,
+     "h": 49,
+     "heightShare": 0,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 92.2,
+     "renderedMedian": 95.9,
+     "renderedTone": "light",
+     "tone": "light",
+     "overlay": true
+    },
+    {
+     "name": "section1",
+     "tag": "article",
+     "text": "Category: Collections On Quiet Forms: W",
+     "y": 0,
+     "h": 2760,
+     "heightShare": 0.5326,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 80,
+     "renderedMedian": 95.9,
+     "renderedTone": "light",
+     "tone": "light"
+    },
+    {
+     "name": "section2",
+     "tag": "div",
+     "text": "You might also like ON QUIET FORMS: WHER",
+     "y": 2840,
+     "h": 1546,
+     "heightShare": 0.2984,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 71.6,
+     "renderedMedian": 75,
+     "renderedTone": "light",
+     "tone": "light"
+    },
+    {
+     "name": "footer",
+     "tag": "footer",
+     "text": "Home Shop About Contact Blog Lookbook Su",
+     "y": 4386,
+     "h": 795,
+     "heightShare": 0.1535,
+     "kind": "flat",
+     "cssBg": "rgb(26,26,26)",
+     "cssL": 9.3,
+     "renderedL": 35.3,
+     "renderedMedian": 9.3,
+     "renderedTone": "dark",
+     "tone": "dark"
+    }
+   ],
+   "rhythm": {
+    "lightBandShare": 0.831,
+    "darkBandShare": 0.153,
+    "renderedLightShare": 0.831,
+    "pixelRowLightShare": 0.807,
+    "meanL": 71
+   },
+   "cards": {
+    "count": 7,
+    "roundedCount": 7,
+    "areaShare": 0.412,
+    "radii": [
+     "8px",
+     "4px"
+    ],
+    "withShadow": 0,
+    "withBorder": 0,
+    "withLabel": 3
+   },
+   "radiiAllElements": {
+    "8px": 7,
+    "4px": 4
+   },
+   "shadowElements": 0,
+   "shadowSamples": [],
+   "media": {
+    "rasterAreaShare": 0.412,
+    "svgAreaShare": 0.013,
+    "rasterCount": 7,
+    "svgCount": 1,
+    "imgs": [
+     {
+      "src": "/_next/image?url=%2Fimages%2Fauthors%2Felin-marsh.jpg&w=128&q=75",
+      "w": 100,
+      "h": 100
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fblog%2Fon-quiet-forms%2Finline-1.jpg&w=640&q=75",
+      "w": 350,
+      "h": 197
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fblog%2Fon-quiet-forms%2Finline-2.jpg&w=640&q=75",
+      "w": 350,
+      "h": 525
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fblog%2Fon-quiet-forms.jpg&w=640&q=75",
+      "w": 350,
+      "h": 450
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fblog%2Fsoft-structure.jpg&w=640&q=75",
+      "w": 350,
+      "h": 450
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fblog%2Fstill-objects.jpg&w=640&q=75",
+      "w": 350,
+      "h": 450
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Ffooter%2Fnewsletter.jpg&w=640&q=75",
+      "w": 370,
+      "h": 227
+     }
+    ]
+   },
+   "firstScreen": {
+    "imageShare": 0.078,
+    "textShare": 0.38,
+    "textOnGroundShare": 0.38,
+    "svgShare": 0,
+    "emptyGroundShare": 0.542
+   },
+   "headings": [
+    {
+     "tag": "h1",
+     "text": "On Quiet Forms: Where Arlow Began",
+     "family": "Inter",
+     "size": 56,
+     "weight": "400",
+     "tracking": "-2.24px",
+     "upper": "none",
+     "lh": "56px"
+    },
+    {
+     "tag": "h2",
+     "text": "It started with a chair",
+     "family": "Inter",
+     "size": 28,
+     "weight": "300",
+     "tracking": "-1.12px",
+     "upper": "none",
+     "lh": "33.6px"
+    },
+    {
+     "tag": "h2",
+     "text": "Then a table to hold it",
+     "family": "Inter",
+     "size": 28,
+     "weight": "300",
+     "tracking": "-1.12px",
+     "upper": "none",
+     "lh": "33.6px"
+    },
+    {
+     "tag": "h2",
+     "text": "And a bench for everything else",
+     "family": "Inter",
+     "size": 28,
+     "weight": "300",
+     "tracking": "-1.12px",
+     "upper": "none",
+     "lh": "33.6px"
+    },
+    {
+     "tag": "h2",
+     "text": "Why quiet matters",
+     "family": "Inter",
+     "size": 28,
+     "weight": "300",
+     "tracking": "-1.12px",
+     "upper": "none",
+     "lh": "33.6px"
+    },
+    {
+     "tag": "h2",
+     "text": "You might also like",
+     "family": "Inter",
+     "size": 36,
+     "weight": "300",
+     "tracking": "-1.44px",
+     "upper": "none",
+     "lh": "43.2px"
+    },
+    {
+     "tag": "h2",
+     "text": "Subscribe to Our Newsletter",
+     "family": "Inter",
+     "size": 32,
+     "weight": "300",
+     "tracking": "normal",
+     "upper": "none",
+     "lh": "38.4px"
+    }
+   ],
+   "typeCensus": {
+    "Bebas Neue|400|24": 5,
+    "Inter|400|14": 59,
+    "Inter|400|16": 1832,
+    "Inter|400|56": 28,
+    "Inter|400|20": 10,
+    "Inter|700|16": 173,
+    "Inter|300|28": 94,
+    "Inter|300|36": 19,
+    "Inter Tight|500|16": 139,
+    "Inter Tight|400|12": 292,
+    "Inter|300|32": 27
+   },
+   "accent": {
+    "elements": 1,
+    "bgAreaShare": 0.0081,
+    "where": {
+     "bg <button> Join": 1
+    }
+   }
+  },
+  {
+   "route": "/blog/on-quiet-forms",
+   "width": 1440,
+   "status": 200,
+   "pageW": 1440,
+   "pageH": 4994,
+   "bands": [
+    {
+     "name": "header",
+     "tag": "header",
+     "text": "Skip to content Shop Shop About About AR",
+     "y": 0,
+     "h": 58,
+     "heightShare": 0,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 94.2,
+     "renderedMedian": 95.9,
+     "renderedTone": "light",
+     "tone": "light",
+     "overlay": true
+    },
+    {
+     "name": "section1",
+     "tag": "article",
+     "text": "Category: Collections On Quiet Forms: W",
+     "y": 0,
+     "h": 3319,
+     "heightShare": 0.6646,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 82,
+     "renderedMedian": 95.9,
+     "renderedTone": "light",
+     "tone": "light"
+    },
+    {
+     "name": "section2",
+     "tag": "div",
+     "text": "You might also like ON QUIET FORMS: WHER",
+     "y": 3479,
+     "h": 686,
+     "heightShare": 0.1374,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 76.6,
+     "renderedMedian": 87.4,
+     "renderedTone": "light",
+     "tone": "light"
+    },
+    {
+     "name": "footer",
+     "tag": "footer",
+     "text": "Home Shop About Contact Blog Lookbook Su",
+     "y": 4165,
+     "h": 829,
+     "heightShare": 0.166,
+     "kind": "flat",
+     "cssBg": "rgb(26,26,26)",
+     "cssL": 9.3,
+     "renderedL": 31.7,
+     "renderedMedian": 9.3,
+     "renderedTone": "dark",
+     "tone": "dark"
+    }
+   ],
+   "rhythm": {
+    "lightBandShare": 0.802,
+    "darkBandShare": 0.166,
+    "renderedLightShare": 0.802,
+    "pixelRowLightShare": 0.836,
+    "meanL": 73.4
+   },
+   "cards": {
+    "count": 7,
+    "roundedCount": 7,
+    "areaShare": 0.301,
+    "radii": [
+     "8px"
+    ],
+    "withShadow": 0,
+    "withBorder": 0,
+    "withLabel": 3
+   },
+   "radiiAllElements": {
+    "8px": 8,
+    "4px": 3
+   },
+   "shadowElements": 0,
+   "shadowSamples": [],
+   "media": {
+    "rasterAreaShare": 0.301,
+    "svgAreaShare": 0.051,
+    "rasterCount": 7,
+    "svgCount": 1,
+    "imgs": [
+     {
+      "src": "/_next/image?url=%2Fimages%2Fauthors%2Felin-marsh.jpg&w=128&q=75",
+      "w": 100,
+      "h": 100
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fblog%2Fon-quiet-forms%2Finline-1.jpg&w=828&q=75",
+      "w": 800,
+      "h": 450
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fblog%2Fon-quiet-forms%2Finline-2.jpg&w=828&q=75",
+      "w": 800,
+      "h": 1200
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fblog%2Fon-quiet-forms.jpg&w=640&q=75",
+      "w": 453,
+      "h": 450
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fblog%2Fsoft-structure.jpg&w=640&q=75",
+      "w": 453,
+      "h": 450
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Fblog%2Fstill-objects.jpg&w=640&q=75",
+      "w": 453,
+      "h": 450
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Ffooter%2Fnewsletter.jpg&w=640&q=75",
+      "w": 570,
+      "h": 350
+     }
+    ]
+   },
+   "firstScreen": {
+    "imageShare": 0.107,
+    "textShare": 0.188,
+    "textOnGroundShare": 0.188,
+    "svgShare": 0,
+    "emptyGroundShare": 0.705
+   },
+   "headings": [
+    {
+     "tag": "h1",
+     "text": "On Quiet Forms: Where Arlow Began",
+     "family": "Inter",
+     "size": 96,
+     "weight": "400",
+     "tracking": "-3.84px",
+     "upper": "none",
+     "lh": "96px"
+    },
+    {
+     "tag": "h2",
+     "text": "It started with a chair",
+     "family": "Inter",
+     "size": 40,
+     "weight": "300",
+     "tracking": "-1.6px",
+     "upper": "none",
+     "lh": "48px"
+    },
+    {
+     "tag": "h2",
+     "text": "Then a table to hold it",
+     "family": "Inter",
+     "size": 40,
+     "weight": "300",
+     "tracking": "-1.6px",
+     "upper": "none",
+     "lh": "48px"
+    },
+    {
+     "tag": "h2",
+     "text": "And a bench for everything else",
+     "family": "Inter",
+     "size": 40,
+     "weight": "300",
+     "tracking": "-1.6px",
+     "upper": "none",
+     "lh": "48px"
+    },
+    {
+     "tag": "h2",
+     "text": "Why quiet matters",
+     "family": "Inter",
+     "size": 40,
+     "weight": "300",
+     "tracking": "-1.6px",
+     "upper": "none",
+     "lh": "48px"
+    },
+    {
+     "tag": "h2",
+     "text": "You might also like",
+     "family": "Inter",
+     "size": 56,
+     "weight": "300",
+     "tracking": "-2.24px",
+     "upper": "none",
+     "lh": "67.2px"
+    },
+    {
+     "tag": "h2",
+     "text": "Subscribe to Our Newsletter",
+     "family": "Inter",
+     "size": 32,
+     "weight": "300",
+     "tracking": "normal",
+     "upper": "none",
+     "lh": "38.4px"
+    }
+   ],
+   "typeCensus": {
+    "Inter|400|14": 95,
+    "Bebas Neue|400|24": 5,
+    "Inter|400|16": 1832,
+    "Inter|400|96": 28,
+    "Inter|400|24": 10,
+    "Inter|700|16": 173,
+    "Inter|300|40": 94,
+    "Inter|300|56": 19,
+    "Inter Tight|500|16": 139,
+    "Inter Tight|400|12": 292,
+    "Inter|300|32": 27
+   },
+   "accent": {
+    "elements": 1,
+    "bgAreaShare": 0.0023,
+    "where": {
+     "bg <button> Join": 1
+    }
+   }
+  },
+  {
+   "route": "/contact",
+   "width": 390,
+   "status": 200,
+   "pageW": 390,
+   "pageH": 1639,
+   "bands": [
+    {
+     "name": "header",
+     "tag": "header",
+     "text": "Skip to content ARLOW Cart",
+     "y": 0,
+     "h": 49,
+     "heightShare": 0,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 36.8,
+     "renderedMedian": 34.3,
+     "renderedTone": "dark",
+     "tone": "dark",
+     "overlay": true
+    },
+    {
+     "name": "section1",
+     "tag": "section",
+     "text": "We’re based in a small workshop and stud",
+     "y": 0,
+     "h": 844,
+     "heightShare": 0.5149,
+     "kind": "photo",
+     "cssBg": "rgb(42,42,41)",
+     "cssL": 17,
+     "renderedL": 23.3,
+     "renderedMedian": 28.8,
+     "renderedTone": "dark",
+     "tone": "dark"
+    },
+    {
+     "name": "footer",
+     "tag": "footer",
+     "text": "Home Shop About Contact Blog Lookbook Su",
+     "y": 844,
+     "h": 795,
+     "heightShare": 0.4851,
+     "kind": "flat",
+     "cssBg": "rgb(26,26,26)",
+     "cssL": 9.3,
+     "renderedL": 35.2,
+     "renderedMedian": 9.3,
+     "renderedTone": "dark",
+     "tone": "dark"
+    }
+   ],
+   "rhythm": {
+    "lightBandShare": 0,
+    "darkBandShare": 1,
+    "renderedLightShare": 0,
+    "pixelRowLightShare": 0.161,
+    "meanL": 29.1
+   },
+   "cards": {
+    "count": 1,
+    "roundedCount": 1,
+    "areaShare": 0.135,
+    "radii": [
+     "4px"
+    ],
+    "withShadow": 0,
+    "withBorder": 0,
+    "withLabel": 0
+   },
+   "radiiAllElements": {
+    "4px": 1,
+    "8px": 1
+   },
+   "shadowElements": 0,
+   "shadowSamples": [],
+   "media": {
+    "rasterAreaShare": 0.653,
+    "svgAreaShare": 0.042,
+    "rasterCount": 2,
+    "svgCount": 2,
+    "imgs": [
+     {
+      "src": "/_next/image?url=%2Fimages%2Fcontact%2Fhero.png&w=640&q=75",
+      "w": 390,
+      "h": 844
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Ffooter%2Fnewsletter.jpg&w=640&q=75",
+      "w": 370,
+      "h": 227
+     }
+    ]
+   },
+   "firstScreen": {
+    "imageShare": 1,
+    "textShare": 0.148,
+    "textOnGroundShare": 0,
+    "svgShare": 0,
+    "emptyGroundShare": 0
+   },
+   "headings": [
+    {
+     "tag": "h1",
+     "text": "Contact Us",
+     "family": "Inter",
+     "size": 56,
+     "weight": "400",
+     "tracking": "-2.24px",
+     "upper": "none",
+     "lh": "56px"
+    },
+    {
+     "tag": "h2",
+     "text": "Subscribe to Our Newsletter",
+     "family": "Inter",
+     "size": 32,
+     "weight": "300",
+     "tracking": "normal",
+     "upper": "none",
+     "lh": "38.4px"
+    }
+   ],
+   "typeCensus": {
+    "Bebas Neue|400|24": 5,
+    "Inter|400|14": 36,
+    "Inter|400|16": 256,
+    "Inter Tight|500|16": 25,
+    "Inter|400|56": 9,
+    "Inter|300|32": 27,
+    "Inter Tight|400|12": 11
+   },
+   "accent": {
+    "elements": 1,
+    "bgAreaShare": 0.0256,
+    "where": {
+     "bg <button> Join": 1
+    }
+   }
+  },
+  {
+   "route": "/contact",
+   "width": 1440,
+   "status": 200,
+   "pageW": 1440,
+   "pageH": 1729,
+   "bands": [
+    {
+     "name": "header",
+     "tag": "header",
+     "text": "Skip to content Shop Shop About About AR",
+     "y": 0,
+     "h": 58,
+     "heightShare": 0,
+     "kind": "flat",
+     "cssBg": "rgb(245,243,239)",
+     "cssL": 95.9,
+     "renderedL": 31.1,
+     "renderedMedian": 32.3,
+     "renderedTone": "dark",
+     "tone": "dark",
+     "overlay": true
+    },
+    {
+     "name": "section1",
+     "tag": "section",
+     "text": "We’re based in a small workshop and stud",
+     "y": 0,
+     "h": 900,
+     "heightShare": 0.5205,
+     "kind": "photo",
+     "cssBg": "rgb(42,42,41)",
+     "cssL": 17,
+     "renderedL": 25.8,
+     "renderedMedian": 30.9,
+     "renderedTone": "dark",
+     "tone": "dark"
+    },
+    {
+     "name": "footer",
+     "tag": "footer",
+     "text": "Home Shop About Contact Blog Lookbook Su",
+     "y": 900,
+     "h": 829,
+     "heightShare": 0.4794,
+     "kind": "flat",
+     "cssBg": "rgb(26,26,26)",
+     "cssL": 9.3,
+     "renderedL": 31.7,
+     "renderedMedian": 9.3,
+     "renderedTone": "dark",
+     "tone": "dark"
+    }
+   ],
+   "rhythm": {
+    "lightBandShare": 0,
+    "darkBandShare": 1,
+    "renderedLightShare": 0,
+    "pixelRowLightShare": 0.021,
+    "meanL": 28.7
+   },
+   "cards": {
+    "count": 1,
+    "roundedCount": 1,
+    "areaShare": 0.082,
+    "radii": [
+     "8px"
+    ],
+    "withShadow": 0,
+    "withBorder": 0,
+    "withLabel": 0
+   },
+   "radiiAllElements": {
+    "8px": 2
+   },
+   "shadowElements": 0,
+   "shadowSamples": [],
+   "media": {
+    "rasterAreaShare": 0.602,
+    "svgAreaShare": 0.146,
+    "rasterCount": 2,
+    "svgCount": 2,
+    "imgs": [
+     {
+      "src": "/_next/image?url=%2Fimages%2Fcontact%2Fhero.png&w=1920&q=75",
+      "w": 1440,
+      "h": 900
+     },
+     {
+      "src": "/_next/image?url=%2Fimages%2Ffooter%2Fnewsletter.jpg&w=640&q=75",
+      "w": 570,
+      "h": 350
+     }
+    ]
+   },
+   "firstScreen": {
+    "imageShare": 1,
+    "textShare": 0.068,
+    "textOnGroundShare": 0,
+    "svgShare": 0,
+    "emptyGroundShare": 0
+   },
+   "headings": [
+    {
+     "tag": "h1",
+     "text": "Contact Us",
+     "family": "Inter",
+     "size": 96,
+     "weight": "400",
+     "tracking": "-3.84px",
+     "upper": "none",
+     "lh": "96px"
+    },
+    {
+     "tag": "h2",
+     "text": "Subscribe to Our Newsletter",
+     "family": "Inter",
+     "size": 32,
+     "weight": "300",
+     "tracking": "normal",
+     "upper": "none",
+     "lh": "38.4px"
+    }
+   ],
+   "typeCensus": {
+    "Inter|400|14": 72,
+    "Bebas Neue|400|24": 5,
+    "Inter|400|16": 256,
+    "Inter Tight|500|16": 25,
+    "Inter|400|96": 9,
+    "Inter|300|32": 27,
+    "Inter Tight|400|12": 11
+   },
+   "accent": {
+    "elements": 1,
+    "bgAreaShare": 0.0066,
+    "where": {
+     "bg <button> Join": 1
+    }
+   }
+  },
+  {
+   "route": "/does-not-exist",
+   "width": 390,
+   "status": 404,
+   "pageW": 390,
+   "pageH": 844,
+   "bands": [
+    {
+     "name": "section1",
+     "tag": "main",
+     "text": "We couldn’t find that page. RETURN TO H",
+     "y": 0,
+     "h": 844,
+     "heightShare": 1,
+     "kind": "photo",
+     "cssBg": "rgb(30,42,41)",
+     "cssL": 16,
+     "renderedL": 25.4,
+     "renderedMedian": 22,
+     "renderedTone": "dark",
+     "tone": "dark"
+    }
+   ],
+   "rhythm": {
+    "lightBandShare": 0,
+    "darkBandShare": 1,
+    "renderedLightShare": 0,
+    "pixelRowLightShare": 0.019,
+    "meanL": 25.4
+   },
+   "cards": {
+    "count": 0,
+    "roundedCount": 0,
+    "areaShare": 0,
+    "radii": [],
+    "withShadow": 0,
+    "withBorder": 0,
+    "withLabel": 0
+   },
+   "radiiAllElements": {},
+   "shadowElements": 0,
+   "shadowSamples": [],
+   "media": {
+    "rasterAreaShare": 1.005,
+    "svgAreaShare": 0.001,
+    "rasterCount": 1,
+    "svgCount": 2,
+    "imgs": [
+     {
+      "src": "/_next/image?url=%2Fimages%2Fnot-found%2Fhero.png&w=640&q=75",
+      "w": 390,
+      "h": 844
+     }
+    ]
+   },
+   "firstScreen": {
+    "imageShare": 1,
+    "textShare": 0.312,
+    "textOnGroundShare": 0,
+    "svgShare": 0.001,
+    "emptyGroundShare": 0
+   },
+   "headings": [],
+   "typeCensus": {
+    "Inter|400|16": 127,
+    "Inter Tight|500|16": 32,
+    "Inter|400|186": 3
+   },
+   "accent": {
+    "elements": 0,
+    "bgAreaShare": 0,
+    "where": {}
+   }
+  },
+  {
+   "route": "/does-not-exist",
+   "width": 1440,
+   "status": 404,
+   "pageW": 1440,
+   "pageH": 900,
+   "bands": [
+    {
+     "name": "section1",
+     "tag": "main",
+     "text": "We couldn’t find that page. RETURN TO H",
+     "y": 0,
+     "h": 900,
+     "heightShare": 1,
+     "kind": "photo",
+     "cssBg": "rgb(30,42,41)",
+     "cssL": 16,
+     "renderedL": 26.2,
+     "renderedMedian": 25,
+     "renderedTone": "dark",
+     "tone": "dark"
+    }
+   ],
+   "rhythm": {
+    "lightBandShare": 0,
+    "darkBandShare": 1,
+    "renderedLightShare": 0,
+    "pixelRowLightShare": 0,
+    "meanL": 26.3
+   },
+   "cards": {
+    "count": 0,
+    "roundedCount": 0,
+    "areaShare": 0,
+    "radii": [],
+    "withShadow": 0,
+    "withBorder": 0,
+    "withLabel": 0
+   },
+   "radiiAllElements": {},
+   "shadowElements": 0,
+   "shadowSamples": [],
+   "media": {
+    "rasterAreaShare": 1,
+    "svgAreaShare": 0,
+    "rasterCount": 1,
+    "svgCount": 2,
+    "imgs": [
+     {
+      "src": "/_next/image?url=%2Fimages%2Fnot-found%2Fhero.png&w=1920&q=75",
+      "w": 1440,
+      "h": 900
+     }
+    ]
+   },
+   "firstScreen": {
+    "imageShare": 1,
+    "textShare": 0.162,
+    "textOnGroundShare": 0,
+    "svgShare": 0,
+    "emptyGroundShare": 0
+   },
+   "headings": [],
+   "typeCensus": {
+    "Inter|400|16": 127,
+    "Inter Tight|500|16": 32,
+    "Inter|400|290": 3
+   },
+   "accent": {
+    "elements": 0,
+    "bgAreaShare": 0,
+    "where": {}
+   }
+  }
+ ]
+}

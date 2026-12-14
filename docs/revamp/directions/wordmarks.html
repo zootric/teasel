@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Wordmark studies</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300&family=Fraunces:ital,opsz,wght,SOFT@0,9..144,300..500,100;1,9..144,300,100&family=Archivo:wdth,wght@62..125,300..600&family=Instrument+Sans:wght@400;500&display=block" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  body { width: 1800px; font-family: "Instrument Sans", sans-serif; color: #1e1f1c; background: #fff; }
+  .grid { display: grid; grid-template-columns: 160px repeat(3, 1fr); }
+  .head { padding: 28px 24px; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; border-bottom: 1px solid #ddd; }
+  .rowlabel { padding: 24px; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; display: flex; flex-direction: column; justify-content: center; gap: 6px; border-bottom: 1px solid #ddd; }
+  .rowlabel small { text-transform: none; letter-spacing: 0; color: #777; font-size: 12px; }
+  .cell { height: 230px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; border-bottom: 1px solid #ddd; border-left: 1px solid #ddd; }
+  .mark-a { font-family: "Newsreader", serif; font-variation-settings: "opsz" 72; font-weight: 300; font-size: 64px; letter-spacing: .14em; text-transform: uppercase; }
+  .mark-b { font-family: "Fraunces", serif; font-variation-settings: "opsz" 144, "SOFT" 100; font-weight: 400; font-size: 84px; letter-spacing: -.02em; text-transform: lowercase; }
+  .mark-c { font-family: "Archivo", sans-serif; font-variation-settings: "wdth" 125; font-weight: 500; font-size: 60px; letter-spacing: .04em; text-transform: uppercase; }
+  .a { background: #EEEDE8; color: #1E1F1C; }
+  .b { background: #EAE3D7; color: #2A1F17; }
+  .c { background: #E9E6DD; color: #1C2326; }
+  .a.dark { background: #2A2C28; color: #EEEDE8; }
+  .b.dark { background: #3A2A1F; color: #EAE3D7; }
+  .c.dark { background: #23292B; color: #E9E6DD; }
+  .mini { display: flex; gap: 28px; align-items: center; }
+  .fav { width: 64px; height: 64px; display: grid; place-items: center; border-radius: 0; font-size: 44px; letter-spacing: 0 !important; }
+  .stamp { font-size: 22px !important; opacity: .9; }
+</style>
+</head>
+<body>
+<div class="grid" id="g"></div>
+<script>
+  const names = ["Teasel", "Kestin", "Oskel"];
+  const dirs = [
+    { k: "a", label: "A. Bleached", face: "Newsreader Display 300, caps, +0.14em" },
+    { k: "b", label: "B. Umber", face: "Fraunces 400, soft, lowercase" },
+    { k: "c", label: "C. Sunstone", face: "Archivo Expanded 500, caps" },
+  ];
+  const g = document.getElementById("g");
+  g.insertAdjacentHTML("beforeend", `<div class="head"></div>` + dirs.map(d => `<div class="head">${d.label}<br><span style="text-transform:none;letter-spacing:0;color:#777">${d.face}</span></div>`).join(""));
+  for (const n of names) {
+    g.insertAdjacentHTML("beforeend", `<div class="rowlabel">${n}<small>on ground, on dark, favicon, maker's mark</small></div>`);
+    for (const d of dirs) {
+      g.insertAdjacentHTML("beforeend", `<div class="cell ${d.k}"><div class="mark-${d.k}">${n}</div>
+        <div class="mini"><div class="fav ${d.k} dark mark-${d.k}">${d.k === "b" ? n[0].toLowerCase() : n[0]}</div>
+        <div class="mark-${d.k} stamp">${n}</div></div></div>`);
+    }
+    g.insertAdjacentHTML("beforeend", `<div class="rowlabel" style="border-bottom:1px solid #ddd"><small>reversed</small></div>` +
+      dirs.map(d => `<div class="cell ${d.k} dark" style="height:150px"><div class="mark-${d.k}">${n}</div></div>`).join(""));
+  }
+</script>
+</body>
+</html>

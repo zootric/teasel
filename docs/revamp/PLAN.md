@@ -1,6 +1,6 @@
 # Revamp plan
 
-**Goal:** turn this faithful copy into an original, futuristic, award-level furniture brand site that we can list and sell as one of our Originals. It must keep the source's craft, richness and motion while sharing nothing with it.
+**Goal:** turn this faithful copy into an original, award-level furniture brand site in the same quiet, warm, editorial genre (see D-009) that we can list and sell as one of our Originals. It must keep the source's craft, richness and motion while sharing nothing with it.
 
 **Current state:** Stage A is done. Audit in `AUDIT.md`, checklist in `PARITY.md`, decisions in `DECISIONS.md`, baseline tag `source-baseline`. **Stage B runs only on the owner's computer,** with Claude in Chrome and ChatGPT available.
 

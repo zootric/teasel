@@ -13,6 +13,10 @@
 | `slots.json` | Machine-readable image slot list |
 | `audit/` | Captures of the current site at 390 and 1440 |
 
+**Stage B progress (2026-12-14, owner's Mac):** preflight passed (Claude in Chrome and ChatGPT image generation work). `source-baseline` is a real tag, `main` is the GitHub default (DECISIONS.md D-010). Phase 2 is at the owner gate: names in `NAMES.md` (Teasel, Kestin, Oskel), collection "Common Ground" in `COLLECTION.md`, three directions in `DIRECTIONS.md` with boards in `directions/board-{a,b,c}.html` built from 12 real ChatGPT images (review log in `directions/PROMPTS.md`), and the measured feeling profile in `AUDIT.md` section 11. **Next:** wait for the owner's pick of one name and one direction, record it in `DIRECTION.md`, then Phases 3 and 4 in parallel.
+
+**ChatGPT gotchas:** other sessions share the account, and a hidden draft in the composer can merge into your prompt, so always clear the box (cmd+a, Delete) before typing. Temporary chats cannot generate images. Save images by fetching the `img[alt^="Generated image"]` blob and clicking a download link, then move them from ~/Downloads; never pick the last `img` on the page (ChatGPT appends suggestion images).
+
 **Rule: Stage B runs only on the owner's computer,** with Claude in Chrome and ChatGPT working. Never run Stage B in a cloud session: design work without real image generation produces a downgrade.
 
 **What Stage B must do first:**

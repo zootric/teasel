@@ -282,3 +282,95 @@ What passes: a visible 2 px focus ring on the first 15 tab stops, one h1 per rou
 9. **Performance (with final images):** Lighthouse 90+ in all four categories on mobile and desktop, LCP under 2.5 s, CLS under 0.1, TBT under 200 ms, hero images under 250 KB.
 10. **SEO:** unique titles and descriptions, canonical URLs, OG and Twitter images on the new brand, sitemap.xml, robots.txt, and structured data (Organization, Product, Article, BreadcrumbList), all of which the source lacks or only partly has.
 11. **Zero traces** of the source name, copy, file names, alt text, comments, domains or images.
+
+## 11. Feeling profile (measured)
+
+Measured on the untouched source (`source-baseline`) served at `localhost:3001`, with `scripts/revamp/feeling-profile.mjs` (Playwright plus sharp). Raw output for 9 routes at 390 and 1440 px is in `docs/revamp/audit/feeling-profile.json`. Routes: `/`, `/shop`, `/shop/oren-mirror`, `/about`, `/lookbook`, `/blog`, `/blog/on-quiet-forms`, `/contact`, `/does-not-exist`. Every page was scrolled once to trigger reveals, then captured full page at 1x.
+
+**Method.** Bands are the top-level children of `main`, plus header and footer (layers stacked in one place, such as image plus overlay plus text, count as one band; a header overlaid on a hero is not counted). L* is CIELAB lightness. "Ground" tone is the CSS background of flat bands, and the mean L* of the rendered screenshot region for full-bleed photo bands and the transparent header. Areas are pixel-grid unions, so overlaps count once. "Content routes" below means the seven routes other than `/contact` and the 404, which are full-bleed dark by design. Product image classes in 4 are eyeballed, not computed.
+
+### 11.1 Light and dark rhythm
+
+| Band | L* (rendered) | Where | Share of page height |
+| --- | --- | --- | --- |
+| Paper ground `#F5F3EF` | 95.9 (a* 0, b* +2.1) | every text and card band | see below |
+| Footer ground `#1A1A1A` | 9.3 | every page | 11 to 26% at 390, 15 to 31% at 1440 |
+| Home hero photo | 16 to 17 | home | 12% (390), 17% (1440) |
+| Home styled spaces photo | 28 to 33 | home | 12% (390), 17% (1440) |
+| About statement photo | 18 to 20 | about | 28% (390), 23% (1440) |
+| Contact and 404 | 23 to 26 | whole page dark photo | 100% |
+| Header | 92 to 94 on light pages, 25 to 37 over dark heroes | all | 1 to 3% |
+
+Light ground versus dark, by band height, page-height weighted over the 7 content routes: **1440: 67% light, 31% dark. 390: 77% light, 22% dark.** Per route the light share runs 49 to 82% at 1440 (home 49, about 55, product 62, shop and lookbook 69 to 70, article 80, blog 82) and 44 to 87% at 390. Every page ends on the dark footer. Dark bands are always full-bleed photographs or the footer, never flat dark panels inside the content. The rhythm is a long light read, a dark full-bleed photographic break, then the dark footer. Counting photo content inside light bands as dark would push the light share down (about 8% on about at 1440), so the ground reading is the fair one for a design that changes the photos.
+
+### 11.2 Cards
+
+- Card-like elements are framed images (MediaCard, article thumbnails, product main image): 0 to 11 per page, mean 6.
+- Share of page area they cover (card frames, full-bleed excluded): 1440: home 22%, shop 41%, product 41%, about 4%, lookbook 45%, blog 25%, article 30%, contact 8%. 390: up to 73% (shop 72%, lookbook 73%) because single-column cards fill the width.
+- Shape family: small-radius rectangle. Radii in use: 8px on cards and buttons (136 elements), 4px on label chips and filter chips (104), 16px on the product main image only (2). No pills, circles or sharp-versus-round mixing inside one component.
+- `box-shadow` on any element: **0** on all 18 runs. Card borders: **0**. Hover uses a blur veil plus a rising white label instead.
+- Shop and lookbook cards (10 to 11 per page) nearly all carry a label chip.
+
+### 11.3 Photo versus graphic
+
+- Raster photographs cover **25 to 66%** of page area at 1440 (mean 52%) and 36 to 73% at 390 (mean 63%). 404 is 100%.
+- SVG area is the wordmark and small UI icons only: 5 to 9% on long pages, 15% on the short contact page. No illustration, no pattern, no gradient, no 3D render, no iconography used as imagery.
+- Photographic share of all image area: **100%**, and 100% realistic. The rest of the page is flat paper or flat ink ground.
+
+### 11.4 How products are shown (63 images in `public/images/products`, eyeballed)
+
+| Class | Count | Share | Notes |
+| --- | --- | --- | --- |
+| In-room (product in a styled interior) | 42 | 67% | Most of every gallery; sofa and dining rooms dominate |
+| Studio (isolated on plain wall or seamless) | 7 | 11% | Alder chair (3), oren mirror (2), vale bench (2) |
+| Detail and making (crop, hands, tools, workshop) | 14 | 22% | Hald, mira, noma, soren, oren, alder, vale |
+
+Main images (9): 6 in-room, 2 detail, 1 studio. Brant pedestal and lune side table galleries show rooms where the named product is absent or unreadable, and the mira console set is mostly mirror close-ups. So the source "reads" as lifestyle-led, but the product is often not the subject.
+
+### 11.5 Density and white space on the first screen
+
+| Viewport | Image | Text | Empty ground | Note |
+| --- | --- | --- | --- | --- |
+| 1440 x 900, mean | 57% | 10% | 37% | Home, contact and 404 are 100% image (hero). Other routes: image 11 to 61%, text 4 to 19%, empty 33 to 73% |
+| 390 x 844, mean | 57% | 20% | 31% | Hero routes 100% image. Other routes: image 8 to 49%, text 7 to 38%, empty 36 to 58% |
+
+Text never exceeds 19% of a desktop first screen and 38% of a phone one. Text is measured as line boxes, so it is an upper bound on ink.
+
+### 11.6 Headings and type
+
+- Display face: **Inter** (weight 400) at 96 px desktop, 56 px phone, tracking -0.04em, no uppercase. It is the same family as body text, so the hierarchy comes from size (6:1 against 16 px body), not from face or weight. H2 section headings are Inter 300 at 56/36 px; subsection H2 is 300 at 32 px; lead H2 is 400 at 24 px; card and label H2 is 500 at 16 px.
+- Supporting faces: Inter Tight 500 at 16 px uppercase and 400 at 12 px for labels and meta; Helvetica Neue 600 uppercase at 56 px for the statement band; Bebas Neue 24 px for the header wordmark only.
+- Weight by characters on 1440 pages: 400 is 82%, 500 is 9%, 300 is 5%, 700 is 2%, 600 is 1%. Weights of 600 and above total 3.8%. Nothing is bold at display size.
+- Heading weight class: 300 to 400 for H1 to H3, 500 only for 16 px labels.
+
+### 11.7 Accent
+
+- Accent `#A89F94` (L* 65.9, a* 1.3, b* 6.9, a muted warm taupe) is used as a **background colour only**, on three controls: the "Explore Collection" hero button on home, the "Join" newsletter button in the footer (on every page), and "Contact for Availability" on the product page. Zero uses as text, border, icon fill or stroke.
+- Elements per page: 0 to 2. Area share: 0.2 to 0.7% of the page at 1440 (max 0.66%), 0.7 to 2.6% at 390 (max 2.56%, on the short contact page).
+- Cream or white label text on it measures 2.35:1 and 2.61:1, both below AA. This is carried to section 9 and the quality bar, not a feeling target.
+
+### 11.8 Mood
+
+**Quiet, warm, editorial.** A printed-catalogue feel: paper ground, near-black type, large realistic photographs, nothing glossy, no shadows or effects chrome, and the dark bands arrive as full-bleed photographs rather than panels.
+
+### 11.9 Feeling profile scorecard
+
+Score each new direction on every row against its own built output at 390 and 1440 (content routes unless stated). A direction passes a row when its measured value sits inside the band. Re-run `scripts/revamp/feeling-profile.mjs` against the new site for rows 1 to 12 and 14; rows 13 and 15 are judged by eye.
+
+| # | Dimension | Source value | Allowed band for a new design |
+| --- | --- | --- | --- |
+| 1 | Light ground share of page height (by ground, per content route) | 1440: 49 to 82% (mean 67). 390: 44 to 87% (mean 77) | 45 to 88% per route, mean 60 to 80% |
+| 2 | Dark share of page height | 1440: 17 to 49%, mean 31. 390: 13 to 54%, mean 22 | 12 to 40% mean; every page ends on a dark band; dark bands are full-bleed photo or footer, not flat panels inside content |
+| 3 | Light ground lightness | L* 95.9, warm (a* 0, b* +2.1) | L* 90 to 98, b* +1 to +8 (warm off-white, not pure white, not cool) |
+| 4 | Dark ground and dark photo bands | Footer L* 9.3; photo bands L* 16 to 33 | Footer L* 5 to 20; dark photo bands mean L* 10 to 40; no mid-tone (L* 40 to 80) flat ground bands |
+| 5 | Card shape and radius | Rounded rectangles, radii 4, 8, 16 px; no pills | Rectangle or rounded rectangle; radius 0 to 12 px on cards, buttons and chips; no pill or circle containers |
+| 6 | Box-shadow and card borders | 0 shadows, 0 borders | 0 box-shadows on any element; borders only 1px hairlines |
+| 7 | Card area share of page (1440) | Home 22%, shop 41%, product 41%, article 30%, blog 25%, lookbook 45%, about 4%, contact 8% | 50% or less on any route; 30% or less on home, about, contact and blog |
+| 8 | Raster photo share of page area (1440) | 25 to 66% (mean 52) | 25 to 70% per content route, mean 40 to 62% |
+| 9 | Photographic share of image area; graphic content | 100% realistic photography; SVG only wordmark and UI icons | 100% realistic photography; zero illustration, 3D render, mockup or pattern imagery; SVG 10% or less of page area on pages over 2400 px tall |
+| 10 | Product shots (sample of the 9 products, main plus 6 gallery) | In-room 67%, studio 11%, detail and making 22%; at least 2 of 9 mains do not show the named product | In-room 55 to 75%, studio 5 to 20%, detail and making 15 to 30%; 100% of mains show the named product |
+| 11 | First screen density, 1440 x 900 (non-hero routes) | Image 11 to 61%, text 4 to 19%, empty ground 33 to 73% | Text 20% or less; empty ground 30% or more; image 10 to 65%; hero routes may be 100% image |
+| 12 | First screen density, 390 x 844 (non-hero routes) | Image 8 to 49%, text 7 to 38%, empty ground 36 to 58% | Text 40% or less; empty ground 30% or more; image 8 to 55% |
+| 13 | Heading weight and display role | H1 Inter 400 at 96/56 px, H2 300, labels 500; display face equals body face | H1 to H3 weight 300 to 400; 500 only for 16 px labels; weights 600 and above 5% or less of characters; H1 80 to 120 px desktop and 44 to 64 px phone; display to body size at least 6:1; display face may differ from body but must not be Inter by default |
+| 14 | Accent | One muted warm taupe, L* 66, chroma 7; background only on 3 controls; 0.2 to 0.7% of page area at 1440, max 2.6% at 390 | One accent, L* 55 to 75, chroma 12 or less; fill on buttons only (no text, borders or icons); area under 1% at 1440 and under 3% at 390; label text on it at least 4.5:1 (source fails at 2.35:1) |
+| 15 | Mood in three words | Quiet, warm, editorial | At least 2 of "quiet", "warm", "editorial" in the reviewer's own three words, and none of loud, glossy, playful, techy |
