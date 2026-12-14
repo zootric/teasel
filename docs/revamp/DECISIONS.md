@@ -80,3 +80,7 @@ The 12 direction images are committed as 1800 px JPEGs in `docs/revamp/direction
 ## D-014 Working name in mocks (2026-12-14)
 
 Direction boards use Teasel, the top-scoring name, as the working name in page mocks, and show all three shortlisted names as wordmarks in every direction. The name pick and the direction pick stay independent.
+
+## D-015 Name: Teasel (2026-12-14)
+
+The owner delegated the name choice. Teasel wins: top score (28 of 30), a real word with a craft story (the plant whose dried heads raised the nap on wool), six letters, an easy wordmark in every direction, and no furniture brand found using it. Kestin and Oskel are set aside. A formal trademark and domain check stays with the owner before the sold version ships.
