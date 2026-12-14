@@ -28,6 +28,8 @@ type MediaCardProps = {
   className?: string;
   sizes: string;
   priority?: boolean;
+  /** Preload the photograph (the page's first, likely LCP, image only). */
+  preload?: boolean;
   /** Optional extra: price in Fragment Mono at the right of the label (replaces "View"). */
   price?: string;
   /** Optional extra: a small muted line under the title, for example the collection. */
@@ -57,6 +59,7 @@ export function MediaCard({
   className = "",
   sizes,
   priority,
+  preload,
   price,
   meta,
   aspect,
@@ -72,7 +75,7 @@ export function MediaCard({
 
   const body = (
     <>
-      <MediaImage src={image} alt={hideCaption ? alt : alt === title ? "" : alt} sizes={sizes} priority={priority} />
+      <MediaImage src={image} alt={hideCaption ? alt : alt === title ? "" : alt} sizes={sizes} priority={priority} preload={preload} />
       {reveal && (
         <span
           aria-hidden="true"
@@ -120,7 +123,7 @@ export function MediaCard({
   }
   if (onClick) {
     return (
-      <button type="button" onClick={onClick} className={`${classes} w-full text-left`} aria-label={`Open ${title}`}>
+      <button type="button" onClick={onClick} className={`${classes} w-full text-left`} aria-haspopup="dialog">
         {body}
       </button>
     );

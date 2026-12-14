@@ -17,6 +17,7 @@ const fraunces = Fraunces({
   style: "normal",
   variable: "--font-fraunces",
   display: "swap",
+  preload: false,
   fallback: ["Iowan Old Style", "Georgia", "serif"],
 });
 const frauncesItalic = Fraunces({

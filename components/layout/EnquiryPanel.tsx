@@ -1,4 +1,4 @@
-import Link from "next/link";
+import { TextLink } from "@/components/ui/TextLink";
 import { contactEmail } from "@/data/site";
 
 /**
@@ -15,13 +15,9 @@ export function EnquiryPanel({ onClose }: { onClose: () => void }) {
         write to us directly.
       </p>
       <div className="mt-6 flex flex-col items-center gap-3">
-        <Link
-          href="/shop"
-          onClick={onClose}
-          className="type-label relative inline-flex items-center p-0.5 before:absolute before:-inset-3 before:content-['']"
-        >
+        <TextLink href="/shop" onClick={onClose}>
           Choose a piece
-        </Link>
+        </TextLink>
         <a
           href={`mailto:${contactEmail}`}
           className="type-small relative text-cream-muted underline underline-offset-4 before:absolute before:-inset-3 before:content-['']"

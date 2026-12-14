@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { hasImage } from "@/lib/images";
 import { BlurText } from "./BlurText";
 
 type SplitHeroProps = {
@@ -25,7 +26,7 @@ export function SplitHero({ image, alt, title, left, right, phoneTop, align = "c
 
   return (
     <section data-surface="dark" className="relative h-svh min-h-[640px] overflow-hidden bg-primary text-cream">
-      <Image src={image} alt={alt} fill priority sizes="100vw" className="object-cover" />
+      {hasImage(image) && <Image src={image} alt={alt} fill priority sizes="100vw" className="object-cover" />}
       <div aria-hidden="true" className="absolute inset-0 bg-primary" style={{ opacity: overlay }} />
       <div className="frame absolute inset-0 flex flex-col justify-between px-2.5 pb-10 pt-20 tablet:justify-end tablet:px-5">
         <div className={`tablet:hidden ${phoneTop === "left" ? "mt-[max(0px,calc(100svh-797px))]" : ""}`}>{top}</div>

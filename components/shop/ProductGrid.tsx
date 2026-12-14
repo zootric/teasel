@@ -35,7 +35,7 @@ export function ProductGrid({ products, priorityCount = 0 }: { products: Product
             showView
             className="h-[460px]"
             sizes="(min-width: 1200px) 25vw, (min-width: 810px) 33vw, (min-width: 640px) 50vw, 100vw"
-            priority={i < priorityCount}
+            preload={i < priorityCount}
           />
         </Reveal>
       ))}

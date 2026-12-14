@@ -65,7 +65,7 @@ export function LookbookGallery() {
                 title={entry.title}
                 showView
                 onClick={() => setActive(i)}
-                priority={i < 4}
+                preload={i === 0}
                 className="h-[460px]"
                 sizes="(min-width: 1200px) 25vw, (min-width: 810px) 33vw, (min-width: 640px) 50vw, 100vw"
               />

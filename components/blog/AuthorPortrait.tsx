@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { hasImage } from "@/lib/images";
 import { useState } from "react";
 
 type AuthorPortraitProps = {
@@ -25,7 +26,7 @@ export function AuthorPortrait({
   initialClassName = "text-[48px]",
   sizes = "120px",
 }: AuthorPortraitProps) {
-  const [failed, setFailed] = useState(false);
+  const [failed, setFailed] = useState(() => !hasImage(src));
   return (
     <div className={`relative shrink-0 overflow-hidden rounded-[1px] bg-sunken ${className}`}>
       {failed ? (

@@ -18,7 +18,7 @@ export default function ShopPage() {
         intro="Dining, living and entryway pieces in solid wood. Each one starts when you write to us."
       />
       <section aria-label="Pieces" className="frame page-margin pb-20 pt-[60px] tablet:pt-20">
-        <ProductGrid products={products} priorityCount={4} />
+        <ProductGrid products={products} priorityCount={1} />
       </section>
     </>
   );

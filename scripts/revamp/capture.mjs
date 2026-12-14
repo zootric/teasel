@@ -86,7 +86,7 @@ async function captureStates(browser, width) {
         await menu.click().catch(() => {});
         await page.waitForTimeout(300);
       }
-      const cart = page.getByRole("button", { name: /^cart$/i }).first();
+      const cart = page.getByRole("button", { name: /^(cart|enquire)$/i }).first();
       if (await cart.count()) {
         await cart.click();
         await page.waitForTimeout(500);
@@ -95,12 +95,12 @@ async function captureStates(browser, width) {
     }
     await page.goto(base + "/lookbook", { waitUntil: "networkidle" });
     await page.waitForTimeout(1200);
-    const chip = page.getByRole("button", { name: "Dining", exact: true });
+    const chip = page.getByRole("button", { name: /^(Dining|The table)$/ });
     if (await chip.count()) {
       await chip.click();
       await page.waitForTimeout(800);
       await shot(page, file("lookbook-filter"), false);
-      await page.getByRole("button", { name: "All", exact: true }).click();
+      await page.getByRole("button", { name: /^All/ }).first().click();
       await page.waitForTimeout(600);
     }
     const tile = page.locator("main ul li button").first();
@@ -111,10 +111,10 @@ async function captureStates(browser, width) {
       await page.keyboard.press("Escape");
     }
     await page.goto(base + "/contact", { waitUntil: "networkidle" });
-    const email = page.locator("input[type=email]").first();
+    const email = page.locator("footer input[type=email]").first();
     if (await email.count()) {
       await email.fill("not-an-email");
-      await page.getByRole("button", { name: /join/i }).first().click();
+      await page.locator("footer button[type=submit]").first().click();
       await page.waitForTimeout(600);
       await email.scrollIntoViewIfNeeded();
       await shot(page, file("newsletter-error"), false);

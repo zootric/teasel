@@ -15,15 +15,19 @@ type RevealProps = {
 /**
  * Fades an element up into place the first time half of it enters the viewport (900 ms, ease-quiet).
  * Elements taller than twice the viewport reveal at 10 percent so they can never stay hidden.
+ * Content already in the first viewport is never hidden, so it paints with the HTML and never waits for
+ * JavaScript (fast LCP). Only elements that start below the fold are hidden on mount and fade in on scroll.
  * Under reduced motion, and without JavaScript, the element is simply shown (globals.css and layout noscript).
  */
 export function Reveal({ children, as: Tag = "div", className = "", offset = 30, index = 0 }: RevealProps) {
   const ref = useRef<HTMLElement>(null);
-  const [shown, setShown] = useState(false);
+  const [shown, setShown] = useState<boolean | undefined>(undefined);
 
   useEffect(() => {
     const node = ref.current;
     if (!node) return;
+    if (node.getBoundingClientRect().top < window.innerHeight) return;
+    setShown(false);
     const threshold = node.offsetHeight > window.innerHeight * 2 ? 0.1 : 0.5;
     const observer = new IntersectionObserver(
       (entries) => {

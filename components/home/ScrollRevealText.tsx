@@ -7,7 +7,7 @@ type ScrollRevealTextProps = {
   className?: string;
 };
 
-const UNLIT = "color-mix(in srgb, var(--color-ink) 10%, transparent)";
+const UNLIT = "color-mix(in srgb, var(--color-ink) 18%, transparent)";
 
 /**
  * Statement copy whose words fill from 10 percent to full ink, one by one, as the block scrolls through the
@@ -56,9 +56,11 @@ export function ScrollRevealText({ text, className = "" }: ScrollRevealTextProps
 
   return (
     <p ref={ref} className={className}>
+      <span className="sr-only">{text}</span>
       {words.map((word, i) => (
         <span
           key={i}
+          aria-hidden="true"
           className="transition-colors ease-quiet"
           style={{
             color: still || i < lit ? "var(--color-ink)" : UNLIT,
