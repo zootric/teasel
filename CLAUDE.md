@@ -27,7 +27,7 @@
 5. Start Phase 2: name long list and shortlist, plus 3 directions with real ChatGPT images. Then **wait for the owner to pick a name and a direction.** That is the only approval gate.
 
 **Gotchas:**
-- **Branches:** `main` was created in Stage A. Vercel production still deploys from `claude/blissful-gauss-8ua28l` until the owner points it at `main`, and the GitHub default branch may still be that branch (DECISIONS.md, D-008).
+- **Branches:** `main` was created in Stage A. Repo is `zootric/teasel`, Vercel project `teasel` at teasel.vercel.app (D-019). Vercel production still deploys from `claude/blissful-gauss-8ua28l` until the owner points it at `main`, and the GitHub default branch may still be that branch (DECISIONS.md, D-008).
 - **Baseline:** `source-baseline` = the untouched copy at `52d7778`. It exists on the remote as a branch until Stage B makes it a tag. Run it beside the new site with a worktree (DECISIONS.md, D-002) for every side-by-side.
 - **Internal files:** `docs/revamp/` and `scripts/revamp/` name the source on purpose and must never ship in the sold version. The sold version needs a fresh repository or squashed history, and only with owner approval (D-004).
 - **Logo:** the source logo is **wordmark only.** The new logo must be wordmark only too, with the favicon built from its first letter (no invented icon).

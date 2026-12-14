@@ -102,3 +102,7 @@ Rust `#9A4A2B` fails the feeling profile (chroma 46, far too loud). The softer c
 5. Domain: teasel-studio.com in demo copy and email only. Nothing is bought.
 6. Listing target: a general template marketplace format until the owner names one; screenshots at 1440 by 900, 390 by 844 and a 1600 by 1200 cover.
 7. History: waits for the owner. No action until approved.
+
+## D-019 Repository and Vercel renamed to Teasel (2026-12-14)
+
+At the owner's request: the GitHub repository `zootric/Furniture` is now `zootric/teasel` (GitHub redirects the old URL), the Vercel project `furniture` is now `teasel` (same project ID), and `teasel.vercel.app` is attached to production and serves. The package name is `teasel`. Production still deploys from `claude/blissful-gauss-8ua28l`, so teasel.vercel.app shows the old source site until the owner approves the revamp and production moves to `main` (D-008).
