@@ -129,21 +129,21 @@ Status values: todo, generated, pass, reject (with the reason). File is the save
 | 46 | P-07-G1 | Product | 1024x1536 portrait | pass | masters/p5-P-07-G1.png |  |
 | 47 | P-07-G2 | Product | 1024x1536 portrait | pass | masters/p5-P-07-G2.png |  |
 | 48 | P-07-G3 | Product | 1024x1536 portrait | pass | masters/p5-P-07-G3.png |  |
-| 49 | P-07-G4 | Product | 1024x1536 portrait | | | |
-| 50 | P-07-G5 | Product | 1024x1536 portrait | | | |
-| 51 | P-07-G6 | Product | 1024x1536 portrait | | | |
+| 49 | P-07-G4 | Product | 1024x1536 portrait | pass | masters/p5-P-07-G4.png | end panel windows faint at this distance; accepted |
+| 50 | P-07-G5 | Product | 1024x1536 portrait | pass | masters/p5-P-07-G5.png |  |
+| 51 | P-07-G6 | Product | 1024x1536 portrait | pass | masters/p5-P-07-G6.png |  |
 | 52 | P-08-G1 | Product | 1024x1536 portrait | pass | masters/p5-P-08-G1.png |  |
 | 53 | P-08-G2 | Product | 1024x1536 portrait | pass | masters/p5-P-08-G2.png |  |
 | 54 | P-08-G3 | Product | 1024x1536 portrait | pass | masters/p5-P-08-G3.png |  |
-| 55 | P-08-G4 | Product | 1024x1536 portrait | | | |
-| 56 | P-08-G5 | Product | 1024x1536 portrait | | | |
-| 57 | P-08-G6 | Product | 1024x1536 portrait | | | |
+| 55 | P-08-G4 | Product | 1024x1536 portrait | pass | masters/p5-P-08-G4.png |  |
+| 56 | P-08-G5 | Product | 1024x1536 portrait | pass | masters/p5-P-08-G5.png |  |
+| 57 | P-08-G6 | Product | 1024x1536 portrait | pass | masters/p5-P-08-G6.png |  |
 | 58 | P-09-G1 | Product | 1024x1536 portrait | pass | masters/p5-P-09-G1.png |  |
 | 59 | P-09-G2 | Product | 1024x1536 portrait | pass | masters/p5-P-09-G2.png |  |
 | 60 | P-09-G3 | Product | 1024x1536 portrait | pass | masters/p5-P-09-G3.png |  |
-| 61 | P-09-G4 | Product | 1024x1536 portrait | | | |
-| 62 | P-09-G5 | Product | 1024x1536 portrait | | | |
-| 63 | P-09-G6 | Product | 1024x1536 portrait | | | |
+| 61 | P-09-G4 | Product | 1024x1536 portrait | pass | masters/p5-P-09-G4.png |  |
+| 62 | P-09-G5 | Product | 1024x1536 portrait | pass | masters/p5-P-09-G5.png |  |
+| 63 | P-09-G6 | Product | 1024x1536 portrait | pass | masters/p5-P-09-G6.png |  |
 | 64 | H-01 | Home | 1536x1024 landscape | | | |
 | 65 | H-02 | Home | 1024x1536 portrait | | | |
 | 66 | H-03 | Home | 1024x1536 portrait | | | |
