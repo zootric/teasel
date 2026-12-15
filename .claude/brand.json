@@ -1,24 +1,7 @@
 {
-  "status": "Teasel in Umber picked 2026-12-14; identity files arrive in Phase 4",
+  "status": "Teasel in Umber, live",
   "logoStructure": "wordmark-only",
   "faviconRule": "first letter of the new wordmark, set exactly as in the wordmark (no separate icon)",
-  "current": {
-    "name": "ARLOW",
-    "category": "made-to-order furniture and objects",
-    "fonts": {
-      "logo": "Bebas Neue",
-      "display": "Inter",
-      "body": "Inter",
-      "label": "Inter Tight",
-      "statement": "Helvetica Neue / Arial (platform)"
-    },
-    "colors": {
-      "paper": "#F5F3EF",
-      "ink": "#1A1A1A",
-      "accent": "#A89F94",
-      "surface": "#FFFFFF"
-    }
-  },
   "new": {
     "name": "Teasel",
     "tagline": "Made slowly, kept for good.",

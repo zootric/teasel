@@ -31,11 +31,11 @@ const routes = String(
     [
       "/",
       "/shop",
-      "/shop/oren-mirror",
+      "/shop/fallow-table",
       "/about",
       "/lookbook",
       "/blog",
-      "/blog/on-quiet-forms",
+      "/blog/joints-you-can-see",
       "/contact",
       "/does-not-exist",
     ].join(","),
