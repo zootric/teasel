@@ -168,7 +168,7 @@
   --motion-glyph-stagger: 28ms;
   --motion-glyph-blur: 10px;
   --motion-glyph-rise: 10px;
-  --motion-reveal-duration: 600ms; /* fade-up reveal (source) */
+  --motion-reveal-duration: 900ms; /* fade-up reveal, slowed from the source 600 ms in the motion layer */
   --motion-row-stagger: 80ms; /* optional offset per column inside one grid row, capped at 240 ms */
   --motion-reveal-scale: 1; /* multiplies the component's rise (source 30 px) */
   --motion-wordfill-duration: 300ms;
@@ -1163,4 +1163,150 @@ a.note-row p > span > .type-body {
 .product-details h2 {
   font-size: 13px;
   color: var(--color-muted);
+}
+
+/* ==========================================================================
+   motion layer (2026-12-15)
+   Smooth scroll, session intro, page entrance, image reveal, hover refinements.
+   One easing family (--ease-quiet), opacity and transform only, nothing that shifts layout.
+   Reduced motion removes every one of these.
+   ========================================================================== */
+
+/* Lenis (smooth scroll). Never put height:100% on html: the wheel would stop short of the page end. */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: clip;
+}
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}
+
+/* Session intro: lamplight wordmark on walnut. Shown only while html carries .intro (set before paint). */
+.intro-overlay {
+  display: none;
+}
+html.intro .intro-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  place-items: center;
+  background-color: var(--color-walnut);
+  pointer-events: none;
+  animation: intro-lift 600ms var(--ease-quiet) 560ms both;
+}
+html.intro .intro-word {
+  animation: intro-word 520ms var(--ease-quiet) 60ms both;
+}
+/* The header wordmark reveal waits for the overlay to lift. */
+html.intro[data-logo-reveal] .logo-glyph {
+  animation-delay: calc(900ms + var(--i, 0) * var(--motion-logo-stagger));
+}
+@keyframes intro-word {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes intro-lift {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-100%);
+  }
+}
+
+/* Page entrance: set by PageEnter on client navigations only. Backwards fill, so no transform lingers afterwards. */
+[data-enter] {
+  animation: page-enter 500ms var(--ease-quiet) backwards;
+}
+@keyframes page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+/* Photographs: reveal below the fold (scale 1.04 to 1 with a fade, 1.2 s), plus the card zoom on hover. */
+.media-img {
+  transition:
+    opacity 1200ms var(--ease-quiet),
+    scale 1200ms var(--ease-quiet),
+    transform 700ms var(--ease-quiet);
+}
+.media-img[data-shown="false"] {
+  opacity: 0;
+  scale: 1.04;
+}
+@media (hover: hover) and (pointer: fine) {
+  .media-zoom:hover .media-img {
+    transform: scale(1.03);
+  }
+}
+.media-zoom:focus-visible .media-img {
+  transform: scale(1.03);
+}
+
+/* Header navigation: the underline draws from the left, the label deepens (500 ms). */
+.nav-link-label::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform var(--motion-nav-roll-duration) var(--ease-quiet);
+}
+.nav-link-deep {
+  opacity: 0;
+  transition: opacity var(--motion-nav-roll-duration) var(--ease-quiet);
+}
+.nav-link[aria-current="page"] .nav-link-label::after,
+.nav-link:focus-visible .nav-link-label::after {
+  transform: scaleX(1);
+}
+.nav-link:focus-visible .nav-link-deep {
+  opacity: 1;
+}
+@media (hover: hover) and (pointer: fine) {
+  .nav-link:hover .nav-link-label::after {
+    transform: scaleX(1);
+  }
+  .nav-link:hover .nav-link-deep {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .intro-overlay,
+  html.intro .intro-overlay {
+    display: none;
+  }
+  [data-enter] {
+    animation: none;
+  }
+  .media-img[data-shown] {
+    opacity: 1 !important;
+    scale: none !important;
+  }
+  .media-zoom .media-img {
+    transform: none !important;
+  }
 }

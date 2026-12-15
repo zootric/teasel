@@ -130,7 +130,7 @@ export const products: Product[] = [
       "Natural matt hardwax oil",
       "Wall-fixing kit included",
     ],
-    leadTime: "Made to order in 6 to 8 weeks. It arrives flat packed and goes together by hand, with every wedge tapped home.",
+    leadTime: "Made to order in 6 to 8 weeks. The tenons are locked with walnut wedges, so the shelf comes apart when you move.",
     leadTimeHighlight: "6 to 8 weeks",
     care: "Dust with a dry cloth. Spread weight evenly across each shelf and use the wall fixing supplied. When you move, tap the wedges out, carry the parts flat, and re-oil the ash once a year.",
     alt: "A tall open ash shelf with four shelves, each tenon end crossed by a dark wedge",

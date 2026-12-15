@@ -1,7 +1,10 @@
 import { CollectionSection } from "@/components/home/CollectionSection";
 import { MaterialsSection } from "@/components/home/MaterialsSection";
+import { NotesSection } from "@/components/home/NotesSection";
+import { ProcessSection } from "@/components/home/ProcessSection";
 import { RoomsBand } from "@/components/home/RoomsBand";
 import { StatementSection } from "@/components/home/StatementSection";
+import { VisitSection } from "@/components/home/VisitSection";
 import { JsonLd, organizationJsonLd } from "@/components/seo/JsonLd";
 import { SplitHero } from "@/components/ui/SplitHero";
 import { TextLink } from "@/components/ui/TextLink";
@@ -40,6 +43,9 @@ export default function HomePage() {
       <StatementSection />
       <MaterialsSection />
       <RoomsBand />
+      <ProcessSection />
+      <NotesSection />
+      <VisitSection />
     </>
   );
 }

@@ -167,7 +167,7 @@ Status values: todo, generated, pass, reject (with the reason). File is the save
 | 84 | J-02-I1 | Journal | 1536x1024 landscape | pass | masters/p5-J-02-I1.png |  |
 | 85 | J-02-I2 | Journal | 1024x1536 portrait | pass | masters/p5-J-02-I2.png |  |
 | 86 | J-03-T | Journal | 1536x1024 landscape | pass | masters/p5-J-03-T.png | sent in a fresh chat with both full specs |
-| 87 | J-03-I1 | Journal | 1536x1024 landscape | | | |
+| 87 | J-03-I1 | Journal | 1536x1024 landscape | pass | masters/p5-J-03-I1.png |  |
 | 88 | J-03-I2 | Journal | 1024x1536 portrait | | | |
 | 89 | J-04-T | Journal | 1536x1024 landscape | pass | masters/p5-J-04-T.png |  |
 | 90 | J-04-I1 | Journal | 1536x1024 landscape | pass | masters/p5-J-04-I1.png |  |

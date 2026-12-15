@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useState } from "react";
+import { useImageReveal } from "@/components/motion/useImageReveal";
 import { hasImage } from "@/lib/images";
 
 type MediaImageProps = {
@@ -14,13 +15,16 @@ type MediaImageProps = {
   /** Decorative backgrounds: if the file fails, show nothing instead of the unavailable note. */
   quiet?: boolean;
   className?: string;
+  /** Turn off the below-the-fold reveal (scale 1.04 to 1 with a fade, 1.2 s). On by default; never applies to priority or preload images. */
+  reveal?: boolean;
 };
 
 /**
  * The photograph inside a mat. It fills its frame, and if the file fails to load it shows a flat sunken
  * block with the words "Photograph unavailable" (COPY.md 2.11) instead of a broken image.
  */
-export function MediaImage({ src, alt, sizes, priority, preload, quiet, className = "object-cover" }: MediaImageProps) {
+export function MediaImage({ src, alt, sizes, priority, preload, quiet, className = "object-cover", reveal = true }: MediaImageProps) {
+  const { ref, shown } = useImageReveal(reveal && !priority && !preload);
   const [failed, setFailed] = useState(() => !hasImage(src));
   if (failed && quiet) return null;
   if (failed) {
@@ -34,13 +38,15 @@ export function MediaImage({ src, alt, sizes, priority, preload, quiet, classNam
     <Image
       src={src}
       alt={alt}
+      ref={ref}
       fill
       sizes={sizes}
       preload={preload}
       loading={priority && !preload ? "eager" : undefined}
       fetchPriority={priority ? "high" : undefined}
       onError={() => setFailed(true)}
-      className={className}
+      data-shown={shown}
+      className={`media-img ${className}`}
     />
   );
 }

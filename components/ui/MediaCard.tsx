@@ -112,7 +112,7 @@ export function MediaCard({
     </>
   );
 
-  const classes = `group relative block overflow-hidden rounded-lg bg-raised ${aspect ? ASPECT_CLASS[aspect] : ""} ${className}`;
+  const classes = `group media-zoom relative block overflow-hidden rounded-lg bg-raised ${aspect ? ASPECT_CLASS[aspect] : ""} ${className}`;
 
   if (href) {
     return (

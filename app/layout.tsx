@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Fragment_Mono, Fraunces, Hanken_Grotesk } from "next/font/google";
 import { ConnectionStatus } from "@/components/layout/ConnectionStatus";
+import { Intro } from "@/components/motion/Intro";
 import { defaultDescription, defaultTitle, ogImage, siteName, siteUrl } from "@/lib/site";
 import "./globals.css";
 
@@ -94,6 +95,12 @@ export const viewport: Viewport = {
  */
 const logoRevealScript = `(function(){try{if(location.pathname==="/"&&!matchMedia("(prefers-reduced-motion: reduce)").matches&&!sessionStorage.getItem("teasel-logo")){sessionStorage.setItem("teasel-logo","1");document.documentElement.setAttribute("data-logo-reveal","run")}}catch(e){}})();`;
 
+/**
+ * Runs before first paint. Once per session, and never under reduced motion, it puts class "intro" on html,
+ * which shows the intro overlay (components/motion/Intro.tsx). Repeat visits and reloads set nothing.
+ */
+const introScript = `(function(){try{if(!matchMedia("(prefers-reduced-motion: reduce)").matches&&!sessionStorage.getItem("teasel-intro")){sessionStorage.setItem("teasel-intro","1");document.documentElement.classList.add("intro")}}catch(e){}})();`;
+
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html
@@ -103,12 +110,14 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: logoRevealScript }} />
+        <script dangerouslySetInnerHTML={{ __html: introScript }} />
       </head>
       <body>
         <noscript>
           <style>{`.blur-text-char,.reveal{opacity:1!important;animation:none!important;transform:none!important}`}</style>
         </noscript>
         {children}
+        <Intro />
         <ConnectionStatus />
       </body>
     </html>
