@@ -168,7 +168,7 @@ Status values: todo, generated, pass, reject (with the reason). File is the save
 | 85 | J-02-I2 | Journal | 1024x1536 portrait | pass | masters/p5-J-02-I2.png |  |
 | 86 | J-03-T | Journal | 1536x1024 landscape | pass | masters/p5-J-03-T.png | sent in a fresh chat with both full specs |
 | 87 | J-03-I1 | Journal | 1536x1024 landscape | pass | masters/p5-J-03-I1.png |  |
-| 88 | J-03-I2 | Journal | 1024x1536 portrait | | | |
+| 88 | J-03-I2 | Journal | 1024x1536 portrait | pass | masters/p5-J-03-I2.png |  |
 | 89 | J-04-T | Journal | 1536x1024 landscape | pass | masters/p5-J-04-T.png |  |
 | 90 | J-04-I1 | Journal | 1536x1024 landscape | pass | masters/p5-J-04-I1.png |  |
 | 91 | J-04-I2 | Journal | 1024x1536 portrait | pass | masters/p5-J-04-I2.png |  |
@@ -185,14 +185,14 @@ Status values: todo, generated, pass, reject (with the reason). File is the save
 | 102 | J-08-I1 | Journal | 1536x1024 landscape | pass | masters/p5-J-08-I1.png |  |
 | 103 | J-08-I2 | Journal | 1024x1536 portrait | pass | masters/p5-J-08-I2.png |  |
 | 104 | T-01 | Authors | 1024x1024 square | pass | masters/p5-T-01.png |  |
-| 105 | T-02 | Authors | 1024x1024 square | | | |
-| 106 | T-03 | Authors | 1024x1024 square | | | |
+| 105 | T-02 | Authors | 1024x1024 square | pass | masters/p5-T-02.png |  |
+| 106 | T-03 | Authors | 1024x1024 square | pass | masters/p5-T-03.png |  |
 | 107 | A-01 | About | 1536x1024 landscape | pass | masters/p5-A-01.png |  |
 | 108 | A-02 | About | 1536x1024 landscape | pass | masters/p5-A-02.png |  |
 | 109 | A-03 | About | 1536x1024 landscape | pass | masters/p5-A-03.png |  |
 | 110 | C-01 | Contact | 1536x1024 landscape | pass | masters/p5-C-01.png |  |
 | 111 | E-01 | 404 | 1536x1024 landscape | pass | masters/p5-E-01.png |  |
-| 112 | F-01 | Footer | 1536x1024 landscape | | | |
+| 112 | F-01 | Footer | 1536x1024 landscape | pass | masters/p5-F-01.png |  |
 | 113 | S-01 | Social | 1536x1024 landscape | pass | masters/p5-S-01.png | photo only; real wordmark set locally on the floor, exported as images/brand/og.jpg 1200x630 |
 
 ## 7. Slot prompts
