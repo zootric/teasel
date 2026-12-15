@@ -15,10 +15,10 @@ export const defaultTitle = "Teasel · Solid wood furniture, made slowly";
 export const defaultDescription =
   "Teasel is a small workshop making solid wood furniture to order in white oak, ash and walnut. Joined by hand, finished in hardwax oil, made to be kept.";
 export const ogImage = {
-  url: "/images/brand/og.png",
+  url: "/images/brand/og.jpg",
   width: 1200,
   height: 630,
-  alt: "A white oak table in low evening light, with the word teasel beneath",
+  alt: "A white oak table in low evening light, with the teasel wordmark on the floor",
 };
 
 export const studio = {

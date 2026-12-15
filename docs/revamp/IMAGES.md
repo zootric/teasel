@@ -144,7 +144,7 @@ Status values: todo, generated, pass, reject (with the reason). File is the save
 | 61 | P-09-G4 | Product | 1024x1536 portrait | pass | masters/p5-P-09-G4.png |  |
 | 62 | P-09-G5 | Product | 1024x1536 portrait | pass | masters/p5-P-09-G5.png |  |
 | 63 | P-09-G6 | Product | 1024x1536 portrait | pass | masters/p5-P-09-G6.png |  |
-| 64 | H-01 | Home | 1536x1024 landscape | pass | masters/p5-H-01-v3.png | third take: left 35 percent clean shade for copy; takes 1 and 2 in masters/alt (chair in copy zone) |
+| 64 | H-01 | Home | 1536x1024 landscape | pass | masters/p5-H-01-v4.png | fourth take (v4): table in the centre third, both side thirds clear for the two hero copy blocks; v3 in masters/alt |
 | 65 | H-02 | Home | 1024x1536 portrait | pass | masters/p5-H-02.png |  |
 | 66 | H-03 | Home | 1024x1536 portrait | pass | masters/p5-H-03.png |  |
 | 67 | H-04 | Home | 1024x1536 portrait | pass | masters/p5-H-04.png | second take; take 1 had a glassy loop artifact (masters/alt) |
@@ -165,35 +165,35 @@ Status values: todo, generated, pass, reject (with the reason). File is the save
 | 82 | J-01-I2 | Journal | 1024x1536 portrait | pass | masters/p5-J-01-I2.png |  |
 | 83 | J-02-T | Journal | 1536x1024 landscape | pass | masters/p5-J-02-T.png |  |
 | 84 | J-02-I1 | Journal | 1536x1024 landscape | pass | masters/p5-J-02-I1.png |  |
-| 85 | J-02-I2 | Journal | 1024x1536 portrait | | | |
-| 86 | J-03-T | Journal | 1536x1024 landscape | | | |
+| 85 | J-02-I2 | Journal | 1024x1536 portrait | pass | masters/p5-J-02-I2.png |  |
+| 86 | J-03-T | Journal | 1536x1024 landscape | pass | masters/p5-J-03-T.png | sent in a fresh chat with both full specs |
 | 87 | J-03-I1 | Journal | 1536x1024 landscape | | | |
 | 88 | J-03-I2 | Journal | 1024x1536 portrait | | | |
-| 89 | J-04-T | Journal | 1536x1024 landscape | | | |
-| 90 | J-04-I1 | Journal | 1536x1024 landscape | | | |
-| 91 | J-04-I2 | Journal | 1024x1536 portrait | | | |
-| 92 | J-05-T | Journal | 1536x1024 landscape | | | |
-| 93 | J-05-I1 | Journal | 1536x1024 landscape | | | |
-| 94 | J-05-I2 | Journal | 1024x1536 portrait | | | |
+| 89 | J-04-T | Journal | 1536x1024 landscape | pass | masters/p5-J-04-T.png |  |
+| 90 | J-04-I1 | Journal | 1536x1024 landscape | pass | masters/p5-J-04-I1.png |  |
+| 91 | J-04-I2 | Journal | 1024x1536 portrait | pass | masters/p5-J-04-I2.png |  |
+| 92 | J-05-T | Journal | 1536x1024 landscape | pass | masters/p5-J-05-T.png |  |
+| 93 | J-05-I1 | Journal | 1536x1024 landscape | pass | masters/p5-J-05-I1.png |  |
+| 94 | J-05-I2 | Journal | 1024x1536 portrait | pass | masters/p5-J-05-I2.png |  |
 | 95 | J-06-T | Journal | 1536x1024 landscape | pass | masters/p5-J-06-T.png |  |
-| 96 | J-06-I1 | Journal | 1536x1024 landscape | | | |
+| 96 | J-06-I1 | Journal | 1536x1024 landscape | pass | masters/p5-J-06-I1.png | Bramble chat; full Hollin and Moor specs |
 | 97 | J-06-I2 | Journal | 1024x1536 portrait | pass | masters/p5-J-06-I2.png |  |
-| 98 | J-07-T | Journal | 1536x1024 landscape | | | |
-| 99 | J-07-I1 | Journal | 1536x1024 landscape | | | |
-| 100 | J-07-I2 | Journal | 1024x1536 portrait | | | |
-| 101 | J-08-T | Journal | 1536x1024 landscape | | | |
-| 102 | J-08-I1 | Journal | 1536x1024 landscape | | | |
-| 103 | J-08-I2 | Journal | 1024x1536 portrait | | | |
-| 104 | T-01 | Authors | 1024x1024 square | | | |
+| 98 | J-07-T | Journal | 1536x1024 landscape | pass | masters/p5-J-07-T.png |  |
+| 99 | J-07-I1 | Journal | 1536x1024 landscape | pass | masters/p5-J-07-I1.png |  |
+| 100 | J-07-I2 | Journal | 1024x1536 portrait | pass | masters/p5-J-07-I2.png |  |
+| 101 | J-08-T | Journal | 1536x1024 landscape | pass | masters/p5-J-08-T.png |  |
+| 102 | J-08-I1 | Journal | 1536x1024 landscape | pass | masters/p5-J-08-I1.png |  |
+| 103 | J-08-I2 | Journal | 1024x1536 portrait | pass | masters/p5-J-08-I2.png |  |
+| 104 | T-01 | Authors | 1024x1024 square | pass | masters/p5-T-01.png |  |
 | 105 | T-02 | Authors | 1024x1024 square | | | |
 | 106 | T-03 | Authors | 1024x1024 square | | | |
-| 107 | A-01 | About | 1536x1024 landscape | | | |
-| 108 | A-02 | About | 1536x1024 landscape | | | |
-| 109 | A-03 | About | 1536x1024 landscape | | | |
-| 110 | C-01 | Contact | 1536x1024 landscape | | | |
-| 111 | E-01 | 404 | 1536x1024 landscape | | | |
+| 107 | A-01 | About | 1536x1024 landscape | pass | masters/p5-A-01.png |  |
+| 108 | A-02 | About | 1536x1024 landscape | pass | masters/p5-A-02.png |  |
+| 109 | A-03 | About | 1536x1024 landscape | pass | masters/p5-A-03.png |  |
+| 110 | C-01 | Contact | 1536x1024 landscape | pass | masters/p5-C-01.png |  |
+| 111 | E-01 | 404 | 1536x1024 landscape | pass | masters/p5-E-01.png |  |
 | 112 | F-01 | Footer | 1536x1024 landscape | | | |
-| 113 | S-01 | Social | 1536x1024 landscape | | | |
+| 113 | S-01 | Social | 1536x1024 landscape | pass | masters/p5-S-01.png | photo only; real wordmark set locally on the floor, exported as images/brand/og.jpg 1200x630 |
 
 ## 7. Slot prompts
 
