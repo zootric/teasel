@@ -12,10 +12,9 @@ export function CollectionSection({ pieces }: { pieces: Product[] }) {
       <BlurText id="collection-heading" text="Common Ground" className="type-section mt-14 text-muted" />
       <div className="mt-5 flex flex-col gap-5 desktop:flex-row desktop:items-start desktop:justify-between">
         <Reveal className="type-body max-w-[367px] text-muted">
-          <p>Nine pieces for the table, the soft corner and the door.</p>
           <p>
-            Each is cut, joined and oiled only after you order it. Nothing is made on a guess and nothing waits in a
-            warehouse.
+            Nine pieces, from a $110 board to a $3,400 table. Each is made only after you order it, so nothing sits in
+            stock.
           </p>
         </Reveal>
         <Reveal offset={15} className="flex self-start">

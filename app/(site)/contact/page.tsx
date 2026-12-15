@@ -8,7 +8,7 @@ import { contactEmail, pageImages, studio } from "@/data/site";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Write to Teasel about a piece, a custom size or a visit to the workshop in Linton Falls. Every message is read by one of the three of us, and answered by hand.",
+    "Write to Teasel about a piece, a custom size or a visit to the workshop in Linton Falls. We reply within three working days.",
   alternates: { canonical: "/contact" },
 };
 
@@ -25,7 +25,7 @@ export default function ContactPage() {
         left={
           <div className="w-[258px]">
             <p className="type-body text-cream-muted">
-              Teasel is a small workshop in Linton Falls. Write about a piece, a custom size, or a room that needs one.
+              Write to us about a piece or a custom size. The workshop is in Linton Falls.
             </p>
             <TextLink href={`mailto:${contactEmail}`} className="mt-5 text-cream">
               {contactEmail}
@@ -34,7 +34,7 @@ export default function ContactPage() {
         }
         right={
           <p className="type-body w-[275px] text-cream-muted tablet:text-justify">
-            Every message is read and answered by one of us, in a few days.
+            We reply within three working days.
           </p>
         }
       />

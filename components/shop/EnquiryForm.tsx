@@ -54,10 +54,9 @@ function Shell({ product, children }: { product: Pick<Product, "name">; children
       <hr className="rule" />
       <div className="mt-10 grid grid-cols-1 gap-8 tablet:mt-14 desktop:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] desktop:gap-5">
         <div>
-          <BlurText id="enquire-heading" text="Enquire about this piece" className="type-section text-muted" />
+          <BlurText id="enquire-heading" text="Enquire" className="type-section text-muted" />
           <p className="type-body mt-5 max-w-[367px] text-muted">
-            Tell us where the {product.name} is going and when you would like it. We will write back with a firm price,
-            timing and any options.
+            Tell us where the {product.name} is going and when you need it. We reply with a firm price.
           </p>
         </div>
         <div className="@container">{children}</div>
@@ -235,7 +234,7 @@ export function EnquiryForm({ product, delivery }: EnquiryFormProps) {
           </p>
         )}
         <p className="type-small mt-3 text-muted">
-          Every enquiry is read by one of us. Expect a reply in about three working days.
+          We reply within three working days.
         </p>
         <p className="type-small mt-1 text-muted">We use your details only to answer this enquiry.</p>
         <p className="type-small mt-3">

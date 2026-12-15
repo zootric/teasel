@@ -11,7 +11,7 @@ export function PageHeading({ title, intro, className = "" }: PageHeadingProps) 
   return (
     <div className={`frame px-5 pt-[var(--page-top)] ${className}`}>
       <BlurText as="h1" text={title} className="type-display" />
-      {intro && <p className="type-body mt-3 text-muted">{intro}</p>}
+      {intro && <p className="page-intro type-body mt-3 text-muted">{intro}</p>}
       <hr className="rule mt-5 tablet:mt-10" />
     </div>
   );

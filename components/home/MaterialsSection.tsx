@@ -10,8 +10,8 @@ export function MaterialsSection() {
       <hr className="rule" />
       <BlurText id="materials-heading" text="Materials" className="type-section mt-14 text-muted" />
       <p className="type-body mt-5 max-w-[494px] text-muted">
-        We build with white oak, ash and walnut, honed limestone, bronze, linen and wool. Each is chosen for how it ages.
-        Grain stays visible. Finishes stay matte. We do not polish away character. We let it show.
+        Walnut, ash and honed limestone, with white oak for the tables and benches. Every wood is oiled, never
+        lacquered, so a mark mends in one spot.
       </p>
       <ul className="mt-8 grid grid-cols-1 gap-5 tablet:grid-cols-3 tablet:gap-2.5 desktop:gap-5">
         {materials.map((material) => (

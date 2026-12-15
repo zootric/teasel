@@ -23,8 +23,7 @@ export default function HomePage() {
         left={
           <div className="w-[270px]">
             <p className="type-body text-cream-muted">
-              Each piece is joined by hand in a small workshop, made only when you order it, and oiled so it deepens with
-              use.
+              Solid wood furniture, made to order in a small workshop in Linton Falls.
             </p>
             <TextLink href="/shop" className="mt-3">
               See the collection
@@ -33,8 +32,7 @@ export default function HomePage() {
         }
         right={
           <p className="type-body w-[285px] text-cream-muted tablet:text-justify">
-            Furniture in white oak, ash and walnut. Built for a table, a corner or a doorway you already have, and
-            meant to settle into the room, not compete with it.
+            Nine pieces in white oak, ash and walnut, finished in hardwax oil. The dining table takes 8 to 10 weeks.
           </p>
         }
       />

@@ -26,7 +26,7 @@ export const studio = {
   name: "Teasel Studio",
   address: "The Old Creamery, 12 Tanner's Row, Linton Falls, Ontario",
   hours:
-    "Visits by appointment, Thursday to Saturday, 10 am to 4 pm. Sunday to Wednesday the workshop is closed to visitors, because that is when the cutting happens.",
+    "By appointment, Thursday to Saturday, 10 am to 4 pm.",
   email: contactEmail,
   phone: null as string | null,
   footerLine: "© 2026 Teasel Studio, Linton Falls",
@@ -36,8 +36,7 @@ export const materials = [
   {
     name: "Walnut",
     lines: [
-      "Deep brown with fine, straight grain.",
-      "Cut for boards, stools and pegs.",
+      "Deep brown walnut for boards, stools and pegs.",
     ],
     image: "/images/home/material-walnut.webp",
     alt: "A walnut board, end grain and face grain, under raking light",
@@ -45,8 +44,7 @@ export const materials = [
   {
     name: "Ash",
     lines: [
-      "Pale straw colour, open cathedral grain.",
-      "Light in the hand, strong in a joint.",
+      "Pale ash for chair frames, shelves and table bases.",
     ],
     image: "/images/home/material-ash.webp",
     alt: "An ash board with open cathedral grain and a thin line of darker late wood",
@@ -54,8 +52,7 @@ export const materials = [
   {
     name: "Limestone",
     lines: [
-      "Honed Jura limestone, warm pale grey.",
-      "Each top carries its own fossil flecks.",
+      "Honed Jura limestone for the Bramble Table top.",
     ],
     image: "/images/home/material-limestone.webp",
     alt: "A honed limestone slab with fine dark fossil flecks, matte, beside an oak edge",
@@ -92,7 +89,7 @@ export const pageImages = {
     alt: "An oak bench and a linen cushion beneath a window in low evening light",
   },
   og: {
-    src: "/images/brand/og.png",
+    src: "/images/brand/og.jpg",
     alt: "A white oak table in low evening light, with the word teasel beneath",
   },
 };

@@ -39,10 +39,9 @@ export function SiteFooter() {
           {/* Phone: newsletter sits right-aligned above the copyright. Tablet: side by side. Desktop: a column. */}
           <div className="flex w-full flex-col tablet:flex-row tablet:items-end tablet:justify-between desktop:max-w-[373px] desktop:flex-col desktop:items-stretch desktop:justify-start">
             <div className="ml-auto w-full max-w-[373px] tablet:ml-0">
-              <h2 className="type-subsection text-surface">A letter from the bench</h2>
+              <h2 className="type-subsection text-surface">The Teasel letter</h2>
               <p className="mt-5 text-[16px] leading-[1.2] text-cream-muted">
-                A short letter when a new piece leaves the bench, and now and then a note on how we make it. A few a
-                year.
+                A short letter when a new piece is ready, a few times a year.
               </p>
               <NewsletterForm />
             </div>

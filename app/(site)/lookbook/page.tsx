@@ -5,7 +5,7 @@ import { PageHeading } from "@/components/ui/PageHeading";
 export const metadata: Metadata = {
   title: "Lookbook",
   description:
-    "Nine Common Ground pieces in the rooms they are made for, from the long table to the front door, and the workshop bench where each one begins. Ten photographs.",
+    "Ten photographs of the nine Common Ground pieces in the rooms they are made for, and of the workshop bench where each one begins.",
   alternates: { canonical: "/lookbook" },
 };
 

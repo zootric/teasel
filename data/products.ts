@@ -17,8 +17,8 @@ export const products: Product[] = [
     price: "$3,400",
     collection: "No. 1 · Gathering",
     description: [
-      "A table for the long Sunday meal and the empty Tuesday alike. The Fallow Table seats eight without crowding anyone, and its top looks thin from across the room, so it never takes over the space around it.",
-      "One stretcher runs straight through both trestle ends and is locked with a dark walnut wedge: a joint you can see and a joint that holds. Nothing sits under the top to catch a knee, so there is always room for one more chair.",
+      "A dining table in solid white oak, 220 cm long with a 4 cm top. It seats six to eight, and nothing sits under the top to catch a knee.",
+      "One stretcher runs through both trestle ends and is locked with a walnut wedge. Tap the wedges out and the table comes apart for moving.",
     ],
     dimensions: [
       { label: "Length", value: "220 cm (also 180 cm)" },
@@ -51,8 +51,8 @@ export const products: Product[] = [
     collection: "No. 1 · Gathering",
     priceNote: "Per chair. Sets of four on request.",
     description: [
-      "A dining chair you stop noticing, in the best way. The Tansy Chair is light enough to pull out with one finger, and the seat is shaped with a shallow dish so you can stay at the table long after the plates are cleared.",
-      "The wide back rail passes through each rear leg and ends in a small walnut plug that marks the joint. Sold singly or in sets of four, with an optional moss wool pad for the seat if you like a softer place to sit.",
+      "An ash dining chair that weighs 4.8 kg, light enough to pull out with one finger. The seat is shaped with a shallow dish.",
+      "The wide back rail passes through each rear leg and ends in a small walnut plug. Sold singly or in sets of four, with an optional moss wool seat pad.",
     ],
     dimensions: [
       { label: "Height", value: "80 cm" },
@@ -83,8 +83,8 @@ export const products: Product[] = [
     price: "$110",
     collection: "No. 1 · Gathering",
     description: [
-      "Bread, cheese, a handful of figs. The Wren Board is long and slim, so it runs down the middle of a table without crowding it, and the grain follows its full length for a surface that stays flat and easy to wipe.",
-      "The handle narrows to a hole threaded with a loop of oatmeal linen cord, so the board can hang on a peg in the kitchen. Each one is cut from a single plank of walnut, so no two boards carry the same grain.",
+      "A long, slim serving board, 46 cm by 20 cm and 2.2 cm thick. The grain runs its full length, so the surface stays flat and wipes clean.",
+      "The handle narrows to a hole threaded with oatmeal linen cord, so the board can hang on a peg. Each board is cut from a single walnut plank and has its own grain.",
     ],
     dimensions: [
       { label: "Length", value: "46 cm" },
@@ -113,8 +113,8 @@ export const products: Product[] = [
     price: "$1,480",
     collection: "No. 2 · Resting",
     description: [
-      "Shelving you can take apart and carry to the next home. The Hollin Shelf is built with no screws or glue in its joints, only tenons and walnut wedges, so it comes down flat and goes back up when you need it.",
-      "It stands open on every side, so light passes through and the room stays calm and easy to cross. Use the lower shelves for books and keep the top one for the handful of things you want to see every single day.",
+      "An ash shelf, 150 cm high and 100 cm wide, held by tenons and walnut wedges with no screws or glue in the joints. It comes apart flat when you move.",
+      "It is open on every side, so light passes through. Each shelf holds up to 25 kg.",
     ],
     dimensions: [
       { label: "Height", value: "150 cm" },
@@ -132,7 +132,7 @@ export const products: Product[] = [
     ],
     leadTime: "Made to order in 6 to 8 weeks. It arrives flat packed and goes together by hand, with every wedge tapped home.",
     leadTimeHighlight: "6 to 8 weeks",
-    care: "Dust with a dry cloth. Spread weight evenly across each shelf and use the wall fixing supplied. When you move, tap the wedges out, carry the parts flat, and re-oil the ash once a year to keep it nourished.",
+    care: "Dust with a dry cloth. Spread weight evenly across each shelf and use the wall fixing supplied. When you move, tap the wedges out, carry the parts flat, and re-oil the ash once a year.",
     alt: "A tall open ash shelf with four shelves, each tenon end crossed by a dark wedge",
     metaTitle: "Hollin Shelf, an open ash shelf",
     metaDescription: "A freestanding ash shelf held by tenons and walnut wedges, with no screws or glue in the joints. 150 cm high, 100 cm wide. Made to order in 6 to 8 weeks.",
@@ -146,8 +146,8 @@ export const products: Product[] = [
     price: "$620",
     collection: "No. 2 · Resting",
     description: [
-      "A small table with a calm weight to it. The Bramble Table has a honed limestone top big enough for a book, a cup and a lamp, and a pale ash frame that keeps the whole piece looking light in the corner.",
-      "Four bronze pins lift the stone a few millimetres above the wood, leaving a thin line of shadow all the way round. The stone is natural, so each top carries its own pattern of fine fossil flecks and faint veining.",
+      "A side table with a honed limestone top, 40 cm square and 3 cm thick, on a pale ash frame. It stands 52 cm high.",
+      "Four bronze pins lift the stone a few millimetres above the wood, leaving a thin line of shadow all the way round. Each top is natural stone with its own fossil flecks and faint veining.",
     ],
     dimensions: [
       { label: "Height", value: "52 cm" },
@@ -178,8 +178,8 @@ export const products: Product[] = [
     price: "$480",
     collection: "No. 2 · Resting",
     description: [
-      "A low seat that earns its place three ways. The Moor Stool is a footrest by the sofa, an extra seat when friends stay late, and a perch at the end of the bed where you sit to pull on your socks each morning.",
-      "The linen pad sits inside a walnut frame, and the four legs rise through the corners so the round end grain shows on top. The pad is filled with firm natural latex, so it holds its shape and sits back up after use.",
+      "A low walnut footstool, 40 cm high, with a linen pad set inside the frame. Use it as a footrest by the sofa or as an extra seat.",
+      "The four legs rise through the corners so the round end grain shows on top. The pad is oatmeal linen over firm natural latex, and it holds its shape.",
     ],
     dimensions: [
       { label: "Height", value: "40 cm" },
@@ -196,7 +196,7 @@ export const products: Product[] = [
     ],
     leadTime: "Made to order in 4 to 6 weeks. The linen pad is sewn in the workshop and fitted before it ships.",
     leadTimeHighlight: "4 to 6 weeks",
-    care: "Brush the linen with a soft brush and blot spills with a clean damp cloth, never rub. Rotate the pad now and then so it wears evenly. Dust the walnut and refresh the oil once a year to keep it rich.",
+    care: "Brush the linen with a soft brush and blot spills with a clean damp cloth, never rub. Rotate the pad now and then so it wears evenly. Dust the walnut and refresh the oil once a year.",
     alt: "A low walnut stool with a crowned oatmeal linen pad and four round leg ends on top",
     metaTitle: "Moor Stool, a walnut and linen footstool",
     metaDescription: "A low walnut footstool with an oatmeal linen pad and legs that show their round end grain on top. Footrest, extra seat or bedside perch. Made in 4 to 6 weeks.",
@@ -210,8 +210,8 @@ export const products: Product[] = [
     price: "$890",
     collection: "No. 3 · Arriving",
     description: [
-      "Somewhere to sit at the door, and somewhere to put the bag down. The Furrow Bench is long enough for two people to pull on boots side by side, and low enough to tuck beneath a window or a row of coats.",
-      "Three shallow grooves, cut by hand, run the length of the seat, like rows in a ploughed field. They give the eye lines to follow and your hand something to find, so the thick oak reads light instead of heavy.",
+      "A white oak bench, 130 cm long and 46 cm high, with room for two people to pull on boots. It tucks beneath a window or a row of coats.",
+      "Three shallow grooves, cut by hand, run the length of the 4.5 cm seat. The end panels join it with sliding dovetails and no metal fixings.",
     ],
     dimensions: [
       { label: "Length", value: "130 cm" },
@@ -243,8 +243,8 @@ export const products: Product[] = [
     price: "$1,760",
     collection: "No. 3 · Arriving",
     description: [
-      "Keys, post, a lamp and a bowl for whatever lives by the door. The Verge Console is slim enough for a narrow hall, and its single wide drawer keeps the things you need close without leaving them out on show.",
-      "The drawer front is cut from the same board as the top, so the walnut grain carries on unbroken across the gap. A bronze lined finger pull runs along the lower edge and darkens gently with every touch, year after year.",
+      "A walnut console, 150 cm wide and only 32 cm deep, made for a narrow hall. One wide drawer keeps keys and post out of sight.",
+      "The drawer front is cut from the same board as the top, so the grain runs on across the gap. A bronze lined finger pull along the lower edge darkens with use.",
     ],
     dimensions: [
       { label: "Width", value: "150 cm" },
@@ -275,8 +275,8 @@ export const products: Product[] = [
     price: "$260",
     collection: "No. 3 · Arriving",
     description: [
-      "Coats, bags, a scarf for the walk back out into the cold. The Linnet Rail holds five pegs along a slim, straight ash board, and the pegs tilt upward so whatever you hang stays put instead of sliding off the end.",
-      "Each walnut peg is capped with a small disc of bronze that deepens in colour with use. Fix the rail at shoulder height, or lower for children, and it will do its quiet job in the hall for many years to come.",
+      "A 100 cm ash rail with five walnut pegs. The pegs tilt upward so coats and bags stay on, and each holds up to 5 kg.",
+      "Each peg has a small bronze cap that darkens with use. Fix the rail at shoulder height, or lower for children.",
     ],
     dimensions: [
       { label: "Length", value: "100 cm" },

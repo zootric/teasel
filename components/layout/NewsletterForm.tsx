@@ -17,7 +17,7 @@ const SLOW_AFTER_MS = 3000;
 const COPY = {
   label: "Email address",
   placeholder: "Enter your email",
-  idle: "Send me the letter",
+  idle: "Join the letter",
   sending: "Adding you",
   empty: "Enter your email address.",
   invalid: "Enter a valid email address, like name@example.com.",

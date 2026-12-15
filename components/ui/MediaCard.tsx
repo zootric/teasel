@@ -68,7 +68,7 @@ export function MediaCard({
   const interactive = Boolean(href || onClick);
   const reveal = interactive && !staticLabel && !hideCaption;
   const trailing = price ? (
-    <span className="type-price shrink-0">{price}</span>
+    <span className="type-price shrink-0 font-sans tabular-nums text-ink">{price}</span>
   ) : showView ? (
     <span className="type-small shrink-0 border-b border-current pb-0.5 text-muted">View</span>
   ) : null;
@@ -104,7 +104,7 @@ export function MediaCard({
           <span className="flex min-w-0 flex-col gap-2">
             <span className="type-label">{title}</span>
             {meta && <span className="type-small text-muted">{meta}</span>}
-            {description && <span className={`type-small text-muted ${descriptionClassName}`}>{description}</span>}
+            {description && <span className={`type-small media-card-desc text-muted ${descriptionClassName}`}>{description}</span>}
           </span>
           {trailing}
         </span>

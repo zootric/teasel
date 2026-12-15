@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 export default function NotFound() {
   const intro = (
     <div className="w-[258px] shrink-0">
-      <p className="type-body text-cream-muted">That page has wandered off.</p>
+      <p className="type-body text-cream-muted">We could not find that page.</p>
       <div className="mt-5 flex flex-col items-start gap-3.5">
         <TextLink href="/">Back to the start</TextLink>
         <TextLink href="/shop">See the nine pieces</TextLink>
@@ -20,7 +20,7 @@ export default function NotFound() {
   );
   const note = (
     <p className="type-body text-cream-muted tablet:w-[275px]">
-      The address may have changed, or the piece may never have been made. Start again from the front door.
+      The address may have changed. Start again from the home page.
     </p>
   );
   const numerals = "font-display font-light tracking-[-0.04em]";
@@ -49,7 +49,7 @@ export default function NotFound() {
           404
         </p>
       </div>
-      <h1 className="sr-only">404. That page has wandered off.</h1>
+      <h1 className="sr-only">404. We could not find that page.</h1>
     </main>
   );
 }

@@ -3,7 +3,7 @@ import { ScrollRevealText } from "@/components/home/ScrollRevealText";
 import { homeImages } from "@/data/site";
 
 const statement =
-  "A table should outlast the arguments held at it. So we choose timber that grew slowly, cut joints you can see, and finish every piece by hand.";
+  "Three people, one bench. Every board is chosen by hand, and every joint is cut here, only after you order.";
 
 /** Full height split: the word-fill statement on the left, the photograph flush to the right edge (source structure). */
 export function StatementSection() {

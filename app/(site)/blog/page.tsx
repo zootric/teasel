@@ -8,7 +8,7 @@ import { articles } from "@/data/articles";
 export const metadata: Metadata = {
   title: "Workshop notes",
   description:
-    "Notes from the Teasel workshop on making, materials, care and living with solid wood furniture. Read how a joint is cut, a table oiled and a hall set.",
+    "Notes from the Teasel workshop on how its solid wood furniture is made, what it is made from and how to look after it.",
   alternates: { canonical: "/blog" },
 };
 
@@ -17,7 +17,7 @@ export default function BlogPage() {
     <>
       <PageHeading
         title="Workshop notes"
-        intro="On making, materials, care and living with the pieces. Written at the bench and the kitchen table."
+        intro="Notes on making, materials and care."
       />
       <div className="frame page-margin pb-20">
         {articles.length === 0 ? (

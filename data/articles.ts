@@ -6,19 +6,19 @@ export const authors: Record<string, Author> = {
     name: "Maren Vell",
     role: "Founder and designer",
     avatar: "/images/authors/maren-vell.webp",
-    bio: "Drew the first table on the back of a timber invoice and has not stopped drawing since.",
+    bio: "Draws every piece and chooses the timber.",
   },
   dov: {
     name: "Dov Anselm",
     role: "Head of the workshop",
     avatar: "/images/authors/dov-anselm.webp",
-    bio: "Cuts every tenon himself, and will tell you how many millimetres he is happy with.",
+    bio: "Cuts the joints and fits each piece.",
   },
   imogen: {
     name: "Imogen Rask",
     role: "Studio and care",
     avatar: "/images/authors/imogen-rask.webp",
-    bio: "Answers your enquiry, books your delivery, and keeps the oil cloths in order.",
+    bio: "Answers your enquiry and plans the workshop calendar.",
   },
 };
 
@@ -27,7 +27,7 @@ export const articles: Article[] = [
     slug: "joints-you-can-see",
     title: "Joints you can see, and why we cut them",
     excerpt:
-      "A through-tenon and a walnut wedge do the work of glue and screws, and show their working while they do it.",
+      "A through-tenon and a walnut wedge hold the Fallow Table together with no glue or screws.",
     category: "Making",
     author: authors.dov,
     image: "/images/journal/j-01-t.webp",
@@ -38,7 +38,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "Most furniture hides how it holds together. Look under a cheap table and you find brackets, dowels and a great deal of glue. Look at ours and you find the joint on the outside, plain as a signature.",
+            text: "Most furniture hides how it holds together. Look under a cheap table and you find brackets, dowels and a great deal of glue. Look at ours and you find the joint on the outside.",
           },
         ],
       },
@@ -46,7 +46,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "That is on purpose. A joint you can see is a joint you can check, and a joint you can check is one you can trust for forty years.",
+            text: "A joint you can see is a joint you can check, and one you can mend.",
           },
         ],
       },
@@ -78,7 +78,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "Nothing else is needed. No bracket, no bolt, no glue in that joint. If the oak shrinks a little in a dry winter, the wedge can be tapped a fraction further and the table is tight again.",
+            text: "Nothing else is needed. There is no bracket, bolt or glue in that joint. If the oak shrinks a little in a dry winter, the wedge can be tapped a fraction further and the table is tight again.",
           },
         ],
       },
@@ -87,7 +87,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "We could have hidden it. We could have used oak for the wedge and let it disappear into the oak around it. Instead we use walnut, which is deep brown against the pale honey of the table, because the wedge is the most honest thing about the piece.",
+            text: "The wedge is walnut, deep brown against the pale honey of the oak, so the joint is easy to see.",
           },
         ],
       },
@@ -95,15 +95,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "Walnut is also the right timber for the job. It is hard and fine grained, and it holds its shape across the grain where a softer wood would crush. The same wedge appears in the Hollin Shelf, and the same walnut plugs mark the back rail of the Tansy Chair. Three pieces, one small dark signature.",
-          },
-        ],
-      },
-      {
-        type: "quote",
-        content: [
-          {
-            text: "If you cannot see a joint, you cannot trust it, and you cannot mend it.",
+            text: "Walnut is also the right timber for the job. It is hard and fine grained, and it holds its shape across the grain where a softer wood would crush. The same wedge appears in the Hollin Shelf, and the same walnut plugs mark the back rail of the Tansy Chair.",
           },
         ],
       },
@@ -136,7 +128,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "We do not pretend this is the easy way to build. Here is what a visible joint asks of the workshop:",
+            text: "A visible joint asks more of the workshop:",
           },
         ],
       },
@@ -145,22 +137,17 @@ export const articles: Article[] = [
         items: [
           [
             {
-              text: "Time. Each tenon is marked, sawn, chopped, pared and test fitted, then taken apart and fitted again.",
+              text: "Each tenon is marked, sawn, chopped, pared and test fitted, then taken apart and fitted again.",
             },
           ],
           [
             {
-              text: "Accuracy. A hidden joint can be a millimetre loose and no one will know. A through-tenon that is a millimetre loose shows from across the room, and is cut again.",
+              text: "A hidden joint can be a millimetre loose and no one will know. A through-tenon that is a millimetre loose shows from across the room, and is cut again.",
             },
           ],
           [
             {
-              text: "Timber. A tenon that passes through needs a longer board than one that stops short.",
-            },
-          ],
-          [
-            {
-              text: "Nerve. There is nowhere to hide a mistake, so we do not make them in the first place, or we start the piece over.",
+              text: "A tenon that passes through needs a longer board than one that stops short.",
             },
           ],
         ],
@@ -169,7 +156,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "In return you get furniture that explains itself. Run a hand along the end of the stretcher and you can feel how it was made. That is worth the extra day.",
+            text: "Run a hand along the end of the stretcher and you can feel how it was made.",
           },
         ],
       },
@@ -179,7 +166,7 @@ export const articles: Article[] = [
     slug: "how-to-look-after-oiled-wood",
     title: "How to look after oiled wood",
     excerpt:
-      "Hardwax oil asks for little: a damp cloth now, a fresh coat once a year, and no panic about marks.",
+      "Wipe with a damp cloth, oil once a year, and mend a mark in one spot.",
     category: "Care",
     author: authors.imogen,
     image: "/images/journal/j-02-t.webp",
@@ -198,7 +185,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "Every Teasel piece is finished in hardwax oil, and it is the most forgiving finish there is. It does not sit on the wood as a skin that can crack or peel. It soaks in, and the wax stays near the surface. That means no sealed film to chip, and a mark can be mended in one spot instead of stripping the whole top.",
+            text: "Every Teasel piece is finished in hardwax oil. It does not sit on the wood as a skin that can crack or peel. It soaks in, and the wax stays near the surface. There is no sealed film to chip, and a mark can be mended in one spot instead of stripping the whole top.",
           },
         ],
       },
@@ -222,14 +209,8 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "Use placemats and trivets under hot dishes, and coasters under glasses. Wood is tougher than most things in a kitchen, but a hot pan is a hot pan.",
+            text: "Use placemats and trivets under hot dishes, and coasters under glasses.",
           },
-        ],
-      },
-      {
-        type: "quote",
-        content: [
-          { text: "A mark is not damage. It is the table keeping a diary." },
         ],
       },
       { type: "h2", content: [{ text: "Once a year: a fresh coat" }] },
@@ -285,7 +266,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "Scratches. A light scratch disappears with a rub of fine sandpaper and a dab of oil. A deeper one can be sanded out of that spot only, because the oil can be blended in again. That is the point of a finish that is not a film.",
+            text: "Scratches. A light scratch disappears with a rub of fine sandpaper and a dab of oil. A deeper one can be sanded out of that spot only, because the oil can be blended in again.",
           },
         ],
       },
@@ -317,7 +298,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "If a joint feels loose, if a board has opened more than a hair, or if you are not sure what a mark is, send us a photograph. Wood moves with the seasons, and a heated room in January is harder on a table than a hundred dinners. Most of what looks like a problem is the timber settling, and we would rather tell you so than have you worry.",
+            text: "If a joint feels loose, if a board has opened more than a hair, or if you are not sure what a mark is, send us a photograph. Wood moves with the seasons, and a heated room in January is hard on a table. Most of what looks like a problem is the timber settling.",
           },
         ],
       },
@@ -327,7 +308,7 @@ export const articles: Article[] = [
     slug: "a-hallway-that-says-you-are-home",
     title: "A hallway that says you are home",
     excerpt:
-      "A bench, a rail and a console do more for a narrow hall than any amount of clever storage.",
+      "How to set a narrow hall with a bench, a peg rail and a console.",
     category: "Living",
     author: authors.maren,
     image: "/images/journal/j-03-t.webp",
@@ -338,7 +319,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "The hall is the first room anyone sees and the last you pass through. It is also usually the smallest, the darkest, and the one where everything lands.",
+            text: "The hall is the first room anyone sees and the last you pass through. It is usually the smallest room, and everything lands in it.",
           },
         ],
       },
@@ -346,7 +327,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "We design the three pieces for the door, the Furrow Bench, the Linnet Rail and the Verge Console, to work together without needing a big space. Here is how I would set a hall, in the order I would do it.",
+            text: "The Furrow Bench, the Linnet Rail and the Verge Console are made to work together in a small hall. Here is how I would set one.",
           },
         ],
       },
@@ -370,7 +351,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "Most of us do the same thing: bag down, coat off, shoes off, keys somewhere. So the hall needs four places, and each should be within one arm's reach of the door.",
+            text: "Most of us put the bag down, take off a coat and shoes, and leave the keys somewhere. So the hall needs four places, each within arm's reach of the door.",
           },
         ],
       },
@@ -387,7 +368,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "A bench takes the weight off your feet while you take off your boots. The Furrow Bench is 130 cm long and 46 cm high, long enough for two people to sit and low enough to tuck beneath a window. Put the bag on it, not on the floor.",
+            text: "A bench takes the weight off your feet while you take off your boots. The Furrow Bench is 130 cm long and 46 cm high, long enough for two people to sit and low enough to tuck beneath a window. Put the bag on it.",
           },
         ],
       },
@@ -395,15 +376,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "A rail takes the coat. Fix the Linnet Rail at shoulder height, or lower if children live with you. The five pegs tilt upward by ten degrees, so a scarf stays where you hang it. Each peg holds up to 5 kg, which is a heavy winter coat and a bag, not a whole family's outerwear.",
-          },
-        ],
-      },
-      {
-        type: "quote",
-        content: [
-          {
-            text: "A hall works when your hands know where to go before your head does.",
+            text: "A rail takes the coat. Fix the Linnet Rail at shoulder height, or lower if children live with you. The five pegs tilt upward by ten degrees, so a scarf stays where you hang it. Each peg holds up to 5 kg, enough for a heavy coat or a bag.",
           },
         ],
       },
@@ -412,7 +385,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "The console is the one flat surface in the hall, and the temptation is to cover it. Resist. The Verge Console is 32 cm deep, so there is room for only a few things, and that is its strength. Put out:",
+            text: "The console is the one flat surface in the hall, so keep it clear. The Verge Console is 32 cm deep, which leaves room for only a few things. Put out:",
           },
         ],
       },
@@ -440,7 +413,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "Halls rarely have a window, so a single lamp does a lot of work. Put it on the console, not the ceiling, and use a warm bulb. Light at the height of your hand makes the keys easy to find, and makes the hall feel lived in rather than lit. Switch it on before you leave in the morning and it will be the first thing you see when you come home.",
+            text: "Halls rarely have a window, so a single lamp does a lot of work. Put it on the console, not the ceiling, and use a warm bulb. Light at the height of your hand makes the keys easy to find. Switch it on before you leave in the morning and it will be the first thing you see when you come home.",
           },
         ],
       },
@@ -456,7 +429,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "Leave out the mirror unless you will use it. Leave out the second basket, the umbrella stand you never fill, the shoe rack that has become a place for post. A narrow hall carries a little furniture well and a lot of it badly.",
+            text: "Skip the mirror unless you will use it, and the second basket and the umbrella stand you never fill. A narrow hall carries a little furniture well.",
           },
         ],
       },
@@ -464,7 +437,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "Last, leave a gap. Between the bench and the console there should be a place a person can stand and turn around. If you cannot, take one piece out. The hall should feel like an open door, not a cupboard.",
+            text: "Last, leave a gap. Between the bench and the console there should be a place a person can stand and turn around. If you cannot, take one piece out.",
           },
         ],
       },
@@ -474,7 +447,7 @@ export const articles: Article[] = [
     slug: "stone-bronze-and-the-shadow-between",
     title: "Stone, bronze and the shadow between",
     excerpt:
-      "Why the Bramble Table's limestone never touches its frame, and what the four bronze pins are doing.",
+      "Why the Bramble Table's limestone sits on four bronze pins, clear of its ash frame.",
     category: "Materials",
     author: authors.dov,
     image: "/images/journal/j-04-t.webp",
@@ -485,7 +458,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "Look at the Bramble Table from the side and you will see a thin line of shadow between the stone and the wood. It is four millimetres tall. It took us longer to get right than any other part of the piece.",
+            text: "Look at the Bramble Table from the side and you will see a thin line of shadow between the stone and the wood. It is four millimetres tall.",
           },
         ],
       },
@@ -509,7 +482,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "Limestone is made mostly of calcium carbonate, and that matters at home. Acid dissolves it. A drop of lemon juice or wine left on honed stone will leave a pale, dull mark called an etch. It is not a stain, and it is not a failure. It is the stone reacting, and we say so before you order.",
+            text: "Limestone is made mostly of calcium carbonate, and that matters at home. Acid dissolves it. A drop of lemon juice or wine left on honed stone will leave a pale, dull mark called an etch. It is not a stain. It is the stone reacting, and we tell you before you order.",
           },
         ],
       },
@@ -526,15 +499,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "So we do not glue them. The stone rests on four small bronze pins, one near each corner of the frame, and the pins lift it four millimetres clear of the wood. The ash can move as it likes below, and the stone stays still above. The gap is how the table stays friends with itself.",
-          },
-        ],
-      },
-      {
-        type: "quote",
-        content: [
-          {
-            text: "The shadow line is not a style choice. It is a promise that nothing is forced.",
+            text: "So we do not glue them. The stone rests on four small bronze pins, one near each corner of the frame, and the pins lift it four millimetres clear of the wood. The ash can move as it likes below, and the stone stays still above.",
           },
         ],
       },
@@ -551,7 +516,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "Do not polish them. A polished pin looks wrong against an honed stone. Leave them alone and they will do the same thing the rest of the table does: look better each year.",
+            text: "Do not polish them. A polished pin looks wrong against an honed stone.",
           },
         ],
       },
@@ -565,7 +530,7 @@ export const articles: Article[] = [
       { type: "h2", content: [{ text: "Living with a stone top" }] },
       {
         type: "paragraph",
-        content: [{ text: "A few small habits keep the top happy:" }],
+        content: [{ text: "A few habits keep the top in good shape:" }],
       },
       {
         type: "list",
@@ -596,7 +561,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "The table is 40 cm square and 52 cm high, small enough for a book, a cup and a lamp, with enough weight to feel permanent. That is all it was ever meant to be.",
+            text: "The table is 40 cm square and 52 cm high, with room for a book and a lamp.",
           },
         ],
       },
@@ -604,7 +569,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "If you wonder whether this is too much fuss for a side table, we understand. But stone is the one material in the collection that does nothing but sit there and be itself. In a room full of wood that moves and linen that creases, a slab that stays exactly as it is gives the eye somewhere to rest.",
+            text: "Stone is the one material in the collection that does not move. Next to wood that shifts with the seasons and linen that creases, it gives the eye somewhere to rest.",
           },
         ],
       },
@@ -614,7 +579,7 @@ export const articles: Article[] = [
     slug: "eight-weeks-one-table",
     title: "Eight weeks, one table",
     excerpt:
-      "From a stack of rough oak to a finished top: what happens in the workshop between order and last coat.",
+      "What happens in the workshop between ordering a Fallow Table and its last coat of oil.",
     category: "Making",
     author: authors.dov,
     image: "/images/journal/j-05-t.webp",
@@ -625,7 +590,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "People are sometimes surprised that a table takes eight to ten weeks. A table does not take that long to cut. It takes that long because wood has to be let alone between steps.",
+            text: "People are sometimes surprised that a table takes eight to ten weeks. Cutting takes a fraction of that. The rest is time the wood needs between steps.",
           },
         ],
       },
@@ -633,7 +598,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "Here is the real timeline for a Fallow Table, week by week.",
+            text: "Here is the timeline for a Fallow Table, week by week.",
           },
         ],
       },
@@ -652,7 +617,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "We do not make a table from a delivery. We make it from three particular boards. They are laid out side by side on the bench, turned, swapped and turned again until the grain and colour sit together like one wide plank. This is the slowest, most patient part, and the part that matters most. A good top is chosen, not assembled.",
+            text: "Each table is made from three chosen boards. They are laid out side by side on the bench, turned, swapped and turned again until the grain and colour sit together like one wide plank. This is the slowest part.",
           },
         ],
       },
@@ -661,14 +626,6 @@ export const articles: Article[] = [
         content: [
           {
             text: "Then the boards are milled, which means planed flat and brought to thickness, and left to rest. Cutting releases tension in wood. If you glue it up straight away, the top will move later. So it sits for a few days, and we check it again.",
-          },
-        ],
-      },
-      {
-        type: "quote",
-        content: [
-          {
-            text: "Wood tells you when it is ready. The skill is waiting that long.",
           },
         ],
       },
@@ -694,14 +651,14 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "The whole table is assembled dry first, with no glue and no oil, to check every joint. Then it is taken apart, sanded to a final grit, and oiled. A first coat goes on and soaks in. A second follows once the first has cured. Between coats the table rests, and that rest is not optional.",
+            text: "The whole table is assembled dry first, with no glue and no oil, to check every joint. Then it is taken apart, sanded to a final grit, and oiled. A first coat goes on and soaks in. A second follows once the first has cured. Between coats the table rests.",
           },
         ],
       },
       {
         type: "paragraph",
         content: [
-          { text: "In case you are wondering what a day of this looks like:" },
+          { text: "A day of oiling looks like this:" },
         ],
       },
       {
@@ -738,7 +695,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "When the oil has cured we put the table together once more and sit at it. We pull out a chair. We rub a thumb along the edge. We check the stretcher for play and the wedges for fit. If any of it is wrong, we say so, and it goes back to the bench.",
+            text: "When the oil has cured we put the table together once more and sit at it. We pull out a chair, run a thumb along the edge, and check the stretcher for play and the wedges for fit. If anything is wrong, it goes back to the bench.",
           },
         ],
       },
@@ -746,7 +703,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "When we are happy, we write to you. Then we talk about how the table will reach your room. Timing for that depends on where you are, and we do not guess at it here. What we can say is that the table will be ready when we say it is, and not before. If you would like to see your top while it is on the bench, ask. Few things are as satisfying as seeing your own table before the oil goes on.",
+            text: "When we are happy, we write to you and arrange delivery, which depends on where you are. If you would like to see your top while it is on the bench, ask.",
           },
         ],
       },
@@ -756,7 +713,7 @@ export const articles: Article[] = [
     slug: "making-a-soft-corner-of-any-room",
     title: "Making a soft corner of any room",
     excerpt:
-      "One shelf, one small table and one stool are enough to turn a dead corner into the place you sit.",
+      "A shelf, a small table and a stool are enough to make a place to sit.",
     category: "Living",
     author: authors.maren,
     image: "/images/journal/j-06-t.webp",
@@ -767,7 +724,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "Every room has a corner nobody uses. It is usually where a chair was pushed, or where a plant is dying politely. It is also the best place in the house to sit, if you let it be.",
+            text: "Every room has a corner nobody uses, usually where a chair was pushed. It is often the best place in the house to sit.",
           },
         ],
       },
@@ -775,7 +732,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "A soft corner is not a decorating idea. It is a simple arrangement of three things: something to rest your eyes on, something to put a cup on, and something to put your feet on. Here is how we build one.",
+            text: "A soft corner needs three things: something to rest your eyes on, something to put a cup on, and something to put your feet on. Here is how we build one.",
           },
         ],
       },
@@ -791,7 +748,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "Notice where you end up. Is it the end of the sofa? The window by the stairs? The spot at the foot of the bed where you sit to put on your socks? Start there, not where a catalogue would put it.",
+            text: "Notice where you end up. Is it the end of the sofa? The window by the stairs? The spot at the foot of the bed where you sit to put on your socks? Start there.",
           },
         ],
       },
@@ -799,7 +756,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "Then check the light. The best corner has daylight from one side, not two, and is a short walk from the kettle.",
+            text: "Then check the light. The best corner has daylight from one side and is a short walk from the kettle.",
           },
         ],
       },
@@ -807,24 +764,16 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "Sit in each candidate for ten minutes with a cup of tea. You will know. A good corner invites you to stay past the end of the tea, and a bad one has you checking your phone.",
+            text: "Sit in each candidate for ten minutes with a cup of tea. A good corner is one you stay in after the tea is finished.",
           },
         ],
       },
-      { type: "h2", content: [{ text: "Three pieces, three jobs" }] },
+      { type: "h2", content: [{ text: "Three pieces" }] },
       {
         type: "paragraph",
         content: [
           {
-            text: "The Hollin Shelf is the backdrop. It is 150 cm tall and stands open on every side, so light passes through and the corner does not feel boxed in. Use the lower shelves for books you reach for daily, and keep the top shelf for the few things you want to see every morning.",
-          },
-        ],
-      },
-      {
-        type: "paragraph",
-        content: [
-          {
-            text: "The Bramble Table is the landing place. At 40 cm square it is a small table, big enough for a book, a cup and a lamp. Put it at arm's length from where you sit, on the side you write with.",
+            text: "The Hollin Shelf is 150 cm tall and open on every side, so light passes through and the corner is not boxed in. Use the lower shelves for books you reach for daily.",
           },
         ],
       },
@@ -832,7 +781,15 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "The Moor Stool is the extra. It is a footrest when you sit alone, a seat when a friend stays late. At 40 cm high it sits just under most sofa seats and slides in beneath a window.",
+            text: "At 40 cm square, the Bramble Table is big enough for a book and a lamp. Put it at arm's length from where you sit, on the side you write with.",
+          },
+        ],
+      },
+      {
+        type: "paragraph",
+        content: [
+          {
+            text: "At 40 cm high, the Moor Stool sits just under most sofa seats. It is a footrest when you sit alone and a seat when a friend stays late.",
           },
         ],
       },
@@ -844,20 +801,12 @@ export const articles: Article[] = [
           },
         ],
       },
-      {
-        type: "quote",
-        content: [
-          {
-            text: "The best corner is the one you would choose again with your eyes shut.",
-          },
-        ],
-      },
       { type: "h2", content: [{ text: "Light, last" }] },
       {
         type: "paragraph",
         content: [
           {
-            text: "Put in one lamp. Place it low, off to a side, and turn it on when the daylight starts to fade. A single warm source makes a corner feel like a room within a room. Good light here means light you can read by without squinting. If the corner faces a window, sit side on to it so the page is lit and your eyes are not.",
+            text: "Put in one lamp. Place it low, off to a side, and turn it on when the daylight starts to fade. Good light here means light you can read by without squinting. If the corner faces a window, sit side on to it so the page is lit and your eyes are not.",
           },
         ],
       },
@@ -879,7 +828,7 @@ export const articles: Article[] = [
       { type: "h2", content: [{ text: "What to take away" }] },
       {
         type: "paragraph",
-        content: [{ text: "If you remember nothing else, remember these:" }],
+        content: [{ text: "In short:" }],
       },
       {
         type: "list",
@@ -902,7 +851,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "The result is not a styled corner. It is a place to sit that happens to look good. The difference is that you will use it.",
+            text: "The result is a place to sit that you will use.",
           },
         ],
       },
@@ -912,7 +861,7 @@ export const articles: Article[] = [
     slug: "caring-for-linen-wool-and-bronze",
     title: "Caring for linen, wool and bronze",
     excerpt:
-      "Soft things and old metal need different habits from wood. Here is what to do, and what to leave alone.",
+      "How to care for the linen pad, the wool seat pad and the bronze.",
     category: "Care",
     author: authors.imogen,
     image: "/images/journal/j-07-t.webp",
@@ -923,7 +872,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "Wood gets most of the attention, but three of our materials are not wood at all. Linen, wool and bronze each ask for something different. The good news is that none of it is hard.",
+            text: "Three of our materials are not wood: linen, wool and bronze. Each needs different care, and none of it is hard.",
           },
         ],
       },
@@ -934,12 +883,12 @@ export const articles: Article[] = [
         width: 1536,
         height: 1024,
       },
-      { type: "h2", content: [{ text: "Linen: blot, brush, rotate" }] },
+      { type: "h2", content: [{ text: "Linen" }] },
       {
         type: "paragraph",
         content: [
           {
-            text: "The Moor Stool's pad is undyed oatmeal linen over firm natural latex. Linen is made from flax, and it is stronger than it looks. It will soften as you use it and it will crease. Both are what it is meant to do. Linen also has a natural slub, a small knot in the thread, and those are part of the cloth. They will not wear away.",
+            text: "The Moor Stool's pad is undyed oatmeal linen over firm natural latex. Linen is made from flax, and it is stronger than it looks. It will soften and crease with use. Slubs, the small knots in the thread, are part of the cloth.",
           },
         ],
       },
@@ -957,12 +906,6 @@ export const articles: Article[] = [
           {
             text: "Keep it out of long hours of direct sun, which will fade and dry the cloth.",
           },
-        ],
-      },
-      {
-        type: "quote",
-        content: [
-          { text: "Linen does not ask to look new. It asks to be used." },
         ],
       },
       { type: "h2", content: [{ text: "Wool: the Tansy pad" }] },
@@ -987,7 +930,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "Bronze is the one material where the right answer is to do less. The pins in the Bramble Table, the strip that lines the finger slot on the Verge Console and the caps on the Linnet Rail pegs are all patinated, which means we have already started the ageing for you.",
+            text: "Bronze needs the least. The pins in the Bramble Table, the strip that lines the finger slot on the Verge Console and the caps on the Linnet Rail pegs are all patinated, which means we have already started the ageing for you.",
           },
         ],
       },
@@ -995,7 +938,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "A little more about why. Bronze is copper alloyed with tin, and its surface slowly reacts with the air and with whatever touches it. The colour you see now is the first chapter. The chapters that follow are written by your hands.",
+            text: "Bronze is copper alloyed with tin, and its surface slowly reacts with the air and with whatever touches it.",
           },
         ],
       },
@@ -1026,18 +969,18 @@ export const articles: Article[] = [
       {
         type: "paragraph",
         content: [
-          { text: "A short list of things we would rather you did not do:" },
+          { text: "Please avoid:" },
         ],
       },
       {
         type: "list",
         items: [
-          [{ text: "Do not machine wash the linen pad." }],
-          [{ text: "Do not use bleach or stain remover on any textile." }],
-          [{ text: "Do not polish the bronze." }],
+          [{ text: "Machine washing the linen pad." }],
+          [{ text: "Bleach or stain remover on any textile." }],
+          [{ text: "Polishing the bronze." }],
           [
             {
-              text: "Do not hang a wet coat on the rail pegs and leave it for days. Bronze marks, and so does damp wool.",
+              text: "Leaving a wet coat on the rail pegs for days. Bronze marks, and so does damp wool.",
             },
           ],
         ],
@@ -1046,7 +989,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "Everything else is fine. These are pieces for living with, and they are made to look the way a well used thing looks. A small, steady kind of care is all they need. If you are ever unsure whether something is a mark or a problem, send us a photograph and we will tell you.",
+            text: "Everything else is fine. If you are unsure whether something is a mark or a problem, send us a photograph.",
           },
         ],
       },
@@ -1056,7 +999,7 @@ export const articles: Article[] = [
     slug: "three-timbers-and-why-only-three",
     title: "Three timbers, and why only three",
     excerpt:
-      "White oak, ash and walnut: what each is good at, and why limiting ourselves makes better furniture.",
+      "What white oak, ash and walnut are each used for, and why the collection stops at three.",
     category: "Materials",
     author: authors.maren,
     image: "/images/journal/j-08-t.webp",
@@ -1067,7 +1010,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "When we began drawing the Common Ground collection, we made a rule that sounded like a restriction and turned out to be a gift. Three timbers, no more: white oak, ash and walnut.",
+            text: "When we began drawing the Common Ground collection, we set a rule: three timbers, no more. White oak, ash and walnut.",
           },
         ],
       },
@@ -1075,7 +1018,7 @@ export const articles: Article[] = [
         type: "paragraph",
         content: [
           {
-            text: "It is easy to want every wood. Each has a beautiful face and a good story. But a family of pieces needs a shared voice, and three timbers is enough to speak in.",
+            text: "A family of pieces needs a shared look, and three timbers are enough for one.",
           },
         ],
       },
@@ -1128,20 +1071,12 @@ export const articles: Article[] = [
           },
         ],
       },
-      {
-        type: "quote",
-        content: [
-          {
-            text: "When a piece is the wrong weight, it is usually the wrong wood.",
-          },
-        ],
-      },
       { type: "h2", content: [{ text: "Walnut: the dark note" }] },
       {
         type: "paragraph",
         content: [
           {
-            text: "Walnut is the accent, and in a few places the whole piece. It is a deep chocolate brown with fine darker streaks, and it takes oil to a rich, even finish. It is hard enough to hold a sharp edge and gentle enough to cut cleanly. In a room it works like a dark picture frame, drawing the eye to an edge or a handle, so we use it where those want to be seen.",
+            text: "Walnut is the accent, and in a few places the whole piece. It is a deep chocolate brown with fine darker streaks, and it takes oil to a rich, even finish. It is hard enough to hold a sharp edge and gentle enough to cut cleanly. We use it where an edge or a handle should be seen.",
           },
         ],
       },
@@ -1188,14 +1123,6 @@ export const articles: Article[] = [
               text: "Faster, better decisions. We never ask what a new wood might look like, because we already know the three.",
             },
           ],
-        ],
-      },
-      {
-        type: "paragraph",
-        content: [
-          {
-            text: "It is a small rule. After a year of living with it, we cannot imagine drawing without it.",
-          },
         ],
       },
     ],

@@ -7,7 +7,7 @@ type ScrollRevealTextProps = {
   className?: string;
 };
 
-const UNLIT = "color-mix(in srgb, var(--color-ink) 18%, transparent)";
+const UNLIT = "color-mix(in srgb, var(--color-ink) 28%, transparent)";
 
 /**
  * Statement copy whose words fill from 10 percent to full ink, one by one, as the block scrolls through the

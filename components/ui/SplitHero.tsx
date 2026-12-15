@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { hasImage } from "@/lib/images";
+import { Wordmark } from "@/components/layout/Wordmark";
 import { BlurText } from "./BlurText";
 
 type SplitHeroProps = {
@@ -23,24 +24,29 @@ type SplitHeroProps = {
 export function SplitHero({ image, alt, title, left, right, phoneTop, align = "center", overlay = 0.5 }: SplitHeroProps) {
   const top = phoneTop === "left" ? left : right;
   const bottom = phoneTop === "left" ? right : left;
+  const titleIsBrand = title.trim().toLowerCase() === "teasel";
+  const titleSpacing = `tablet:mt-[190px] ${phoneTop === "left" ? "mt-5" : "mt-[34px]"}`;
 
   return (
     <section data-surface="dark" className="relative h-svh min-h-[640px] overflow-hidden bg-primary text-cream">
       {hasImage(image) && <Image src={image} alt={alt} fill priority sizes="100vw" className="object-cover" />}
       <div aria-hidden="true" className="absolute inset-0 bg-primary" style={{ opacity: overlay }} />
       <div className="frame absolute inset-0 flex flex-col justify-between px-2.5 pb-10 pt-20 tablet:justify-end tablet:px-5">
-        <div className={`tablet:hidden ${phoneTop === "left" ? "mt-[max(0px,calc(100svh-797px))]" : ""}`}>{top}</div>
+        <div className={`hero-copy tablet:hidden ${phoneTop === "left" ? "mt-[max(0px,calc(100svh-797px))]" : ""}`}>{top}</div>
         <div>
-          <div className="tablet:hidden">{bottom}</div>
+          <div className="hero-copy tablet:hidden">{bottom}</div>
           <div className={`hidden justify-between tablet:flex ${align === "center" ? "items-center" : "items-start"}`}>
-            {left}
-            {right}
+            <div className="hero-copy">{left}</div>
+            <div className="hero-copy">{right}</div>
           </div>
-          <BlurText
-            as="h1"
-            text={title}
-            className={`type-display tablet:mt-[190px] ${phoneTop === "left" ? "mt-5" : "mt-[34px]"}`}
-          />
+          {titleIsBrand ? (
+            <h1 className={titleSpacing}>
+              <span className="sr-only">Teasel</span>
+              <Wordmark label="" className="hero-wordmark" />
+            </h1>
+          ) : (
+            <BlurText as="h1" text={title} className={`type-display ${titleSpacing}`} />
+          )}
         </div>
       </div>
     </section>

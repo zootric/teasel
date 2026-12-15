@@ -22,13 +22,13 @@ function LeadTime({ text, highlight }: { text: string; highlight: string }) {
 export function ProductTitle({ product }: { product: Product }) {
   return (
     <div>
-      <div className="flex items-center justify-between gap-5">
-        <p className="type-copy max-w-[150px] text-muted tablet:max-w-none">{product.collection}</p>
-        <p className="type-price text-muted">{product.price}</p>
+      <p className="type-copy text-muted">{product.collection}</p>
+      <div className="mt-2 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+        <h1 className="font-display text-[36px] font-light leading-[1.2] tracking-[-0.02em] text-foreground tablet:text-[45px] desktop:text-[56px]">
+          {product.name}
+        </h1>
+        <p className="font-display text-[26px] font-light tabular-nums text-foreground desktop:text-[32px]">{product.price}</p>
       </div>
-      <h1 className="font-display mt-2 text-[36px] font-light leading-[1.2] tracking-[-0.02em] text-foreground tablet:text-[45px] desktop:text-[56px]">
-        {product.name}
-      </h1>
       <p className="type-small mt-2 text-muted">
         {product.priceNote ? `${product.priceNote} ` : ""}Made to order. Price includes the finish named below.
       </p>
@@ -48,7 +48,7 @@ export function EnquireButton() {
 /** Description, dimensions, materials, lead time and care, as a two column grid on wide screens (source layout). */
 export function ProductDetails({ product }: { product: Product }) {
   return (
-    <div className="type-copy grid grid-cols-1 gap-5 text-muted tablet:grid-cols-2">
+    <div className="product-details grid grid-cols-1 gap-x-8 gap-y-10 tablet:grid-cols-2">
       <section className="flex flex-col gap-5">
         <SectionHeading>Description</SectionHeading>
         {product.description.map((paragraph) => (
